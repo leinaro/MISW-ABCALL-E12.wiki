@@ -31,3 +31,15 @@
 - **Requisito 4:** El sistema a diseñar debe estar en capacidad de manejar 100 llamadas entrantes por minuto. Sin embargo, debe estar en capacidad de atender hasta 500 llamadas por minuto.
 
 
+## Backlog de arquitectura
+
+| HU | Atributo de calidad |   Descripción                                                        |
+| -- | ----------------    | -------------------------------------------------------------------- |
+| 1  | Latencia       | Como operador del call center, cuando esté atendiendo una llamada de un cliente dado que el sistema opera normalmente, quiero que al ingresar el número de identificación del cliente, toda su información relevante aparezca en pantalla para poder atenderlo adecuadamente. Esto debe suceder en menos de 1.5 segundos |
+| 2  | Latencia       | Como usuario, cuando esté consultando el estado de un incidente a través de la aplicación móvil dado que el sistema opera normalmente, quiero recibir una actualización inmediata sobre el progreso del incidente para saber si se ha resuelto o sigue pendiente. Esto debe suceder en menos de 2 segundos |
+| 3  | Escalabilidad | Como administrador del sistema, cuando haya alta demanda dado que el sistema opera normalmente, quiero que el sistema escale automáticamente para manejar un aumento en el número de llamadas entrantes sin afectar el rendimiento. Esto debe suceder hasta con 500 llamadas en simultaneo |
+| 4  | Disponibilidad | Como usuario empresarial, cuando necesite realizar operaciones críticas dado que el sistema opera normalmente, quiero que el sistema mantenga su disponibilidad sin interrupciones. Esto debe suceder 7x24x365 |
+| 5 | Integridad  | Como usuario empresarial, cuando esté subiendo información confidencial de mis clientes a la plataforma dado que el sistema opera normalmente, quiero que se encripten los datos durante el proceso de almacenamiento. Esto debe suceder 7x24x365 |
+| 6 | Integridad  | Como gestor de atención al cliente, cuando esté actualizando la información de un incidente dado que el sistema opera normalmente, quiero que el sistema asegure que los datos se guarden correctamente sin pérdida de información. Esto debe suceder 7x24x365 |
+| 7 | Latencia | Como cliente de ABCall, cuando consulte el detalle de mi facturación dado que el sistema opera normalmente, quiero poder acceder a la información de cuánto adeudo y los cargos realizados. Esto debe suceder en menos de 2 segundos |
+
