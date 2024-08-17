@@ -17,7 +17,7 @@
 
 - **Restricción 1:** La solución debe ser desplegada en la nube, garantizando la escalabilidad y alta disponibilidad del sistema.
 
-- **Restricción 2:** La integración de la aplicación debe ser realizada mediante APIs REST y GraphQL, asegurando la actualización en tiempo real de la información crítica como el portafolio de productos y datos de usuarios.
+- **Restricción 2:** La integración de la aplicación debe ser realizada mediante APIs REST o GraphQL, asegurando la actualización en tiempo real de la información crítica como el portafolio de productos y datos de usuarios.
 
 
 ## Requisitos de calidad
