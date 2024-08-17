@@ -1,8 +1,8 @@
 # Semana 1
 * [Acta de constitución del proyecto]()
-* [Épicas y Features del proyecto]()
-* [Tablero del proyecto]()
-* [Tablero de actividades Jira]()
+* [Épicas y Features del proyecto](https://github.com/leinaro/MISW-ABCALL-E12/wiki/%C3%89picas-y-Features-del-proyecto)
+* [Tablero del proyecto](https://github.com/users/leinaro/projects/8)
+* [Tablero de actividades Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog?epics=visible)
 
 # Semana 2
 * [Documento de alcance](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-del-alcance)
