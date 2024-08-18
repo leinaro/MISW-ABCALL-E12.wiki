@@ -30,6 +30,8 @@ Restricción 2: El presupuesto disponible es limitado, permitiendo solo un equip
 ![Screenshot 2024-08-17 at 9 50 51 p m](https://github.com/user-attachments/assets/79c9ae60-44e5-41bf-ab6a-bded117350ed)
 
 ### Modelo de dominio
+![Screenshot 2024-08-17 at 10 49 29 p m](https://github.com/user-attachments/assets/06a4b9ae-4ef3-45d8-b4c0-19b3f579aab1)
+
 
 ### Modelo de componentes
 ![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
