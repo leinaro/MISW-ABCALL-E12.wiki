@@ -35,3 +35,5 @@ Restricción 2: El presupuesto disponible es limitado, permitiendo solo un equip
 ![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
 
 ### Modelo de despliegue
+![Modelo de despliegue](https://github.com/user-attachments/assets/bcdea1d3-34b1-4d88-9737-af95e01cc3be)
+
