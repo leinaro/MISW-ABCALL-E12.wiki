@@ -125,10 +125,10 @@ Se definió la duración del plan de pruebas de ocho (8) semanas, la distribuci�
 
 | Nivel       | Tipo                                       | Técnica                                | Objetivo                                               |
 |-------------|--------------------------------------------|----------------------------------------|--------------------------------------------------------|
-| Unitarias   | Funcionales, caja blanca, enfoque positivo | Manual, automatizado                   | KR 2.1.1                                               |
-| Sistema     | Funcionales, no funcionales, caja negra    | Manual                                 | KR 2.1.2, KR 2.1.3                                     |
-| Integración | Funcionales, no funcionales, caja negra    | Manual                                 | KR 2.1.2, KR 2.1.3, KR 2.1.4                           |
-| Aceptación  | Funcionales, caja negra                    | Manual                                 | KR 2.1.7, KR 2.1.8                                     |
+| **Unitarias**  <br>Crear pipelines para ejecutar pruebas unitarias cada vez que se hace un push al repositorio.   | Funcionales, caja blanca, enfoque positivo | Manual, automatizado                   | KR 2.1.1, KR 2.1.9                                               |
+| **Sistema** <br>Reporte de incidencias.    | Funcionales, no funcionales, caja negra    | Manual, Automatizado                                 | KR 2.1.2, KR 2.1.3, KR 2.1.10                                     |
+| **Integración**  <br> Diseño y ejecución de pruebas end-2-end para reproducir los flujos de creación de incidencias (PQR).| Funcionales, no funcionales, caja negra    | Manual, Automatizado                                | KR 2.1.2, KR 2.1.3, KR 2.1.4, KR 2.1.5                           |
+| **Aceptación** <br> Diseñar y ejecutar pruebas que permitan establecer que se cumplen los criterios de aceptación de cada HU| Funcionales, caja negra                    | Manual                                 | KR 2.1.6, KR 2.1.7, KR 2.1.8                                    |
 
 ### 2.5. Distribución de Esfuerzo:
 
