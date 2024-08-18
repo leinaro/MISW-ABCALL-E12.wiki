@@ -1,7 +1,6 @@
 ### Problema de negocio a resolver
 
-Proveer la operación de un centro del servicio al cliente para el segmento de pequeñas y medianas empresas. 
-
+ABCall busca proporcionar a pequeñas y medianas empresas una solución integral para la gestión de su servicio al cliente, eliminando la necesidad de que estas empresas inviertan en infraestructura propia. El proyecto aborda la falta de recursos y capacidades internas en estas empresas para manejar eficientemente la atención al cliente, ofreciendo servicios avanzados y personalizados que permiten optimizar la gestión de incidencias y mejorar la satisfacción del cliente.
 ### Objetivos de los stakeholders
 
 - ABCall: Convertirse en un líder en la tercerización de servicios de atención al cliente para pequeñas y medianas empresas, ofreciendo servicios innovadores como la automatización de procesos, integración con sistemas de información, y el uso de IA generativa y blockchain. 
@@ -24,7 +23,7 @@ Restricción 1: El proyecto debe ser desarrollado y entregado en un plazo máxim
 Restricción 2: El presupuesto disponible es limitado, permitiendo solo un equipo de 4 personas para arquitectura durante las primeras 8 semanas y un equipo de desarrollo de 4 personas durante las últimas 8 semanas.
 
 ### Esfuerzo estimado para construir la aplicación.
- 
+Se estima que se tendra al alrededor de 8 horas/hombre a la semana durante las 16 semanas.
 
 ### Modelo de contexto
 ![Screenshot 2024-08-17 at 9 50 51 p m](https://github.com/user-attachments/assets/79c9ae60-44e5-41bf-ab6a-bded117350ed)
