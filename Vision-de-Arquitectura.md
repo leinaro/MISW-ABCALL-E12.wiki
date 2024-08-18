@@ -27,9 +27,10 @@ Riesgo de satisfacción del cliente: Si ABCall no maneja adecuadamente las llama
 
 
 ### Modelo de contexto
-![Diagrama de contexto (1)](https://github.com/user-attachments/assets/12e88bec-6bb4-48d2-8bc0-0003a7383871)
+![Screenshot 2024-08-17 at 9 50 51 p m](https://github.com/user-attachments/assets/79c9ae60-44e5-41bf-ab6a-bded117350ed)
 
+### Modelo de 
 
 ### Modelo de componentes
-![Componentes (1)](https://github.com/user-attachments/assets/7f340ad4-0fa9-4023-ae12-32a0efd1591d)
+![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
 
