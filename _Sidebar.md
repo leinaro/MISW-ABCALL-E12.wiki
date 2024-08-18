@@ -7,7 +7,7 @@
 # Semana 2
 * [Documento de alcance](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-del-alcance)
 * [Hoja de trabajo](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Objetivos,-restricciones-y-requisitos-de-calidad)
-* [Documento de estrategia de pruebas]()
+* [Documento de estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas)
 * [Visión de arquitectura](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vision-de-Arquitectura)
 
 # Semana 3
