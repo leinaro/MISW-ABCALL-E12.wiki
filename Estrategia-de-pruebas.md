@@ -66,21 +66,18 @@ La aplicación de ABCall es una plataforma integral de gestión de servicios de 
     - Sistema de retroalimentación del usuario para mejorar la IA
     - Configuración de la IA para proporcionar respuestas contextuales
 
-### 1.5. Diagrama de Arquitectura:
 
-*Contenido no transcrito debido a limitaciones del formato.*
+### Diagrama de arquitectura
+![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
 
 ### 1.6. Diagrama de Contexto:
 
-*Contenido no transcrito debido a limitaciones del formato.*
+![Screenshot 2024-08-17 at 9 50 51 p m](https://github.com/user-attachments/assets/79c9ae60-44e5-41bf-ab6a-bded117350ed)
 
 ### 1.7. Modelo de Datos:
 
-*Contenido no transcrito debido a limitaciones del formato.*
+![Screenshot 2024-08-17 at 10 49 29 p m](https://github.com/user-attachments/assets/06a4b9ae-4ef3-45d8-b4c0-19b3f579aab1)
 
-### 1.8. Modelo de GUI:
-
-*Contenido no transcrito debido a limitaciones del formato.*
 
 ## 2. Contexto de la Estrategia de Pruebas
 
