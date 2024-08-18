@@ -127,3 +127,131 @@ Configuración de la IA para proporcionar respuestas contextuales
 	 
 
 Diagrama de Arquitectura: 
+
+
+
+ Contexto de la estrategia de pruebas 
+
+ 
+
+Objetivos: 
+
+Diseñar las pruebas de sistema e integración, de extremo a extremo y escenarios de validación de datos, usando las técnicas, manual y automatizadas, adicionalmente se quiere reportar al menos 10 incidencias detectadas en la aplicación ABCall, durante las ocho (8) semanas de pruebas.    
+
+Key result 2.1.1 
+Desarrollar pruebas unitarias durante el desarrollo, que cubran mínimo el 80% del código de la aplicación web y móvil de ABCall. 
+
+Key result 2.1.2 
+Implementar pruebas de regresión visual en la aplicación móvil para las pantallas de reportes. 
+
+Key result 2.1.3 
+
+Diseñar e implementar pruebas de sistema, integración y aceptación para la funcionalidad Gestion y monitoreo de incidentes, 
+
+Key result 2.1.4 
+
+Diseñar, implementar pruebas de sistema, integración y aceptación para la funcionalidad registro de clientes de ABCall, 
+
+Key result 2.1.5 
+Incluir en el diseño y ejecución de todas las pruebas de aceptación, escenarios de validación de datos con generación de datos apriori. 
+
+Key result 2.1.6 
+Reportar en Jira mínimo 10 bugs con la realización y ejecución de las pruebas durante las ocho (8) semanas, sobre las funcionalidades definidas.  
+
+Key result 2.1.7 
+
+Diseñar y ejecutar pruebas de carga en la funcionalidad de Gestión y monitoreo de incidentes, para asegurar que la latencia de la aplicación se mantiene dentro de los límites establecidos en los requisitos de calidad. 
+
+Key result 2.1.8 
+
+Evaluar la capacidad del sistema para manejar cargas inesperadas con la implementación de pruebas de estrés en la funcionalidad de Gestión y monitoreo de incidentes. 
+
+Key result 2.1.9 
+
+Automatizar ejecución de pruebas unitarias durante el proceso de desarrollo. 
+
+Key result 2.1.10 
+
+Diseñar y Ejecutar pruebas de sistema para la funcionalidad interacción del usuario a través de la App móvil. 
+
+ 
+
+ 
+
+Duración de la iteración de pruebas:  
+
+ 
+
+Se definió la duración del plan de pruebas de ocho (8) semanas, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo. 
+
+ 
+
+ 
+
+Presupuesto de pruebas: 
+
+ 
+
+Se acordó con el gerente de ABCall que se asignará a cuatro (4) desarrolladores senior con disponibilidad de cuarenta (48) horas semanales durante ocho (8) semanas. A continuación, se especifica cómo se emplearán eso recursos: 
+
+ 
+
+ 
+
+Recursos Humanos 
+
+Tendremos cuatro (4) Ingenieros senior full stack con experiencia en desarrollo, diseño y automatización de pruebas, habilidades en python, kotlin, typescript, angular, android, aws, y con experiencia en manejo de herramientas como K6, JMeter, Cypress, pruebas de regresión visual, técnicas de generación de datos, proveedor cloud con disponibilidad de 8 horas diarias, durante 8 semanas para un total de 320 horas. 
+
+ 
+
+Recursos Computacionales 
+
+Estaciones de Trabajo 
+
+Hardware: 
+
+Procesador: Apple M2 o Intel Core i7/i9 o AMD Ryzen 7/9 (mínimo 6-8 núcleos). 
+
+Memoria RAM: 16 GB. 
+
+Almacenamiento: SSD de 1 TB. 
+
+Sistema Operativo: Cada desarrollador puede elegir según sus preferencias (Windows, macOS, o Linux), siempre que sea compatible con las herramientas de desarrollo utilizadas. 
+
+Infraestructura de Desarrollo 
+
+Servidores Locales/Remotos para Desarrollo: 
+
+Cloud Infrastructure: AWS, Azure, o Google Cloud. 
+
+Instancias de Desarrollo: 1-2 instancias EC2 (o equivalente). 
+
+Uso: Despliegue de entornos de desarrollo y pruebas automatizadas (CI/CD). 
+
+Base de Datos: 
+
+RDS o equivalente: Servicio de base de datos administrado en la nube (PostgreSQL). 
+
+Recursos: 4-8 vCPUs, 16-32 GB RAM, 100-200 GB SSD. 
+
+Backup & Recovery: Planificar backups automáticos diarios. 
+
+3. Recursos para Pruebas y CI/CD 
+
+CI/CD Pipeline: 
+
+Jenkins/GitLab CI/CircleCI: Configurar pipelines para pruebas automatizadas y despliegues continuos. 
+
+Agentes de CI: Al menos 2-3 máquinas virtuales/instancias dedicadas para ejecutar pruebas: 
+
+vCPUs: 4-8 
+
+RAM: 16-32 GB 
+
+Almacenamiento: 50-100 GB SSD por agente. 
+
+ 
+
+Recursos Económicos para la contratación de servicios/personal: 
+
+Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante ocho (8) semanas (dos meses), con un costo promedio de 10 dólares la hora según el siguiente sitio web (https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm) para un valor aproximado de $3840. 
