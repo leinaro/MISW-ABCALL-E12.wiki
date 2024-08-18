@@ -19,6 +19,13 @@
 
 - **Restricción 2:** La integración de la aplicación debe ser realizada mediante APIs REST o GraphQL, asegurando la actualización en tiempo real de la información crítica como el portafolio de productos y datos de usuarios.
 
+- python con flask
+- Angular 
+- Typescript
+- Kotlin
+- PostgreSQL
+- Docker
+
 
 ## Requisitos de calidad
 
