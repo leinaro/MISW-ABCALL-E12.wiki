@@ -12,3 +12,24 @@ Proveer la operación de un centro del servicio al cliente para el segmento de p
 Riesgo de integración tecnológica: Las empresas pueden enfrentar dificultades al integrar sus sistemas con los de ABCall, especialmente si tienen infraestructuras de TI limitadas o desactualizadas. 
 
 Riesgo de satisfacción del cliente: Si ABCall no maneja adecuadamente las llamadas o los incidentes, esto podría resultar en una disminución de la satisfacción del cliente y la pérdida de confianza en el servicio, lo que afectaría la reputación tanto de ABCall como de las empresas clientes. 
+
+### Restricciones de tecnologia
+- Mecanismos de integración de Apis basados en REST y GraphQL 
+
+### Restricciones de negocio
+- Se tiene un presupuesto para llevar a cabo el diseño de la arquitectura en 8 semanas con un equipo de 4 personas 
+
+- Se tiene un presupuesto para llevar a cabo el desarrollo de la prueba del producto en 8 semanas con un equipo de 4 desarrolladores 
+
+- Las 16 semanas para la realización no son negociables por que de ello depende la recaudación de inversión. 
+
+
+
+
+### Modelo de contexto
+![Diagrama de contexto (1)](https://github.com/user-attachments/assets/12e88bec-6bb4-48d2-8bc0-0003a7383871)
+
+
+### Modelo de componentes
+![Componentes (1)](https://github.com/user-attachments/assets/7f340ad4-0fa9-4023-ae12-32a0efd1591d)
+
