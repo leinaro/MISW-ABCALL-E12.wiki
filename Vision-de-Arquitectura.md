@@ -19,12 +19,9 @@ Restricción 1: La solución debe ser desplegada en la nube, garantizando la esc
 Restricción 2: La integración de la aplicación debe ser realizada mediante APIs REST o GraphQL, asegurando la actualización en tiempo real de la información crítica como el portafolio de productos y datos de usuarios.
 
 ### Restricciones de negocio
-- Se tiene un presupuesto para llevar a cabo el diseño de la arquitectura en 8 semanas con un equipo de 4 personas 
+Restricción 1: El proyecto debe ser desarrollado y entregado en un plazo máximo de 16 semanas, donde las primeras 8 semanas estarán dedicadas al diseño de la arquitectura y las siguientes 8 semanas al desarrollo de la primera versión funcional.
 
-- Se tiene un presupuesto para llevar a cabo el desarrollo de la prueba del producto en 8 semanas con un equipo de 4 desarrolladores 
-
-- Las 16 semanas para la realización no son negociables por que de ello depende la recaudación de inversión. 
-
+Restricción 2: El presupuesto disponible es limitado, permitiendo solo un equipo de 4 personas para arquitectura durante las primeras 8 semanas y un equipo de desarrollo de 4 personas durante las últimas 8 semanas.
 
 
 
