@@ -141,3 +141,13 @@ Se busca seguir la estrategia de distribución de esfuerzo, pirámide de automat
 - **Pruebas de Sistema**: 35% (pruebas de sistema en aplicaciones web y móvil).
 - **Pruebas de Aceptación**: 15% (escenarios de validación de datos con generación de datos apriori).
 - **Pruebas de Carga y Estrés**: 10% (pruebas de carga en la funcionalidad de Gestión y monitoreo de incidentes).
+
+![piramide](https://github.com/user-attachments/assets/c51cebd3-d522-4774-b8f8-49eba48f0c9b)
+
+![esfuerzo1](https://github.com/user-attachments/assets/f12450c8-badf-49d8-b243-70f85d9d7d10)
+
+![esfuerzo2](https://github.com/user-attachments/assets/aad991ec-af06-4d1e-bec2-220063ea5203)
+
+
+
+
