@@ -24,7 +24,7 @@ Restricción 1: El proyecto debe ser desarrollado y entregado en un plazo máxim
 Restricción 2: El presupuesto disponible es limitado, permitiendo solo un equipo de 4 personas para arquitectura durante las primeras 8 semanas y un equipo de desarrollo de 4 personas durante las últimas 8 semanas.
 
 ### Esfuerzo estimado para construir la aplicación.
-ABCall tiene un plazo de 16 semanas para desarrollar y presentar un prototipo funcional. Durante las primeras 8 semanas, un equipo de arquitectura de 4 personas dedicará 32 horas/hombre por semana, lo que suma un total de 256 horas/hombre para diseñar el sistema, incluidas pruebas de concepto.
+ABCall tiene un plazo de 16 semanas para desarrollar y presentar un prototipo funcional. Durante las primeras 8 semanas, un equipo de arquitectura de 4 personas dedicará 32 horas/hombre por semana, lo que suma un total de 256 horas/hombre para diseñar el sistema.
 
 En las siguientes 8 semanas, un equipo de desarrollo de 4 personas contribuirá con 32 horas/hombre por semana, alcanzando otras 256 horas/hombre para implementar una primera versión de la aplicación, enfocándose en las funcionalidades más críticas del portal web y la aplicación móvil.
 
