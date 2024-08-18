@@ -100,8 +100,8 @@ Se definió la duración del plan de pruebas de ocho (8) semanas, la distribuci�
 
 ### 2.3. Presupuesto de pruebas:
 
-- **Recursos Humanos**: Cuatro (4) Ingenieros senior full stack con experiencia en desarrollo, diseño y automatización de pruebas, habilidades en python, kotlin, typescript, angular, android, aws, y con experiencia en manejo de herramientas como K6, JMeter, Cypress, pruebas de regresión visual, técnicas de generación de datos, proveedor cloud con disponibilidad de 8 horas diarias, durante 8 semanas para un total de 320 horas.
-- **Recursos Computacionales**:
+- ** 2.3.1 Recursos Humanos**: Cuatro (4) Ingenieros senior full stack con experiencia en desarrollo, diseño y automatización de pruebas, habilidades en python, kotlin, typescript, angular, android, aws, y con experiencia en manejo de herramientas como K6, JMeter, Cypress, pruebas de regresión visual, técnicas de generación de datos, proveedor cloud con disponibilidad de 8 horas diarias, durante 8 semanas para un total de 320 horas.
+- ** 2.3.2 Recursos Computacionales**:
   - **Estaciones de Trabajo**:
     - Procesador: Apple M2 o Intel Core i7/i9 o AMD Ryzen 7/9 (mínimo 6-8 núcleos).
     - Memoria RAM: 16 GB.
@@ -118,8 +118,8 @@ Se definió la duración del plan de pruebas de ocho (8) semanas, la distribuci�
       - Jenkins/GitLab CI/CircleCI: Configurar pipelines para pruebas automatizadas y despliegues continuos.
       - Agentes de CI: Al menos 2-3 máquinas virtuales/instancias dedicadas para ejecutar pruebas.
 
-- **Recursos Económicos para la contratación de servicios/personal**:
-  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante ocho (8) semanas (dos meses), con un costo promedio de 10 dólares la hora.
+- ** 2.3.3 Recursos Económicos para la contratación de servicios/personal**:
+  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante ocho (8) semanas (dos meses), con un costo promedio de 10 dólares la hora según el siguiente sitio web ([glassdoor](https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm)) para un valor aproximado de $3840. 
 
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
