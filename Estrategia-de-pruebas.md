@@ -132,12 +132,19 @@ Se definió la duración del plan de pruebas de ocho (8) semanas, la distribuci�
 
 ### 2.5. Distribución de Esfuerzo:
 
-Se busca seguir la estrategia de distribución de esfuerzo, pirámide de automatización propuesta por Alister Scott.
+Se busca seguir la estrategia de distribución de esfuerzo, pirámide de automatización propuesta por Alister scott en donde: 
+ 
+Se asignarán 250 horas para la configuración de pruebas unitarias y la implementación de pipelines de CI/CD. Los desarrolladores integrarán estas pruebas como parte de su trabajo, y un ingeniero senior aportará 16 horas adicionales para configurar el pipeline, que ejecutará automáticamente las pruebas unitarias tras cada push en el repositorio.  
 
-- **Pruebas Unitarias y CI/CD**: 40% (automatización de pruebas unitarias).
-- **Pruebas de Sistema**: 35% (pruebas de sistema en aplicaciones web y móvil).
-- **Pruebas de Aceptación**: 15% (escenarios de validación de datos con generación de datos apriori).
-- **Pruebas de Carga y Estrés**: 10% (pruebas de carga en la funcionalidad de Gestión y monitoreo de incidentes).
+Para el diseño y automatización de pruebas de sistema, integración y aceptación, se destinarán 58 horas. Los ingenieros senior dedicarán estas horas a crear escenarios de prueba, incluyendo la validación de campos con datos apriori.  
+
+Además, se emplearán 58 horas en el diseño y la implementación de pruebas de regresión visual para las funcionalidades core de la aplicación móvil. 
+
+Se dedicarán 39 horas a pruebas end to end manuales. para todas las funcionalidades core.  
+
+Mensualmente, los desarrolladores senior tendrán 640 horas dedicadas a su trabajo, con 640 horas destinadas a la ejecución de pipelines de los desarrolladores. Durante la primera semana, se requerirán 216 horas adicionales para ejecutar las pruebas de rendimiento en la infraestructura de cloud. 
+
+Estos esfuerzos corresponden al 65% del tiempo total dedicado a pruebas unitarias y CI/CD, 15% al diseño y automatización de pruebas de sistema, integración y aceptación, 15% a las pruebas de regresión visual, y 5% a pruebas end to end manuales. 
 
 ![piramide](https://github.com/user-attachments/assets/c51cebd3-d522-4774-b8f8-49eba48f0c9b)
 
