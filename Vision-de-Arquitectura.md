@@ -14,7 +14,9 @@ Riesgo de integración tecnológica: Las empresas pueden enfrentar dificultades 
 Riesgo de satisfacción del cliente: Si ABCall no maneja adecuadamente las llamadas o los incidentes, esto podría resultar en una disminución de la satisfacción del cliente y la pérdida de confianza en el servicio, lo que afectaría la reputación tanto de ABCall como de las empresas clientes. 
 
 ### Restricciones de tecnologia
-- Mecanismos de integración de Apis basados en REST y GraphQL 
+Restricción 1: La solución debe ser desplegada en la nube, garantizando la escalabilidad y alta disponibilidad del sistema.
+
+Restricción 2: La integración de la aplicación debe ser realizada mediante APIs REST o GraphQL, asegurando la actualización en tiempo real de la información crítica como el portafolio de productos y datos de usuarios.
 
 ### Restricciones de negocio
 - Se tiene un presupuesto para llevar a cabo el diseño de la arquitectura en 8 semanas con un equipo de 4 personas 
