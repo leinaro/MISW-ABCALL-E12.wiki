@@ -8,9 +8,10 @@ ABCall busca proporcionar a pequeñas y medianas empresas una solución integral
 - Pequeñas y medianas empresas: Externalizar el servicio de atención al cliente de manera eficiente, garantizando un manejo adecuado de las llamadas y la gestión de incidentes, con opciones de escalamiento automatizado y seguimiento a través de una aplicación. 
 
 ### Riesgos 
-Riesgo de integración tecnológica: Las empresas pueden enfrentar dificultades al integrar sus sistemas con los de ABCall, especialmente si tienen infraestructuras de TI limitadas o desactualizadas. 
+Riesgo de integración tecnológica: La integración de los sistemas de las empresas clientes con la plataforma de ABCall podría presentar desafíos significativos, especialmente si los clientes tienen infraestructuras de TI limitadas, desactualizadas, o incompatibles. Esto podría resultar en retrasos en la implementación, mayores costos de integración, o incluso en la imposibilidad de ofrecer una solución totalmente funcional. 
 
-Riesgo de satisfacción del cliente: Si ABCall no maneja adecuadamente las llamadas o los incidentes, esto podría resultar en una disminución de la satisfacción del cliente y la pérdida de confianza en el servicio, lo que afectaría la reputación tanto de ABCall como de las empresas clientes. 
+Riesgo de seguridad y privacidad: Dado que ABCall manejará información sensible de las empresas y sus clientes, cualquier brecha de seguridad podría tener graves consecuencias, como la pérdida de datos, multas regulatorias, y daño a la reputación de la empresa. La falta de cumplimiento con normativas de protección de datos también representa un riesgo significativo.
+
 
 ### Restricciones de tecnologia
 Restricción 1: La solución debe ser desplegada en la nube, garantizando la escalabilidad y alta disponibilidad del sistema.
