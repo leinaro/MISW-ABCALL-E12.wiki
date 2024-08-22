@@ -11,6 +11,8 @@
 * [Visión de arquitectura](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vision-de-Arquitectura)
 
 # Semana 3
+* [Escenarios de calidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Escenarios-calidad)
+
 # Semana 4
 # Semana 5
 # Semana 6
