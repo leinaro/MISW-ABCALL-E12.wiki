@@ -30,4 +30,19 @@
 
 ### Integridad
 
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Gestor de de atencion al cliente | Actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente sin perdida de informacion | 7x24x365 |
+
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Usuario empresarial | Subir informacion confidencial de los clientes | sistema | operación normal | Se encripten los datos durante el proceso de almacenamiento | 7x24x365 |
+
 ### Latencia
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Operador del call center | Ingresar el numero de identificacion del cliente | sistema | operación normal | Toda la informacion relevante aparezca en la pantalla  | menos de 1.5 segundos |
+
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Usuario | Consulta del estado de un incidente en la app movil | sistema | operación normal | Se recibe la actualizacion inmediata sobre el progreso del incidente. | menos de 2 segundos |
