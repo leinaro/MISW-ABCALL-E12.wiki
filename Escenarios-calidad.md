@@ -51,3 +51,8 @@
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
 | Usuario | Consulta del estado de un incidente en la app movil | sistema | operación normal | Se recibe la actualizacion inmediata sobre el progreso del incidente. | menos de 2 segundos |
+
+#### Escenario 3
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Cliente ABCall| Consulta de mi facturacion| sistema | operación normal | Se accede a la informacion del adeudo y los cargos realizados | menos de 2 segundos |
