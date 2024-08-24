@@ -55,4 +55,4 @@
 #### Escenario 3
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Cliente ABCall| Consulta de mi facturacion| sistema | operación normal | Se accede a la informacion del adeudo y los cargos realizados | menos de 2 segundos |
+| Cliente | Consulta de mi facturacion| sistema | operación normal | Se accede a la informacion del adeudo y los cargos realizados | menos de 2 segundos |
