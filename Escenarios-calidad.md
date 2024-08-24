@@ -34,12 +34,12 @@
 
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Gestor de de atencion al cliente | Actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente sin perdida de informacion | 7x24x365 |
+| Gestor de de atencion al cliente | Actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente sin perdida de informacion | 100% de las veces |
 
 #### Escenario 2
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Usuario empresarial | Subir informacion confidencial de los clientes | sistema | operación normal | Se encripten los datos durante el proceso de almacenamiento | 7x24x365 |
+| Usuario | Subir informacion confidencial de los clientes | sistema | operación normal | Se cifren los datos durante el proceso de almacenamiento | 100% de las veces |
 
 ### Latencia
 #### Escenario 1
