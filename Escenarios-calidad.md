@@ -50,7 +50,7 @@
 #### Escenario 2
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Usuario | Consulta del estado de un incidente en la app movil | sistema | operación normal | Se recibe la actualizacion inmediata sobre el progreso del incidente. | menos de 2 segundos |
+| Cliente| Solicitud de informes consolidados con filtros particulares | sistema | operación normal | El reporte se genera y envia | menos de 2 segundos |
 
 #### Escenario 3
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
