@@ -34,7 +34,7 @@
 
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Gestor de de atencion al cliente | El gestor autorizado realiza la actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente | 100% de las veces |
+| Gestor de atencion al cliente | El gestor autorizado realiza la actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente | 100% de las veces |
 
 #### Escenario 2
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
