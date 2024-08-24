@@ -34,12 +34,12 @@
 
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Gestor de de atencion al cliente | Actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente sin perdida de informacion | 100% de las veces |
+| Gestor de de atencion al cliente | El gestor autorizado realiza la actualizacion de un incidente | sistema | operación normal | Los datos se guardan correctamente | 100% de las veces |
 
 #### Escenario 2
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| Usuario | Subir informacion confidencial de los clientes | sistema | operación normal | Se cifren los datos durante el proceso de almacenamiento | 100% de las veces |
+| sistema ABCall | Solo servicios autorizados suben informacion relacionada a mensajes, chats y llamadas | sistema | operación normal | Los datos se almacenan correctamente | 100% de las veces |
 
 ### Latencia
 #### Escenario 1
