@@ -14,7 +14,8 @@
 * [Escenarios de calidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Escenarios-calidad)
 * [Frameworks ambientes](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Frameworks-y-ambientes)
 * [Calculo de la velocidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Calculo-de-la-velocidad)
-* [Documento de estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas)
+* [Documento de estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-3)
+
 
 # Semana 4
 # Semana 5
