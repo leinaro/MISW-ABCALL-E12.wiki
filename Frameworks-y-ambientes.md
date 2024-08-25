@@ -1,10 +1,34 @@
 # Herramientas, Frameworks y Ambientes
 ## Frameworks para Componente Web
 ## Angular:
-Angular es un framework de desarrollo web utilizado para crear aplicaciones de una sola página (SPA, por sus siglas en inglés). Es muy estructurado, permite la creación de interfaces de usuario interactivas y escalables, y ofrece un soporte robusto para pruebas, modularidad y mantenimiento del código. Gracias a su amplia adopción, cuenta con una comunidad activa y un extenso ecosistema de herramientas.
+Para la aplicación FrontEnd seleccionamos el framework Angular, es un framework de desarrollo web utilizado para crear aplicaciones de una sola página (SPA, por sus siglas en inglés). Es ideal para construir aplicaciones web dinámicas y escalables. 
+
+### ventajas: 
+* tiene un enfoque basado en TypeScript, que mejora la mantenibilidad y escalabilidad del código,
+* su capacidad para crear interfaces de usuario altamente interactivas mediante componentes modulares.
+* ofrece herramientas integradas como enrutamiento y gestión de estado, facilitando el desarrollo de aplicaciones complejas.
+### desventajas: 
+* curva de aprendizaje pronunciada debido a su complejidad.
+* necesidad de mantener actualizadas sus versiones para aprovechar nuevas características y mejoras de rendimiento.
 
 ## Python:
-Python es un lenguaje de programación versátil y potente, utilizado en el desarrollo web a través de frameworks como Django y Flask. Facilita la creación rápida de aplicaciones web gracias a su sintaxis clara y sencilla, así como a su extensa colección de bibliotecas. Python es ampliamente reconocido por su facilidad de aprendizaje y su capacidad para integrarse con diferentes tecnologías, lo que lo convierte en una opción popular para proyectos de desarrollo web.
+Para el desarrollo de los microservicios utilizaremos el lenguaje de programación **python**
+
+Es un lenguaje de programación de alto nivel, conocido por su sintaxis simple y legible, que facilita el desarrollo rápido y eficiente de aplicaciones. Su amplia comunidad y ecosistema de bibliotecas ofrecen soluciones para una variedad de campos, como desarrollo web, ciencia de datos e inteligencia artificial. Python es muy versátil y accesible tanto para principiantes como para desarrolladores experimentados, siendo compatible con múltiples plataformas, lo que permite una mayor portabilidad en los proyectos.
+
+Ventajas:
+
+* Sintaxis simple y legible: Facilita la escritura y comprensión del código.
+* Amplia comunidad y ecosistema de bibliotecas: Ofrece soluciones para una gran variedad de aplicaciones.
+* Versatilidad: Se puede usar en muchos campos, desde desarrollo web hasta inteligencia artificial.
+* Facilidad de aprendizaje: Ideal tanto para principiantes como para desarrolladores avanzados.
+* Soporte multiplataforma: Funciona en diferentes sistemas operativos, facilitando la portabilidad de aplicaciones.
+
+Desventajas:
+* Rendimiento inferior: Python puede ser más lento que otros lenguajes como C++ o Java.
+* Gestión de la concurrencia: El Global Interpreter Lock (GIL) puede limitar la ejecución paralela de hilos.
+* Consumo de memoria: Python tiende a consumir más memoria, lo que puede ser un problema en entornos con recursos limitados.
+* Dependencia de versiones: Las diferencias entre versiones pueden causar incompatibilidades y complicar la migración del código.
 
 ## Frameworks para Componente Móvil
 ## Kotlin:
