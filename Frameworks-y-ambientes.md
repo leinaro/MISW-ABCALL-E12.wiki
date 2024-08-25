@@ -1,13 +1,13 @@
 # Herramientas, Frameworks y Ambientes
 ## Frameworks para Componente Web
-Angular:
+## Angular:
 Angular es un framework de desarrollo web utilizado para crear aplicaciones de una sola página (SPA, por sus siglas en inglés). Es muy estructurado, permite la creación de interfaces de usuario interactivas y escalables, y ofrece un soporte robusto para pruebas, modularidad y mantenimiento del código. Gracias a su amplia adopción, cuenta con una comunidad activa y un extenso ecosistema de herramientas.
 
 ## Python:
 Python es un lenguaje de programación versátil y potente, utilizado en el desarrollo web a través de frameworks como Django y Flask. Facilita la creación rápida de aplicaciones web gracias a su sintaxis clara y sencilla, así como a su extensa colección de bibliotecas. Python es ampliamente reconocido por su facilidad de aprendizaje y su capacidad para integrarse con diferentes tecnologías, lo que lo convierte en una opción popular para proyectos de desarrollo web.
 
 ## Frameworks para Componente Móvil
-Kotlin:
+## Kotlin:
 Kotlin es el lenguaje de programación preferido para el desarrollo de aplicaciones móviles en Android. Ofrece una sintaxis concisa y moderna, mejorando la productividad del desarrollador y reduciendo el riesgo de errores. Kotlin se integra perfectamente con las bibliotecas y herramientas de Android, permitiendo un desarrollo eficiente y escalable de aplicaciones nativas. Su compatibilidad total con Java también facilita la migración de proyectos existentes.
 
 ## Proveedor Cloud
@@ -23,6 +23,3 @@ Cypress es una herramienta de prueba de front-end de próxima generación creada
 
 ## Mobile Espresso:
 Espresso es un framework de pruebas para aplicaciones móviles en Android, que permite realizar pruebas de la interfaz de usuario (UI) de manera rápida y precisa. Desarrollado por Google, Espresso se integra perfectamente con Android Studio y permite la escritura de pruebas de navegación y funcionalidad, asegurando que las interacciones del usuario en la aplicación se comporten como se espera.
-
-## Apache JMeter:
-Apache JMeter es una herramienta de código abierto diseñada para realizar pruebas de rendimiento, carga y estrés en aplicaciones web y servicios. Es capaz de simular una carga pesada en un servidor, red u objeto para evaluar su resistencia bajo condiciones extremas. JMeter es ampliamente utilizado para pruebas en protocolos web, servicios REST y SOAP, bases de datos y más.
