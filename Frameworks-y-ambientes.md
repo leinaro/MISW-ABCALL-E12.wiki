@@ -49,7 +49,11 @@ Kotlin es un lenguaje de programación moderno y conciso, desarrollado por JetBr
 
 ## Proveedor Cloud
 Google Cloud Platform (GCP):
-Este despliegue utiliza una combinación de servicios de Google Cloud Platform para garantizar alta disponibilidad, escalabilidad y seguridad en la entrega de aplicaciones tanto web como móviles. La arquitectura modular permite un desarrollo ágil, con la posibilidad de integrar y escalar los servicios según las necesidades del proyecto.
+
+![modelo de despliegue](https://github.com/user-attachments/assets/9491d335-58a3-44a8-865a-2f66456eacbd)
+
+
+Nuestro modelo de despliegue utiliza una combinación de servicios de Google Cloud Platform para garantizar alta disponibilidad, escalabilidad y seguridad en la entrega de aplicaciones tanto web como móviles. La arquitectura modular permite un desarrollo ágil, con la posibilidad de integrar y escalar los servicios según las necesidades del proyecto.
 
 Servicios GCP que se utilizarán
 * API Gateway:
