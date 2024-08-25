@@ -104,7 +104,6 @@ Dependencia de Google Play Store para distribución.
 
 # Frameworks para Pruebas
 ## K6:
-Descripción del Framework K6
 Para las pruebas de estrés y de carga usaremos el framework K6.
 
 K6 es un framework poderoso y flexible para realizar pruebas de carga y rendimiento, adecuado para equipos de desarrollo que buscan identificar y resolver problemas de escalabilidad y estabilidad en sus aplicaciones. Su fácil integración con procesos de CI/CD y su capacidad para simular altos volúmenes de tráfico lo convierten en una herramienta valiosa para proyectos modernos. Sin embargo, la creación de scripts complejos puede requerir un mayor conocimiento técnico, y puede no ser la mejor opción para pruebas de UI o para aquellos que necesitan integración avanzada con herramientas externas. El costo de recursos computacionales también debe ser considerado al planificar pruebas a gran escala.
