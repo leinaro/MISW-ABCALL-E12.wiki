@@ -3,7 +3,7 @@
 ## 1. Aplicación Bajo Pruebas
 
 ### 1.1. Nombre Aplicación: ABCall  
-### 1.2. Versión: 1.0  
+### 1.2. Versión: 2.0  
 ### 1.3. Descripción:
 La aplicación de ABCall es una plataforma integral de gestión de servicios de atención al cliente, diseñada para pequeñas y medianas empresas que buscan tercerizar los centros de atención de quejas y reclamos (PQR). La aplicación permite manejar llamadas entrantes y salientes, realizar tareas de aprendizaje automático e inteligencia artificial generativa. Ofrece a los clientes de ABCall la posibilidad de configurar los flujos de trabajo, gestionar incidentes (PQR), acceder a monitoreo y realizar análisis predictivos en tiempo real. La aplicación maneja grandes volúmenes de interacciones, garantizando seguridad y alta disponibilidad, y soporta múltiples canales de comunicación, como llamadas telefónicas, chatbot y correo electrónico.
 
