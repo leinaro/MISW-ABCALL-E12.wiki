@@ -90,7 +90,8 @@ La velocidad del equipo para el sprint actual se calcula utilizando la fórmula 
 
 ## Historias estimadas
 
-Para los 96 puntos de historias, priorizamos las historias en Jira https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog
+Para los 96 puntos de historias, estimamos y priorizamos las historias en Jira https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog
 
-<img width="1263" alt="Screenshot 2024-08-27 at 9 27 28 PM" src="https://github.com/user-attachments/assets/536866cb-322a-479a-8e51-edc67c13290a">
+<img width="913" alt="Screenshot 2024-08-27 at 10 13 07 PM" src="https://github.com/user-attachments/assets/a7b4ba8d-0dd5-480f-9aba-0413fcded17d">
+
 
