@@ -39,7 +39,7 @@
 #### Escenario 2
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
-| sistema ABCall | Solo servicios autorizados suben informacion relacionada a mensajes, chats y llamadas | sistema | operación normal | Los datos se almacenan correctamente | 100% de las veces |
+| sistema ABCall | guardar informacion relacionada con mensajes, chats y llamadas | sistema | operación normal | Solo servicios autorizados suben informacion relacionada a mensajes, chats y llamadas | 100% de las veces |
 
 ### Latencia
 #### Escenario 1
