@@ -86,13 +86,11 @@ La velocidad del equipo para el sprint actual se calcula utilizando la fórmula 
 **La velocidad del equipo para el sprint actual es de 24 puntos. Este valor se ha obtenido aplicando la fórmula de velocidad, que toma en cuenta las horas asignadas al sprint y las horas estimadas por historia de usuario. Una velocidad de 24 puntos sugiere que el equipo tiene la capacidad de completar una cantidad significativa de trabajo en el sprint. Esta métrica es útil para planificar futuros sprints, permitiendo ajustes en la carga de trabajo y mejorando la precisión en la estimación de la capacidad del equipo. Un seguimiento continuo de esta velocidad ayudará a ajustar las expectativas y optimizar la gestión del proyecto a medida que avanza.**
 
 **Las 8 semanas de trabajo planeadas equivalen a 4 sprints, donde realizaremos 96 puntos de historia de usuario.**
-***
 
 
+## Historias estimadas
 
+Para los 96 puntos de historias, priorizamos las historias en Jira https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog
 
+<img width="1263" alt="Screenshot 2024-08-27 at 9 27 28 PM" src="https://github.com/user-attachments/assets/536866cb-322a-479a-8e51-edc67c13290a">
 
-
-
-
-***
