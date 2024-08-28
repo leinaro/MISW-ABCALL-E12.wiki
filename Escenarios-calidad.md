@@ -56,3 +56,9 @@
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
 | Cliente | Consulta de la facturacion | sistema | operación normal | Se accede a la informacion del adeudo y los cargos realizados | menos de 2 segundos |
+
+### Confidencialidad
+#### Escenario 1
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Usuario | generacion de reporte | sistema | operación normal | Solo los usuarios con roles permitidos pueden generar reportes | 100% de las veces |
