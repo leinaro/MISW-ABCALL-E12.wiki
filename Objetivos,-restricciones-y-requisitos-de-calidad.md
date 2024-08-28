@@ -49,4 +49,4 @@
 | 5 | Integridad  | Como usuario empresarial, cuando esté subiendo información confidencial de mis clientes a la plataforma dado que el sistema opera normalmente, quiero que se encripten los datos durante el proceso de almacenamiento. Esto debe suceder 7x24x365 |
 | 6 | Integridad  | Como gestor de atención al cliente, cuando esté actualizando la información de un incidente dado que el sistema opera normalmente, quiero que el sistema asegure que los datos se guarden correctamente sin pérdida de información. Esto debe suceder 7x24x365 |
 | 7 | Latencia | Como cliente de ABCall, cuando consulte el detalle de mi facturación dado que el sistema opera normalmente, quiero poder acceder a la información de cuánto adeudo y los cargos realizados. Esto debe suceder en menos de 2 segundos |
-
+| 8 | Confidencialidad | Como cliente de ABCall, cuando genere algún reporte dado que el sistema opera normalmente, no quiero que los usuarios puedan ver los reportes. Esto debe suceder el 100% de las veces |
