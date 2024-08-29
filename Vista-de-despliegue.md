@@ -30,15 +30,15 @@ El estilo arquitectónico principal es una arquitectura de microservicios desple
 
 Las decisiones de diseño se han tomado con el objetivo claro de maximizar la disponibilidad, minimizar la latencia, asegurar la integridad y confidencialidad de los datos, y garantizar la escalabilidad y facilidad de integración:
 
-- **Alta Disponibilidad:** La redundancia en servicios críticos y la segmentación en zonas aseguran que el sistema permanezca operativo incluso ante fallos en alguno de sus componentes. Esto es clave para mantener el servicio siempre disponible.
+- **Disponibilidad:** La redundancia en servicios críticos y la segmentación en zonas aseguran que el sistema permanezca operativo incluso ante fallos en alguno de sus componentes. Esto es clave para mantener el servicio siempre disponible.
 
-- **Latencia Reducida:** La distribución en diferentes zonas geográficas o lógicas permite que las solicitudes se manejen en el entorno más cercano al origen, reduciendo así la latencia y mejorando la respuesta del sistema.
+- **Latencia:** La distribución en diferentes zonas geográficas o lógicas permite que las solicitudes se manejen en el entorno más cercano al origen, reduciendo así la latencia y mejorando la respuesta del sistema.
 
-- **Integridad de Datos:** La decisión de separar las bases de datos por zona mejora la integridad, ya que cada zona maneja sus propios datos de manera consistente, reduciendo el riesgo de conflictos o inconsistencias.
+- **Integridad:** La decisión de separar las bases de datos por zona mejora la integridad, ya que cada zona maneja sus propios datos de manera consistente, reduciendo el riesgo de conflictos o inconsistencias.
 
 - **Confidencialidad:** La segmentación y manejo independiente de los datos en cada zona, junto con el control centralizado a través del API Gateway, refuerza la confidencialidad, asegurando que solo los usuarios autorizados puedan acceder a los datos sensibles.
 
-- **Escalabilidad Flexible:** Con Kubernetes, el sistema puede escalar de manera dinámica, añadiendo más pods cuando la demanda lo requiera, lo que asegura que el sistema pueda crecer sin comprometer la disponibilidad o la latencia.
+- **Escalabilidad:** Con Kubernetes, el sistema puede escalar de manera dinámica, añadiendo más pods cuando la demanda lo requiera, lo que asegura que el sistema pueda crecer sin comprometer la disponibilidad o la latencia.
 
 - **Facilidad de Integración:** El uso de microservicios y un API Gateway facilita la integración con otros sistemas o servicios, permitiendo que nuevas funcionalidades se añadan de manera modular sin afectar al resto de la arquitectura.
 
