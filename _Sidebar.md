@@ -19,6 +19,7 @@
 
 # Semana 4
 
+* [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
 * [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
 
 # Semana 5
