@@ -8,25 +8,23 @@ El estilo arquitectónico principal es una arquitectura de microservicios desple
 
 ### Tacticas de arquitectura
 
-• API Gateway
-• Balanceador de carga
-• Identificación basada en certificados(Certificador)
-• Control de acceso (Autenticador)
+* API Gateway
+* Balanceador de carga
+* Control de acceso (Autenticador, Autorizador)
 
 ### Patrones utilizados
 
 - **Api Gateway:**  usamos  un  **Api  Gateway**  como  táctica  de **seguridad** para  concentrar  en  un  solo  punto  el  manejo  de  la autenticación y autorización. 
-- **Authenticator/Authorizator:** Agregamos el componente Autorizador y Autenticador como tácticas para Autenticar actores y Autorizar actores. El componente Autenticador se encarga de identificar a los clientes Mobile y Web generando tokens de autenticación(JWT) basados en sus credenciales.
+- **Authenticator/Authorizator:** Agregamos el componente Autorizador y Autenticador como tácticas para Autenticar actores y Autorizar actores.
 El componente Autorizador valida el token de autenticación y según el rol del cliente le da acceso a ciertos recursos, en el caso de los candidatos, pueden acceder a las ofertas a las que han aplicado y en el caso de las empresas cliente, pueden crear ofertas para un proyecto que incluya vacantes y habilidades requeridas.
-- **Load Balancer:** Usamos un **balanceador de carga** para mejorar la **escalabilidad** y **disponiblidad** del sistema, permite que la aplicación maneje más usuarios o más tráfico al distribuir la carga entre varios servidores y ayuda a asegurar que el sistema siga funcionando incluso si uno o más servidores fallan, redirigiendo el tráfico a otros servidores.
+- **Load Balancer:** Usamos un **balanceador de carga** para mejorar la **escalabilidad** y **disponiblidad** del sistema.
 
 ### Razonamiento desiciones tomadas
 
-- **Api Gateway:**  El **api gateway** se encargará  
-- **Authenticator/Authorizator:** Agregamos el componente Autorizador y Autenticador como tácticas para Autenticar actores y Autorizar actores. El componente Autenticador se encarga de identificar a los clientes Mobile y Web generando tokens de autenticación(JWT) basados en sus credenciales.
-El componente Autorizador valida el token de autenticación y según el rol del cliente le da acceso a ciertos recursos, en el caso de los candidatos, pueden acceder a las ofertas a las que han aplicado y en el caso de las empresas cliente, pueden crear ofertas para un proyecto que incluya vacantes y habilidades requeridas.
- 
-- **Load Balancer:** Usamos un **balanceador de carga** para mejorar la **escalabilidad** y **disponiblidad** del sistema, permite que la aplicación maneje más usuarios o más tráfico al distribuir la carga entre varios servidores y ayuda a asegurar que el sistema siga funcionando incluso si uno o más servidores fallan, redirigiendo el tráfico a otros servidores.
+- **Api Gateway:**  El **api gateway** se encargará de recibir las peticiones enviadas desde el balanceador de carga y redirigirlas a los servicios de Gestión de clientes, Gestión de reportes, Gestión de incidencias y Gestión de fidelización.  
+- **Authenticator/Authorizator:** El componente Autenticador se encarga de identificar a los clientes Mobile y Web generando tokens de autenticación(JWT) basados en sus credenciales.
+El componente Autorizador valida el token de autenticación y según el rol del cliente le da acceso a ciertos recursos, en el caso de los usuarios solo pueden acceder a sus incidencias, los agentes pueden crear incidencias en el sistema y ver el estado de las incidencias que se han creado en el sistema, En el caso de los clientes pueden ver y generar reportes.
+- **Load Balancer:** Permite que la aplicación maneje más usuarios o más tráfico al distribuir la carga entre varios servidores y ayuda a asegurar que el sistema siga funcionando incluso si uno o más servidores fallan, redirigiendo el tráfico a otros servidores.
 
 
 
