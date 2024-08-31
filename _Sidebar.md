@@ -26,7 +26,6 @@
 * [Experimento 1]()
 * [Experimento 2]()
 * [Experimento 3]()
-# Semana 5
-# Semana 6
-# Semana 7
+
+# Semana 6 y 7 
 # Semana 8
