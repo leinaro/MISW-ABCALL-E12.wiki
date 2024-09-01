@@ -20,7 +20,7 @@ Además, al implementar estrategias de procesamiento asíncrono, como el uso de 
 
 - **Procesamiento Asíncrono**: Para mejorar la capacidad de respuesta del sistema, se implementa procesamiento asíncrono en operaciones que no requieren respuesta inmediata, como las notificaciones a usuarios.
 
-- **Excpetion Handling** : Un sistema especializado que captura y gestiona excepciones en tiempo real. 
+- **Exception Handling** : Un sistema especializado que captura y gestiona excepciones en tiempo real. 
 
 ### Patrones utilizados
 
