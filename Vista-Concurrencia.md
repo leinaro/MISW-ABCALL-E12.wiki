@@ -1,6 +1,8 @@
 ## Vista Concurrencia
 
-![Concurrencia drawio](https://github.com/user-attachments/assets/cc5bf7bf-69a9-4f81-abb0-5917dae311e5)
+![Concurrencia](https://github.com/user-attachments/assets/f5506f98-0789-4264-b00a-a758b720b995)
+![ConcurrenciaConfidencialidad](https://github.com/user-attachments/assets/a5d1f1c5-68c3-420e-a4fa-48a9557a5c15)
+![ConcurrenciaDisponibilidad](https://github.com/user-attachments/assets/e7951c9f-cd8d-4d00-883b-b858fc5ed87d)
 
 ## Razonamiento
 
