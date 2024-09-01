@@ -4,10 +4,10 @@
 Escalamiento de pods en componente GEstion de incidencias
 
 ## Propósito del experimento
-Determinar si con la táctica de autenticación a través de tokens de seguridad (JWT) implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
+Determinar si con las tácticas balanceo de carga y escalamiento horizontal el sistema escala en respuesta a los aumentos de peticiones por minuto.
 
 ## Resultados esperados
-El componente autorizador y autenticador debe permitir el acceso a los servicios de ABCall solo si la autenticación se completó satisfactoriamente.
+La cantidad de PODS debe variar dependiendo de la cantidad de request por segundo que se envíen.
 
 ## Recursos requeridos 
 Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
@@ -18,9 +18,9 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 ## Hipótesis de diseño
 | hipotesis | |
 |---|---|
-|Punto de sensibilidad | Gateway componenete autorizador y autenticador|
+|Punto de sensibilidad | componente gestion de incidentes|
 |Historia de arquitectura asociada| [Historia](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-27)   Como administrador del sistema, cuando haya alta demanda dado que el sistema opera normalmente, quiero que el sistema escale automáticamente para manejar un aumento en el número de llamadas entrantes sin afectar el rendimiento. Esto debe suceder hasta con 500 llamadas en simultaneo |
-Nivel de incertidumbre| Medio|
+Nivel de incertidumbre| alto |
 
 ## Estilos de Arquitectura 
 
