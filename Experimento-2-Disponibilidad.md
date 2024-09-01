@@ -4,7 +4,7 @@
 Autenticar y autorizar usuario para obtener reportes de ABCall
 
 ## Propósito del experimento
-Determinar si con la táctica de exception handling implementada en el
+Determinar si con la táctica de *exception handling* implementada en el
 componente Monitor dentro del API Gateway se puede enmascarar el error y notificarle al usuario en menos de 5 segundos el 100% de las veces. 
 
 ## Resultados esperados
