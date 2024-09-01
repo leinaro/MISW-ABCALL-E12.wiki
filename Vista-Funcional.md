@@ -1,4 +1,6 @@
 ## Vista de componentes
+![componentes drawio (1)](https://github.com/user-attachments/assets/b6862b5e-615b-47e2-b57f-c8f81deefa9d)
+
 
 ## Razonamiento
 
