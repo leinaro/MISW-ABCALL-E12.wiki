@@ -17,9 +17,11 @@ Además, al implementar estrategias de procesamiento asíncrono, como el uso de 
 
 ### Tacticas utilizadas
 
-- **Autorizador**: Un módulo de autorización está encargado de verificar que cada solicitud a la vista de información cumpla con los requisitos de seguridad y permisos. Este control centralizado garantiza que solo usuarios y servicios autorizados puedan acceder o modificar la información sensible.
+- **Autorizador**: Un módulo de autorización está encargado de verificar que cada solicitud al sistema cumpla con los requisitos de seguridad y permisos. Este control centralizado garantiza que solo usuarios y servicios autorizados puedan acceder o modificar la información sensible.
 
-- **Procesamiento Asíncrono **: Para mejorar la capacidad de respuesta del sistema, se implementa procesamiento asíncrono en operaciones que no requieren respuesta inmediata, como la carga de datos y actualizaciones en segundo plano. Esto libera recursos y asegura que las operaciones críticas para la experiencia del usuario se manejen con la máxima prioridad.
+- **Procesamiento Asíncrono**: Para mejorar la capacidad de respuesta del sistema, se implementa procesamiento asíncrono en operaciones que no requieren respuesta inmediata, como las notificaciones a usuarios.
+
+- **Monitor** : Un sistema de monitoreo especializado captura y gestiona excepciones en tiempo real. 
 
 ### Patrones utilizados
 
