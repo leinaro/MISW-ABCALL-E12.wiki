@@ -17,9 +17,9 @@ Además, al implementar estrategias de procesamiento asíncrono, como el uso de 
 
 ### Tacticas utilizadas
 
-- **Alta disponibilidad:** Se han utilizado múltiples zonas dentro de la misma región, lo que permite la replicación de los servicios entre zonas para asegurar la disponibilidad ante fallas de hardware o problemas específicos de una zona.
+- **Autorizador**: Un módulo de autorización está encargado de verificar que cada solicitud a la vista de información cumpla con los requisitos de seguridad y permisos. Este control centralizado garantiza que solo usuarios y servicios autorizados puedan acceder o modificar la información sensible.
 
-- **Táctica de Retiro de la Operación:** Se implementa el retiro de la operación de Pods defectuosos para su reinicio o restauración, asegurando que solo las instancias operativas manejen el tráfico.
+- **Procesamiento Asíncrono **: Para mejorar la capacidad de respuesta del sistema, se implementa procesamiento asíncrono en operaciones que no requieren respuesta inmediata, como la carga de datos y actualizaciones en segundo plano. Esto libera recursos y asegura que las operaciones críticas para la experiencia del usuario se manejen con la máxima prioridad.
 
 ### Patrones utilizados
 
@@ -27,16 +27,17 @@ Además, al implementar estrategias de procesamiento asíncrono, como el uso de 
 
 - **Descomposición por Subdominio:** divide el sistema en microservicios basados en áreas funcionales específicas o subdominios del negocio. Esto permite que cada microservicio se enfoque en una tarea concreta, manteniendo una separación clara de responsabilidades, lo que facilita el desarrollo, despliegue y escalabilidad de cada componente de manera independiente.
 
+
 ### Razonamiento
 
 Las decisiones de diseño se han tomado con el objetivo claro de maximizar la disponibilidad, minimizar la latencia, asegurar la integridad y confidencialidad de los datos, y garantizar la escalabilidad y facilidad de integración:
 
-- **Disponibilidad:** La redundancia en servicios críticos y la segmentación en zonas aseguran que el sistema permanezca operativo incluso ante fallos en alguno de sus componentes. Esto es clave para mantener el servicio siempre disponible.
+Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, eficiencia operativa, seguridad y escalabilidad del sistema:
 
-- **Latencia:** La distribución en diferentes zonas geográficas o lógicas permite que las solicitudes se manejen en el entorno más cercano al origen, reduciendo así la latencia y mejorando la respuesta del sistema.
+- **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
-- **Integridad:** La decisión de separar las bases de datos por zona mejora la integridad, ya que cada zona maneja sus propios datos de manera consistente, reduciendo el riesgo de conflictos o inconsistencias.
+- **Integridad**: El monitor de excepciones garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
 
-- **Confidencialidad:** La segmentación y manejo independiente de los datos en cada zona, junto con el control centralizado a través del API Gateway, refuerza la confidencialidad, asegurando que solo los usuarios autorizados puedan acceder a los datos sensibles.
+- **Confidencialidad**: La implementación del autorizador asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
 
-- **Facilidad de Integración:** El uso de microservicios y un API Gateway facilita la integración con otros sistemas o servicios, permitiendo que nuevas funcionalidades se añadan de manera modular sin afectar al resto de la arquitectura.
+- **Latencia**: El uso de procesamiento asíncrono permite manejar tareas de manera eficiente y reducir la latencia en las operaciones críticas. Así, el sistema puede responder más rápido a las solicitudes de los usuarios.
