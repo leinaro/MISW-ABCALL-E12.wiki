@@ -4,10 +4,11 @@
 Autenticar y autorizar usuario para obtener reportes de ABCall
 
 ## Propósito del experimento
-Determinar si con la táctica de autenticación a través de tokens de seguridad (JWT) implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
+Determinar si con la táctica de exception handling implementada en el
+componente Monitor dentro del API Gateway se puede enmascarar el error y notificarle al usuario en menos de 5 segundos el 100% de las veces. 
 
 ## Resultados esperados
-El componente autorizador y autenticador debe permitir el acceso a los servicios de ABCall solo si la autenticación se completó satisfactoriamente.
+El componenete Monitor dentro del API Gateway recibe los mensajes de error de la aplicación, enmascara el mensaje y responde al cliente.
 
 ## Recursos requeridos 
 Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
@@ -18,7 +19,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 ## Hipótesis de diseño
 | hipotesis | |
 |---|---|
-|Punto de sensibilidad | Gateway componenete autorizador y autenticador|
+|Punto de sensibilidad | componenete de Monitoreo dentro de API Gateway.|
 |Historia de arquitectura asociada| |
 Nivel de incertidumbre| Medio|
 
