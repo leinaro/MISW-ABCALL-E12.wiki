@@ -30,9 +30,6 @@ Además, al implementar estrategias de procesamiento asíncrono, como el uso de 
 
 
 ### Razonamiento
-
-Las decisiones de diseño se han tomado con el objetivo claro de maximizar la disponibilidad, minimizar la latencia, asegurar la integridad y confidencialidad de los datos, y garantizar la escalabilidad y facilidad de integración:
-
 Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, eficiencia operativa, seguridad y escalabilidad del sistema:
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
@@ -41,4 +38,4 @@ Las decisiones de diseño en la vista de información se han centrado en mejorar
 
 - **Integridad**: El monitor garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
 
-- **Latencia**: El uso de procesamiento asíncrono permite manejar tareas de manera eficiente y reducir la latencia en las operaciones críticas. Así, el sistema puede responder más rápido a las solicitudes de los usuarios.
+- **Latencia**: El uso de procesamiento asíncrono permite manejar tareas de manera eficiente y reducir la latencia en las operaciones críticas. 
