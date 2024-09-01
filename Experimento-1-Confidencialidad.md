@@ -24,14 +24,9 @@ Historia de arquitectura asociada|
 Nivel de incertidumbre| Medio
 
 
-Estilos de Arquitectura asociados al experimento | Análisis (Atributos de calidad que favorece y desfavorece)
-
-Microservicios
- Favorece: • Procesamiento independiente: favorece el retiro de la operación. 
-                           • Tecnología heterogénea: se pueden desplegar servicio en diferentes tecnologías.
-                          Desfavorece:
-                           • Complejidad de desarrollo: se deben desarrollar funcionalidades por aparte y su orquestación y coreografía son más complejas.
-                          • Complejidad operacional: mantener los ambientes es más complejo.|
+| Estilos de Arquitectura asociados al experimento | Análisis (Atributos de calidad que favorece y desfavorece) |
+|---|---|
+| Microservicios | Favorece: <br> - Procesamiento independiente: favorece el retiro de la operación. <br> - Tecnología heterogénea: se pueden desplegar servicios en diferentes tecnologías. <br> Desfavorece: <br> - Complejidad de desarrollo: se deben desarrollar funcionalidades por aparte y su orquestación y coreografía son más complejas. <br> - Complejidad operacional: mantener los ambientes es más complejo. |
 
 
 ## Resultados Obtenidos
