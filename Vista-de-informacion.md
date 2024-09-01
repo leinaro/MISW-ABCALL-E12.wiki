@@ -38,8 +38,8 @@ Las decisiones de diseño en la vista de información se han centrado en mejorar
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
-- **Integridad**: El monitor de excepciones garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
-
 - **Confidencialidad**: La implementación del autorizador asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
+
+- **Integridad**: El monitor garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
 
 - **Latencia**: El uso de procesamiento asíncrono permite manejar tareas de manera eficiente y reducir la latencia en las operaciones críticas. Así, el sistema puede responder más rápido a las solicitudes de los usuarios.
