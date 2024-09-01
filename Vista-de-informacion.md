@@ -4,8 +4,7 @@
 
 
 ### Flujo de informacion
-![Flujo informacion](https://github.com/user-attachments/assets/4c5e0f9b-e26e-4e1a-8506-a87bcdea4448)
-
+![Flujo informacion (1)](https://github.com/user-attachments/assets/e2d572ec-469e-45ed-a7c9-281dabd50c6d)
 
 ## Razonamiento
 
