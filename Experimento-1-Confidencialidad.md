@@ -5,7 +5,7 @@
 Autenticar y autorizar usuario para obtener reportes de ABCall
 
 ## Propósito del experimento
-Determinar si con la táctica de autenticación a través de tokens de seguridad (JWT) implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
+Determinar si con la táctica de *autenticación a través de tokens de seguridad (JWT)* implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
 
 ## Resultados esperados
 El componente autorizador y autenticador debe permitir el acceso a los servicios de ABCall solo si la autenticación se completó satisfactoriamente.
