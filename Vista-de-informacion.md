@@ -1,4 +1,9 @@
 ## Modelo de informacion
+#### Dominio
+![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
+
+
+#### Flujo de informacion
 
 
 ## Razonamiento
