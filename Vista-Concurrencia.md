@@ -23,10 +23,18 @@ otros componentes usando autenticación a través de tokens.
 
 Exception Handling
 
-Se utiliza la táctica **Exception Handling** el gateway permite enmascarar el mensaje de error proveniente de los diferentes componentes de la aplicaciòn, según el código de error, se le debe mostrar un mensaje al cliente o usuario.
+Se utiliza la táctica **Exception Handling**, el gateway permite enmascarar el mensaje de error proveniente de los diferentes componentes de la aplicación, según el código de error, se le debe mostrar un mensaje al cliente o usuario.
 
 ## Patrones
 
+* Balanceador de Carga (Load Balancer)
+permite distribuir el tráfico de peticiones entre las múltiples instancias de servicios de ABCall
+ 
+* Autenticación y Autorización Centralizada
+Se implementan servicio de autenticación y autorización, en el componente "Gateway", Este patrón asegura que solo los usuarios autenticados y autorizados puedan acceder a los servicios y datos.
+
+* Redundancia Activa (Active Redundancy)
+se logrará con el uso de diferentes zonas (Zona A y Zona B), en donde se replicarán algunos servicios.
 
 ## Razonamiento
 
