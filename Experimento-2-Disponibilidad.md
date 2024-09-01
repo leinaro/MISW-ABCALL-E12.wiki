@@ -1,7 +1,7 @@
 # Experimento 2 Disponibilidad
 
 ## Titulo del experimento
-Autenticar y autorizar usuario para obtener reportes de ABCall
+Enmascarar error al enviar respuesta por error de autorización.
 
 ## Propósito del experimento
 Determinar si con la táctica de **exception handling** implementada en el
