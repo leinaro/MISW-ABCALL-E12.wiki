@@ -94,6 +94,7 @@ Diseñar las pruebas de sistema e integración, de extremo a extremo y escenario
 - **Key result 2.1.8**: Evaluar la capacidad del sistema para manejar cargas inesperadas con la implementación de pruebas de estrés en la funcionalidad de Gestión y monitoreo de incidentes.
 - **Key result 2.1.9**: Automatizar ejecución de pruebas unitarias durante el proceso de desarrollo.
 - **Key result 2.1.10**: Diseñar y ejecutar pruebas de sistema para la funcionalidad interacción del usuario a través de la App móvil.
+**NEW** - **Key result 2.1.11**: Diseñar y ejecutar pruebas Manuales para verificar la internacionalización de la aplicación móvil.
 
 ### 2.2. Duración de la iteración de pruebas:
 Se definió la duración del plan de pruebas de ocho (8) semanas, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo.
@@ -150,7 +151,8 @@ Estos esfuerzos corresponden al 65% del tiempo total dedicado a pruebas unitaria
 
 ![esfuerzo1](https://github.com/user-attachments/assets/f12450c8-badf-49d8-b243-70f85d9d7d10)
 
-![esfuerzo2](https://github.com/user-attachments/assets/aad991ec-af06-4d1e-bec2-220063ea5203)
+**NEW**
+![esfuerzo2](https://github.com/user-attachments/assets/67c9c4bb-ee39-41a7-9fc9-3aa37137161c)
 
 
 
