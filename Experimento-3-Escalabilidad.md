@@ -1,7 +1,7 @@
 # Experimento 3 Escalabilidad
 
 ## Titulo del experimento
-Autenticar y autorizar usuario para obtener reportes de ABCall
+Escalamiento de pods en componente GEstion de incidencias
 
 ## Propósito del experimento
 Determinar si con la táctica de autenticación a través de tokens de seguridad (JWT) implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
@@ -19,7 +19,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 | hipotesis | |
 |---|---|
 |Punto de sensibilidad | Gateway componenete autorizador y autenticador|
-|Historia de arquitectura asociada| |
+|Historia de arquitectura asociada| [Historia](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-27)   Como administrador del sistema, cuando haya alta demanda dado que el sistema opera normalmente, quiero que el sistema escale automáticamente para manejar un aumento en el número de llamadas entrantes sin afectar el rendimiento. Esto debe suceder hasta con 500 llamadas en simultaneo |
 Nivel de incertidumbre| Medio|
 
 ## Estilos de Arquitectura 
