@@ -11,7 +11,9 @@
 
 ### Estilo utilizado
 
-El estilo arquitectónico principal es una arquitectura de microservicios desplegada en contenedores y orquestada con Kubernetes. Este enfoque permite que cada funcionalidad de la aplicación esté separada en servicios independientes, lo que facilita su desarrollo, despliegue y escalabilidad. Los contenedores aseguran que cada microservicio tenga un entorno consistente y controlado, mientras que Kubernetes gestiona automáticamente el despliegue, el escalado y la recuperación de fallos, garantizando que los servicios estén siempre disponibles y que el sistema pueda adaptarse a las necesidades cambiantes del negocio.
+El enfoque elegido para esta vista sigue el modelo de microservicios, lo cual se refleja en el hecho de que cada entidad, con sus múltiples instancias, actúa como un microservicio autónomo. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única bien definida. Según las necesidades del sistema, estos servicios pueden escalarse horizontalmente para manejar la carga de trabajo requerida en cualquier momento.
+
+Además, al implementar estrategias de procesamiento asíncrono, como el uso de una plataforma de mensajería, se minimiza el acoplamiento entre las distintas entidades del sistema. Esto no solo mejora la disponibilidad y la escalabilidad, sino que también aumenta la flexibilidad, características fundamentales de la arquitectura de microservicios. Al mismo tiempo, permite que el sistema sea fácilmente mantenible y evolucione sin afectar las partes ya existentes.
 
 ### Tacticas utilizadas
 
