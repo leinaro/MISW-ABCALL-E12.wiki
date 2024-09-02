@@ -13,7 +13,7 @@ La cantidad de PODS debe variar dependiendo de la cantidad de request por segund
 Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 
 ## Esfuerzo total invertido
-8 horas por persona (4 desarrolladores) dando un total de 32 horas
+8 horas por persona (2 desarrolladores) dando un total de 16 horas
 
 ## Hipótesis de diseño
 | hipotesis | |
