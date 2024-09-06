@@ -13,6 +13,13 @@ El componente Gateway debe permitir el acceso a los servicios de ABCall solo a l
 ## Recursos requeridos 
 Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 
+## Elementos de Arquitectura Involucrados
+- Ingress Load Balancer
+- API gateway
+- Microservicio generacion de reportes
+- Microservicio gestor de clientes
+- Cloud SQL
+
 ## Esfuerzo total invertido
 8 horas por persona (2 desarrolladores) dando un total de 16 horas
 
