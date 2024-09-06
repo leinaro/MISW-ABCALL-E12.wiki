@@ -2,13 +2,13 @@
 
 
 ## Titulo del experimento
-Autenticar y autorizar usuario para obtener reportes de ABCall
+Autenticación y autorización basada en roles para acceso a reportes en ABCall
 
 ## Propósito del experimento
-Determinar si con la táctica de **autenticación a través de tokens de seguridad (JWT)** implementada junto con el componente Gateway se puede dar acceso a un cliente de ABCall para que solo cuando el cliente está autorizado, tenga acceso a los servicios.
+Determinar si la implementación de autenticación basada en roles de usuario a través del componente Gateway es efectiva para garantizar que solo los usuarios autorizados puedan acceder a los reportes de ABCall. Este experimento busca validar la solución desarrollada sin recurrir a soluciones comerciales externas, dado que la personalización y el control sobre los mecanismos de autenticación y autorización son clave para garantizar flexibilidad y adaptabilidad a las necesidades específicas del sistema.
 
 ## Resultados esperados
-El componente autorizador y autenticador debe permitir el acceso a los servicios de ABCall solo si la autenticación se completó satisfactoriamente.
+El componente Gateway debe permitir el acceso a los servicios de ABCall solo a los usuarios con los roles adecuados. El sistema debe garantizar que la autorización se realice correctamente según los roles definidos y que pueda integrarse de manera efectiva con los demás componentes del sistema.
 
 ## Recursos requeridos 
 Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
@@ -29,5 +29,10 @@ Nivel de incertidumbre| Medio|
 |---|---|
 | Microservicios | Favorece: <br> - Procesamiento independiente: favorece el retiro de la operación. <br> - Tecnología heterogénea: se pueden desplegar servicios en diferentes tecnologías. <br> Desfavorece: <br> - Complejidad de desarrollo: se deben desarrollar funcionalidades por aparte y su orquestación y coreografía son más complejas. <br> - Complejidad operacional: mantener los ambientes es más complejo. |
 
+
+## Incertidumbre a atacar:
+El experimento busca validar si la autenticación basada en roles desarrollada en el componente Gateway es una solución efectiva para gestionar los accesos a los servicios. No se utilizarán soluciones comerciales debido a la necesidad de mantener un control completo sobre el sistema, asegurando flexibilidad para ajustarse a futuros requerimientos específicos y características propias de ABCall que pueden no ser compatibles con servicios de autenticación externos.
+
+Con esta versión, el experimento se enfoca en tu autenticador propio, aclarando que la decisión de no usar soluciones comerciales está basada en la necesidad de tener control total y flexibilidad en la autenticación.
 
 ## Resultados Obtenidos
