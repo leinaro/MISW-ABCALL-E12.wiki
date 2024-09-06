@@ -40,6 +40,7 @@ Nivel de incertidumbre| Medio, ya que la validación de roles y la correcta gest
 ## Tácticas de Arquitectura
 
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
+|---|---|
 | Autenticación basada en roles | La autenticación basada en roles es una táctica que permite al sistema verificar la identidad de un usuario y asignarle un rol específico, lo que determina los permisos y acciones que puede realizar dentro del sistema.
 Uso en el experimento: En este caso, el autenticador en el Gateway asegura que solo los usuarios con los roles correctos puedan acceder a servicios o reportes específicos. Si el usuario no tiene el rol requerido, se le deniega el acceso y se genera un error de autorización. |
 | Gestión de errores | Esta táctica asegura que el sistema maneje de manera eficiente los errores, como intentos fallidos de autenticación o acceso a servicios no autorizados, y provea mensajes claros al usuario o al sistema que realiza la petición.
