@@ -19,7 +19,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 ## Hipótesis de diseño
 | hipotesis | |
 |---|---|
-|Punto de sensibilidad | Gateway como componente central para la autenticación y autorización basada en roles|
+|Punto de sensibilidad | El autenticador implementado en el componente Gateway es capaz de verificar correctamente los roles de los usuarios. Si un usuario intenta acceder a un servicio o reporte para el cual no tiene el rol adecuado, el sistema debe devolver un error de autorización, bloqueando el acceso y registrando el intento fallido. Por otro lado, si el usuario tiene el rol necesario, debe acceder a los servicios de forma correcta y fluida.|
 |Historia de arquitectura asociada| Como cliente de ABCall, Cuando accedo a reportes de mi cuenta, dado que el sistema opera normalmente quiero que se generen los reportes de manera segura y según los permisos que se me han otorgado basados en mi rol de usuario, esto debe suceder el 100% de las veces |
 Nivel de incertidumbre| Medio. La incertidumbre se centra en si la solución de autenticación y autorización basada en roles es suficientemente robusta y escalable para cumplir con los requisitos de ABCall |
 
