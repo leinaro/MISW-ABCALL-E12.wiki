@@ -20,7 +20,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 | hipotesis | |
 |---|---|
 |Punto de sensibilidad | Gateway como componente central para la autenticación y autorización basada en roles|
-|Historia de arquitectura asociada| |
+|Historia de arquitectura asociada| Como cliente de ABCall, Cuando accedo a reportes de mi cuenta, dado que el sistema opera normalmente quiero que se generen los reportes de manera segura y según los permisos que se me han otorgado basados en mi rol de usuario, esto debe suceder el 100% de las veces |
 Nivel de incertidumbre| Medio|
 
 ## Estilos de Arquitectura 
