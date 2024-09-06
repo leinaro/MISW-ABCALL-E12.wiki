@@ -19,7 +19,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 ## Hipótesis de diseño
 | hipotesis | |
 |---|---|
-|Punto de sensibilidad | Gateway componenete autorizador y autenticador|
+|Punto de sensibilidad | Gateway como componente central para la autenticación y autorización basada en roles|
 |Historia de arquitectura asociada| |
 Nivel de incertidumbre| Medio|
 
