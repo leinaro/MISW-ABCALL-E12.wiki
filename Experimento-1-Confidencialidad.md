@@ -52,5 +52,13 @@ Nivel de incertidumbre| Medio, ya que la validación de roles y la correcta gest
 | Microservicio de Generación de Reportes | Este microservicio se encarga de generar los reportes solicitados por los usuarios. Si un usuario con rol autorizado hace una solicitud, el servicio debe responder con los reportes generados correctamente. Si el usuario no tiene los permisos adecuados, el acceso será denegado. | Python, Flask, Kubernetes, Docker |
 | Microservicio de Gestor de Clientes | Se encarga de gestionar la información relacionada con los clientes de ABCall. El comportamiento esperado es que los usuarios con roles autorizados puedan consultar, crear o modificar la información del cliente, mientras que usuarios sin el rol necesario serán bloqueados. | Python, Flask, Kubernetes, Docker |
 
+## Listado de conectores involucrados en el experimento
+| Conector | Comportamiento deseado en el experimento | Tecnología Asociada  |
+|---|---| --- |
+| crear_cliente | Este conector va a recibir la informacion de registro de los clientes, y los recibira el Gestor de clientes para poder crear su perfil, con los roles adecuados. | Rest-API |
+| modificar_cliente | Este conector va a recibir la informacion de modificacion de los clientes, y los recibira el Gestor de clientes para poder modificar su perfil, con los roles adecuados. | Rest-API |
+| generar_reporte  | Este conector va a generar un reporte basado en a informacion que tenga el cliente | Rest-API |
+
+
 
 ## Resultados Obtenidos
