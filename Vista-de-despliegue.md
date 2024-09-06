@@ -1,6 +1,6 @@
 ## Modelo de despliegue
 
-<img width="948" alt="image" src="https://github.com/user-attachments/assets/f51973b5-f5aa-4ad0-804b-8658ffe89cfe">
+<img width="906" alt="image" src="https://github.com/user-attachments/assets/bf2a6ef4-7d39-4e08-b352-2df3f4aeab11">
 
 ## Razonamiento
 
@@ -22,8 +22,6 @@ El estilo arquitectónico principal es una arquitectura de microservicios desple
 
 - **API Gateway:** El API Gateway centraliza todas las solicitudes a los microservicios, gestionando el tráfico, seguridad y autenticación en un solo punto. Simplifica la comunicación entre los clientes y los microservicios, mejorando la eficiencia y seguridad del sistema.
 
-- **Persistencia Segura de Datos:** Al utilizar bases de datos independientes por zona, se mantiene la integridad de los datos, asegurando que cada zona maneje sus propias transacciones sin interferencias, lo que también mejora la disponibilidad al evitar puntos únicos de fallo.
-
 - **Descomposición por Subdominio:** divide el sistema en microservicios basados en áreas funcionales específicas o subdominios del negocio. Esto permite que cada microservicio se enfoque en una tarea concreta, manteniendo una separación clara de responsabilidades, lo que facilita el desarrollo, despliegue y escalabilidad de cada componente de manera independiente.
 
 ### Razonamiento
@@ -34,9 +32,9 @@ Las decisiones de diseño se han tomado con el objetivo claro de maximizar la di
 
 - **Latencia:** La distribución en diferentes zonas geográficas o lógicas permite que las solicitudes se manejen en el entorno más cercano al origen, reduciendo así la latencia y mejorando la respuesta del sistema.
 
-- **Integridad:** La decisión de separar las bases de datos por zona mejora la integridad, ya que cada zona maneja sus propios datos de manera consistente, reduciendo el riesgo de conflictos o inconsistencias.
+- **Integridad:** El diagrama usa redundancia de zonas y réplicas de pods para asegurar que los servicios sigan operando ante fallos, mejorando la integridad.
 
-- **Confidencialidad:** La segmentación y manejo independiente de los datos en cada zona, junto con el control centralizado a través del API Gateway, refuerza la confidencialidad, asegurando que solo los usuarios autorizados puedan acceder a los datos sensibles.
+- **Confidencialidad:** El control centralizado a través del API Gateway, refuerza la confidencialidad, asegurando que solo los usuarios autorizados puedan acceder a los datos sensibles.
 
 - **Escalabilidad:** Con Kubernetes, el sistema puede escalar de manera dinámica, añadiendo más pods cuando la demanda lo requiera, lo que asegura que el sistema pueda crecer sin comprometer la disponibilidad o la latencia.
 
