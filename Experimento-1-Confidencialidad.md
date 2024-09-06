@@ -33,6 +33,5 @@ Nivel de incertidumbre| Medio, ya que la validación de roles y la correcta gest
 ## Incertidumbre a atacar:
 El experimento busca validar si la autenticación basada en roles desarrollada en el componente Gateway es una solución efectiva para gestionar los accesos a los servicios. No se utilizarán soluciones comerciales debido a la necesidad de mantener un control completo sobre el sistema, asegurando flexibilidad para ajustarse a futuros requerimientos específicos y características propias de ABCall que pueden no ser compatibles con servicios de autenticación externos.
 
-Con esta versión, el experimento se enfoca en tu autenticador propio, aclarando que la decisión de no usar soluciones comerciales está basada en la necesidad de tener control total y flexibilidad en la autenticación.
 
 ## Resultados Obtenidos
