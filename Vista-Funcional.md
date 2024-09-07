@@ -48,13 +48,6 @@ El **balanceador de carga** es esencial para incrementar la **disponibilidad** y
 - **API Gateway:** Actúa como punto de entrada para todas las peticiones, gestionando la autenticación y redirigiéndolas a los servicios correspondientes.
 - **Balanceador de Carga:** Distribuye el tráfico de usuarios y solicitudes para optimizar el uso de los recursos y asegurar la disponibilidad.
 
-
-- **Autenticador/Autorizador:** Estos componentes implementan la autenticación y autorización de los usuarios y actores del sistema.
-- **Manejo de Excepciones:** Implementado como una táctica para la preparación y recuperación ante errores.
-- **Detección de Excepciones:** Utilizada como táctica para la detección proactiva de fallos en el sistema.
-- **API Gateway:** Centraliza la autenticación y autorización, proporcionando un punto único de gestión de seguridad.
-- **Balanceador de Carga:** Mejora la escalabilidad y disponibilidad del sistema distribuyendo la carga entre múltiples servidores.
-
 ### Justificación de las Decisiones
 
 - **Comunicación Síncrona entre Web/Mobile - Gateway - Gestor de Reportes:** Esta decisión se basa en la necesidad de respuestas en tiempo real para los usuarios, con un tiempo de respuesta objetivo de menos de 5 segundos. El **Gateway** también enmascara los mensajes de error del Gestor de Reportes para mejorar la experiencia del usuario.
