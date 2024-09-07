@@ -21,7 +21,7 @@ Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
 - Cloud SQL
 
 ## Esfuerzo total invertido
-8 horas por persona (2 desarrolladores) dando un total de 16 horas
+Se estiman un total de 20 horas invertidas para la correcta implementación y ejecución del experimento
 
 ## Hipótesis de diseño
 | hipotesis | |
@@ -61,4 +61,18 @@ Nivel de incertidumbre| Medio, ya que la validación de roles y la correcta gest
 
 
 
-## Resultados Obtenidos
+## Distribución de actividades por desarrollador
+| Desarrollador | Actividad | Horas esfuerzo  |
+| ---- | --- | --- |
+| Andrés | Creacion microservicio API gateway | 3 horas |
+| Emmanuel | Creación microservicio Gestor de clientes | 3 horas |
+| Andrés | Creacion microservicio generacion de reportes  | 2 horas |
+| Emmanuel | Configuracion Docker | 1.5 horas |
+| Andrés | Configuracion Kubernetes | 1.5 horas |
+| Emmanuel | Creación set de pruebas | 2 horas |
+| Andrés | preparación ambiente de pruebas | 2 horas |
+| Emmanuel | Ejecución de pruebas | 2 horas |
+| Andrés | Analisis de los resultados | 3 horas |
+
+
+ 
