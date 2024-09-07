@@ -1,7 +1,4 @@
 ## Modelo de informacion
-### Modelo de dominio
-![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
-
 
 ### Flujo de informacion
 ![Flujo informacion](https://github.com/user-attachments/assets/0071edad-b2c9-461f-83ff-006da8772901)
@@ -9,6 +6,8 @@
 ### Error handling | Monitoreo
 ![Error handler](https://github.com/user-attachments/assets/2b805537-41ac-49b2-9ef7-da993faf5142)
 
+### Modelo de dominio
+![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
 
 ## Razonamiento
 
