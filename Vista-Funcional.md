@@ -1,33 +1,57 @@
-## Vista de componentes
-![componentes drawio (1)](https://github.com/user-attachments/assets/b6862b5e-615b-47e2-b57f-c8f81deefa9d)
+## Introducción
+Este documento presenta una vista funcional detallada de los componentes arquitectónicos y las decisiones de diseño adoptadas para el sistema ABCall.
 
+## Vista de Componentes
+![componentes drawio (1)](https://github.com/user-attachments/assets/b6862b5e-615b-47e2-b57f-c8f81deefa9d)
 
 ## Razonamiento
 
-### Estilo utilizado
+### Estilo Arquitectónico
 
-El estilo arquitectónico principal es una arquitectura de microservicios desplegada en contenedores y orquestada con Kubernetes. Este enfoque permite que cada funcionalidad de la aplicación esté separada en servicios independientes, lo que facilita su desarrollo, despliegue y escalabilidad. Los contenedores aseguran que cada microservicio tenga un entorno consistente y controlado, mientras que Kubernetes gestiona automáticamente el despliegue, el escalado y la recuperación de fallos, garantizando que los servicios estén siempre disponibles y que el sistema pueda adaptarse a las necesidades cambiantes del negocio.
+La solución está basada en una arquitectura de microservicios desplegada en contenedores y gestionada mediante Kubernetes. Este enfoque permite que cada funcionalidad de la aplicación esté separada en servicios independientes, lo que facilita el desarrollo, despliegue y escalabilidad. Los contenedores proporcionan un entorno consistente y controlado para cada microservicio, mientras que Kubernetes automatiza el despliegue, el escalado y la recuperación ante fallos, asegurando la disponibilidad continua de los servicios y adaptabilidad a las necesidades cambiantes del negocio.
 
-### Tacticas de arquitectura
+### Tácticas de Arquitectura
 
-* API Gateway
-* Balanceador de carga
-* Control de acceso (Autenticador, Autorizador)
+1. El **control de acceso**, implementado mediante los componentes de Autenticador y Autorizador, mejora significativamente la **seguridad** del sistema al gestionar la autenticación y autorización de usuarios, asegurando que solo usuarios autorizados accedan a los recursos según sus roles. Esta táctica es clave para garantizar la confidencialidad y la integridad de los datos, alineándose con los requisitos de seguridad de la HU [ABCALL-36](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-36), que trata sobre la autorización en la generación de reportes.
 
-### Patrones utilizados
+El **manejo de excepciones** contribuye a la **disponibilidad** y **resiliencia** del sistema al establecer mecanismos para gestionar errores de forma controlada. Esto permite que el sistema siga operativo incluso cuando se producen fallos, minimizando su impacto en la experiencia del usuario. La táctica se aplica, por ejemplo, al enmascarar mensajes de error provenientes del Gestor de Reportes en el componente Gateway, mostrando mensajes amigables al usuario según el código de error detectado.
 
-- **Api Gateway:**  usamos  un  **Api  Gateway**  como  táctica  de **seguridad** para  concentrar  en  un  solo  punto  el  manejo  de  la autenticación y autorización. 
-- **Authenticator/Authorizator:** Agregamos el componente Autorizador y Autenticador como tácticas para Autenticar actores y Autorizar actores.
-El componente Autorizador valida el token de autenticación y según el rol del cliente le da acceso a ciertos recursos, en el caso de los candidatos, pueden acceder a las ofertas a las que han aplicado y en el caso de las empresas cliente, pueden crear ofertas para un proyecto que incluya vacantes y habilidades requeridas.
-- **Load Balancer:** Usamos un **balanceador de carga** para mejorar la **escalabilidad** y **disponiblidad** del sistema.
+La **detección de excepciones** favorece la **disponibilidad** y **mantenibilidad** del sistema mediante la identificación temprana de errores y fallos en los microservicios. Esto permite realizar intervenciones oportunas y reducir los tiempos de inactividad. Esta táctica está relacionada con la HU [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37), que aborda el manejo de errores durante la generación de reportes, permitiendo una respuesta más rápida y eficaz ante problemas.
 
-### Razonamiento desiciones tomadas
+El **API Gateway** mejora tanto la **seguridad** como el **rendimiento** del sistema al centralizar la autenticación, autorización y otras políticas de seguridad. Además, optimiza las solicitudes dirigidas a los microservicios mediante técnicas como caching y balanceo de carga, lo que no solo refuerza la protección de los recursos sino que también mejora la eficiencia en la gestión de peticiones.
 
-- **Api Gateway:**  El **api gateway** se encargará de recibir las peticiones enviadas desde el balanceador de carga y redirigirlas a los servicios de Gestión de clientes, Gestión de reportes, Gestión de incidencias y Gestión de fidelización.  
-- **Authenticator/Authorizator:** El componente Autenticador se encarga de identificar a los clientes Mobile y Web generando tokens de autenticación(JWT) basados en sus credenciales.
-El componente Autorizador valida el token de autenticación y según el rol del cliente le da acceso a ciertos recursos, en el caso de los usuarios solo pueden acceder a sus incidencias, los agentes pueden crear incidencias en el sistema y ver el estado de las incidencias que se han creado en el sistema, En el caso de los clientes pueden ver y generar reportes.
-- **Load Balancer:** Permite que la aplicación maneje más usuarios o más tráfico al distribuir la carga entre varios servidores y ayuda a asegurar que el sistema siga funcionando incluso si uno o más servidores fallan, redirigiendo el tráfico a otros servidores.
+El **balanceador de carga** es esencial para incrementar la **disponibilidad** y **escalabilidad** del sistema, distribuyendo de manera eficiente el tráfico entrante entre múltiples instancias de microservicios. Esto asegura que el sistema pueda manejar altos volúmenes de solicitudes y continuar funcionando de manera efectiva incluso si una o más instancias fallan, mejorando la robustez y la capacidad de respuesta del sistema bajo condiciones de alta demanda.
 
 
+### Patrones Utilizados
+
+- **Autenticador/Autorizador:** Implementa autenticación y autorización, gestionando tokens (JWT) para validar el acceso según los roles de usuario.
+- **Manejo de Excepciones:** Facilita la recuperación ante errores y enmascara mensajes de error para una mejor experiencia del usuario.
+- **Detección de Excepciones:** Monitorea y detecta fallos en la generación de reportes, permitiendo un manejo adecuado de errores.
+- **API Gateway:** Actúa como punto de entrada para todas las peticiones, gestionando la autenticación y redirigiéndolas a los servicios correspondientes.
+- **Balanceador de Carga:** Distribuye el tráfico de usuarios y solicitudes para optimizar el uso de los recursos y asegurar la disponibilidad.
 
 
+- **Autenticador/Autorizador:** Estos componentes implementan la autenticación y autorización de los usuarios y actores del sistema.
+- **Manejo de Excepciones:** Implementado como una táctica para la preparación y recuperación ante errores.
+- **Detección de Excepciones:** Utilizada como táctica para la detección proactiva de fallos en el sistema.
+- **API Gateway:** Centraliza la autenticación y autorización, proporcionando un punto único de gestión de seguridad.
+- **Balanceador de Carga:** Mejora la escalabilidad y disponibilidad del sistema distribuyendo la carga entre múltiples servidores.
+
+### Justificación de las Decisiones
+
+- **Comunicación Síncrona entre Web/Mobile - Gateway - Gestor de Reportes:** Esta decisión se basa en la necesidad de respuestas en tiempo real para los usuarios, con un tiempo de respuesta objetivo de menos de 5 segundos. El **Gateway** también enmascara los mensajes de error del Gestor de Reportes para mejorar la experiencia del usuario.
+  
+- **Comunicación Asíncrona entre Detección de Excepciones - Cola de Logs - Logs:** Se utiliza comunicación asíncrona para estas interacciones, ya que no se requiere una respuesta inmediata, sino solo el registro de los mensajes en la cola de logs para su posterior procesamiento.
+
+- **Autenticador/Autorizador:** 
+  - El **Autenticador** genera tokens de autenticación (JWT) basados en las credenciales de los clientes Web y Mobile.
+  - El **Autorizador** valida estos tokens y otorga acceso a recursos según los roles: los usuarios pueden acceder a sus incidencias, los agentes pueden gestionar incidencias, y los clientes pueden ver y generar reportes.
+
+- **Manejo de Excepciones:** A través del manejo de excepciones, el Gateway enmascara los errores provenientes del Gestor de Reportes, mostrando mensajes adecuados al usuario final basados en los códigos de error.
+
+- **Detección de Excepciones:** Permite monitorear y gestionar errores durante la generación de reportes, mejorando la resiliencia del sistema.
+
+- **API Gateway:** Gestiona todas las peticiones desde un punto central, manejando la autenticación y autorización, y redirigiéndolas a los servicios adecuados (Gestión de Clientes, Reportes, Incidencias y Fidelización).
+
+- **Balanceador de Carga:** Asegura que el sistema pueda manejar un mayor volumen de usuarios y tráfico, distribuyendo la carga entre múltiples servidores y manteniendo la operatividad en caso de fallos.
