@@ -23,17 +23,14 @@ Se espera que el componente ExceptionHandling, integrado en el API Gateway, reci
 10 horas por persona (2 desarrolladores) dando un total de 20 horas
 
 ## Hipótesis de Diseño
-| Aspecto | Detalles |
-|---|---|
-| Punto de sensibilidad | Componente ExceptionHandling dentro del API Gateway. |
-| Historia de arquitectura asociada | [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37) |
-| Nivel de incertidumbre | Medio |
 
-| Hipótesis |  El componente ExceptionHandling implementado en el API Gateway debe enmascarar correctamente los errores de autorización al consultar reportes con cuentas no autorizadas. Si un usuario sin los permisos adecuados intenta acceder a un reporte, el sistema debe responder en menos de 5 segundos, enmascarando los detalles del error y proporcionando un mensaje genérico que no revele información sensible. Este manejo adecuado de errores es fundamental para evitar la exposición de detalles internos del sistema y asegurar una experiencia consistente para el usuario. |
+El componente ExceptionHandling implementado en el API Gateway debe enmascarar correctamente los errores de autorización al consultar reportes con cuentas no autorizadas. Si un usuario sin los permisos adecuados intenta acceder a un reporte, el sistema debe responder en menos de 5 segundos, enmascarando los detalles del error y proporcionando un mensaje genérico que no revele información sensible. Este manejo adecuado de errores es fundamental para evitar la exposición de detalles internos del sistema y asegurar una experiencia consistente para el usuario.
+
+| Aspecto | Detalles |
 |---|---|
 | **Punto de sensibilidad** | El componente ExceptionHandling |
 | **Historia de arquitectura asociada** | [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37) |
-| **Nivel de incertidumbre** Medio, ya que si bien se espera que el componente ExceptionHandling funcione como diseñado, hay incertidumbres sobre cómo responderá bajo condiciones de alta carga o múltiples intentos de acceso no autorizados. Además, existe el riesgo de que algunos errores puedan no enmascararse correctamente o de que el tiempo de respuesta supere los 5 segundos en escenarios de estrés, lo cual podría comprometer la experiencia del usuario y la seguridad del sistema. |
+| **Nivel de incertidumbre** | Medio, ya que si bien se espera que el componente ExceptionHandling funcione como diseñado, hay incertidumbres sobre cómo responderá bajo condiciones de alta carga o múltiples intentos de acceso no autorizados. Además, existe el riesgo de que algunos errores puedan no enmascararse correctamente o de que el tiempo de respuesta supere los 5 segundos en escenarios de estrés, lo cual podría comprometer la experiencia del usuario y la seguridad del sistema. |
 
 ## Estilos de Arquitectura 
 
