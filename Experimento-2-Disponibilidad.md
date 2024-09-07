@@ -68,8 +68,8 @@ Se espera que el componente ExceptionHandling, integrado en el API Gateway, reci
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 |------------|----------------------------|-------------------|
-| Darío | - Diseñar e implementar el componente ExceptionHandling en el API Gateway para enmascarar errores.   | 2.5 horas |
-| Inés  | - Configurar y desplegar el API Gateway con el componente ExceptionHandling en un entorno Docker.  | 2.5 horas |
+| Darío | - Diseñar e implementar el componente ExceptionHandling en el API Gateway para enmascarar errores.   | 4 horas |
+| Inés  | - Configurar y desplegar el API Gateway con el componente ExceptionHandling en un entorno Docker.  | 4 horas |
 | Darío e Inés | - Crear escenarios de prueba que simulen consultas de reportes con cuentas no autorizadas.    | 2 horas |
 | Darío e Inés | - Desarrollar scripts de prueba en Postman o JMeter para evaluar la respuesta del sistema y medir tiempos de respuesta. | 2 horas |
 | Darío | - Ejecutar pruebas de carga y rendimiento en un entorno local (on-premise) para validar la capacidad de enmascarar errores y cumplir con los tiempos de respuesta esperados. | 3 horas|
