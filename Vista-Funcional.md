@@ -2,7 +2,17 @@
 Este documento presenta una vista funcional detallada de los componentes arquitectónicos y las decisiones de diseño adoptadas para el sistema ABCall.
 
 ## Vista de Componentes
-![componentes drawio (1)](https://github.com/user-attachments/assets/b6862b5e-615b-47e2-b57f-c8f81deefa9d)
+
+
+| **Proyecto** | ABCall | **ID** | VF-001 | **Elaboración** | Grupo 12 |
+|--|--|--|--|--|--|
+| Versión 2 | 2.0 | Vista | Componentes | **Modelo** | Funcional |
+
+### Convención
+<img width="600" alt="Screenshot 2024-09-07 at 12 45 37 PM" src="https://github.com/user-attachments/assets/c14f554c-86d6-4243-b31a-8fd49c72e153">
+
+### Diagrama
+![components v3](https://github.com/user-attachments/assets/86106751-5599-4df7-ae22-89a9bbb44a3f)
 
 ## Razonamiento
 
@@ -14,9 +24,16 @@ La solución está basada en una arquitectura de microservicios desplegada en co
 
 1. El **control de acceso**, implementado mediante los componentes de Autenticador y Autorizador, mejora significativamente la **seguridad** del sistema al gestionar la autenticación y autorización de usuarios, asegurando que solo usuarios autorizados accedan a los recursos según sus roles. Esta táctica es clave para garantizar la confidencialidad y la integridad de los datos, alineándose con los requisitos de seguridad de la HU [ABCALL-36](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-36), que trata sobre la autorización en la generación de reportes.
 
+<img width="717" alt="Screenshot 2024-09-07 at 1 27 48 PM" src="https://github.com/user-attachments/assets/24bab91c-5e11-4a87-b6fb-63d8dd5e30de">
+
 El **manejo de excepciones** contribuye a la **disponibilidad** y **resiliencia** del sistema al establecer mecanismos para gestionar errores de forma controlada. Esto permite que el sistema siga operativo incluso cuando se producen fallos, minimizando su impacto en la experiencia del usuario. La táctica se aplica, por ejemplo, al enmascarar mensajes de error provenientes del Gestor de Reportes en el componente Gateway, mostrando mensajes amigables al usuario según el código de error detectado.
 
+<img width="596" alt="Screenshot 2024-09-07 at 1 19 38 PM" src="https://github.com/user-attachments/assets/4e1199ed-96d1-46c7-8bf8-08caaf3267f2">
+
 La **detección de excepciones** favorece la **disponibilidad** y **mantenibilidad** del sistema mediante la identificación temprana de errores y fallos en los microservicios. Esto permite realizar intervenciones oportunas y reducir los tiempos de inactividad. Esta táctica está relacionada con la HU [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37), que aborda el manejo de errores durante la generación de reportes, permitiendo una respuesta más rápida y eficaz ante problemas.
+
+<img width="344" alt="Screenshot 2024-09-07 at 1 25 32 PM" src="https://github.com/user-attachments/assets/4f4aca22-bbad-4389-b0b2-73c017aaabe2">
+
 
 El **API Gateway** mejora tanto la **seguridad** como el **rendimiento** del sistema al centralizar la autenticación, autorización y otras políticas de seguridad. Además, optimiza las solicitudes dirigidas a los microservicios mediante técnicas como caching y balanceo de carga, lo que no solo refuerza la protección de los recursos sino que también mejora la eficiencia en la gestión de peticiones.
 
