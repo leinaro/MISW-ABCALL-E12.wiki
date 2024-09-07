@@ -1,33 +1,81 @@
 # Experimento 2 Disponibilidad
 
 ## Titulo del experimento
-Enmascarar error al enviar respuesta por error de autorización.
+Enmascarar errores de autorización al consultar reportes con cuenta no autorizada.
 
 ## Propósito del experimento
-Determinar si con la táctica de **exception handling** implementada en el
-componente Monitor dentro del API Gateway se puede enmascarar el error y notificarle al usuario en menos de 5 segundos el 100% de las veces. 
+
+Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada en el componente ExceptionHandling dentro del API Gateway es capaz de enmascarar errores de autorización y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
 
 ## Resultados esperados
-El componenete Monitor dentro del API Gateway recibe los mensajes de error de la aplicación, enmascara el mensaje y responde al cliente.
+
+Se espera que el componente ExceptionHandling, integrado en el API Gateway, reciba los mensajes de error relacionados con la autorización de consultas de reportes, enmascare los detalles de los errores y envíe respuestas adecuadas al cliente dentro del tiempo establecido.
 
 ## Recursos requeridos 
-Python + Flask, SQLite, Docker, Servidor local, Repositorio remoto en github
+- Python + Flask
+- SQLite
+- Docker
+- Instancia de Google Cloud Computing
+- Repositorio remoto en GitHub
+
 
 ## Esfuerzo total invertido
-8 horas por persona (2 desarrolladores) dando un total de 16 horas
+10 horas por persona (2 desarrolladores) dando un total de 20 horas
 
-## Hipótesis de diseño
-| hipotesis | |
+## Hipótesis de Diseño
+| Aspecto | Detalles |
 |---|---|
-|Punto de sensibilidad | componenete de Monitoreo dentro de API Gateway.|
-|Historia de arquitectura asociada| |
-Nivel de incertidumbre| Medio|
+| Punto de sensibilidad | Componente ExceptionHandling dentro del API Gateway. |
+| Historia de arquitectura asociada | [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37) |
+| Nivel de incertidumbre | Medio |
 
 ## Estilos de Arquitectura 
 
 | Estilos de Arquitectura asociados al experimento | Análisis (Atributos de calidad que favorece y desfavorece) |
 |---|---|
 | Microservicios | Favorece: <br> - Procesamiento independiente: favorece el retiro de la operación. <br> - Tecnología heterogénea: se pueden desplegar servicios en diferentes tecnologías. <br> Desfavorece: <br> - Complejidad de desarrollo: se deben desarrollar funcionalidades por aparte y su orquestación y coreografía son más complejas. <br> - Complejidad operacional: mantener los ambientes es más complejo. |
+
+| Tácticas de Arquitecturaasociadas al experimento | Descripción |
+|---|---|
+| Exception  Handling | Esta táctica de preparación y reparación nos ayuda a evitar que el sistema se bloquee. /n Cuando  ocurre  una  excepción,  el  sistema  puede  manejarla  de  manera  adecuada  y permitir que el flujo continue. /n Luego  de  detectar  una  excepción,  en  el  servicio  Gateway  agregamos  el  componente Exception  Handling  que  se  encargará  de  manejar  las  excepciones  definiendo  un código  de  error,  un  mensaje  que  indique  la  procedencia  del  error  y  un  mensaje  para mostrarle al usuario. |
+
+## Listado de componentes (Microservicios) involucrados en el experimento
+
+| Microservicio | Propósito y comportamiento esperado | TecnologíaAsociada |
+|--|--|--|
+| Gateway | Este microservicio expondrá los servicios web relacionados a la generación de reportes de manera síncrona, consumiendo los servicio en el componente de **gestor de reportes**. /n En caso de que la respuesta del componente de **gestor de reportes** sea exitosa y no presente errores, se responderá a la petición sin realizar ninguna modificación. /n Sin embargo, si se detecta un error en la respuesta del componente de **gestor de reportes**, se procederá a enmascarar la respuesta a la petición mediante la inclusión de un mensaje adecuado según el tipo de error identificado. | Python, flask, docker |
+| gestor de reportes | Este microservicio proporcionará servicio web diseñados para la gestion de repores. Sin embargo, hemos configurado el servicio para que falle aproximadamente una de cada diez veces y retorne diversos tipos de errores en respuesta a estas fallas. | Python, flask, docker |
+
+## Listado de conectores involucrados en el experimento
+
+| Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
+|--|--|--|
+| Endpoint gateway | Este conector es síncrono y debe responder en menos de 5 segundos, debería enviar solo respuestas con código 200 | TCP/IP |
+| Consultar reporte | Este conector es síncrono y debe enviar la respuesta del componente gestor de reportes, esto incluye resultados exitosos y respuestas fallidas | TCP/IP |
+
+| Tecnología asociada con el experimento /n (Desarrollo, infraestructura, almacenamiento) | Justificación |
+|--|--|
+| Lenguajes deprogramación | Python |
+| Plataforma de despliegue | Contenedores docker |
+| Bases de datos | - |
+| Herramientas de análisis | Excel |
+| Librerías | Flask-RESTful |
+| Frameworks de desarrollo | Flask |
+
+## Distribución de actividades por integrante
+
+# Distribución de Actividades por Integrante
+
+| Integrante | Tareas a Realizar | Esfuerzo Estimado |
+|------------|----------------------------|-------------------|
+| Darío | - Diseñar e implementar el componente ExceptionHandling en el API Gateway para enmascarar errores.   | 2.5 horas |
+| Inés  | - Configurar y desplegar el API Gateway con el componente ExceptionHandling en un entorno Docker.  | 2.5 horas |
+| Darío e Inés | - Crear escenarios de prueba que simulen consultas de reportes con cuentas no autorizadas.    | 2 horas |
+| Darío e Inés | - Desarrollar scripts de prueba en Postman o JMeter para evaluar la respuesta del sistema y medir tiempos de respuesta. | 2 horas |
+| Darío | - Ejecutar pruebas de carga y rendimiento en un entorno local (on-premise) para validar la capacidad de enmascarar errores y cumplir con los tiempos de respuesta esperados. | 3 horas|
+| Inés | - Analizar los resultados de las pruebas para verificar si se cumple con la meta de responder en menos de 5 segundos en el 100% de los casos.                                | 3 horas |
+| Darío e Inés | - Documentar los resultados obtenidos, incluyendo los tiempos de respuesta y la efectividad del enmascaramiento de errores.                                                  | 2 | 
+
 
 
 ## Resultados Obtenidos
