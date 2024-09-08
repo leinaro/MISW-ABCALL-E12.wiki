@@ -148,7 +148,12 @@ Mensualmente, los desarrolladores senior tendrán 50.4 horas dedicadas a ejecuta
 
 Estos esfuerzos corresponden al 55% del tiempo total dedicado a pruebas unitarias y CI/CD, 10% al diseño y automatización de pruebas de sistema, integración y aceptación, 15% a las pruebas de regresión visual,15% a las pruebas de integración y 5% a pruebas end to end manuales. 
 
-![piramide](https://github.com/user-attachments/assets/c51cebd3-d522-4774-b8f8-49eba48f0c9b)
+## Piramide de distribución de esfuerzo
+
+![Piramide](https://github.com/user-attachments/assets/e10486a0-f632-4dd3-8fed-ae953acd0c70)
+
+
+## Distribución de esfuerzo
 
 ![esfuerzo1](https://github.com/user-attachments/assets/f12450c8-badf-49d8-b243-70f85d9d7d10)
 
