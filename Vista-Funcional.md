@@ -9,7 +9,7 @@ Este documento presenta una vista funcional detallada de los componentes arquite
 | Versión 2 | 2.0 | Vista | Componentes | **Modelo** | Funcional |
 
 ### Convención
-<img width="600" alt="Screenshot 2024-09-07 at 12 45 37 PM" src="https://github.com/user-attachments/assets/c14f554c-86d6-4243-b31a-8fd49c72e153">
+![image](https://github.com/user-attachments/assets/967e8651-8a9a-4df6-b137-345c7854fc6d)
 
 ### Diagrama
 ![components v4](https://github.com/user-attachments/assets/7397bbb8-4fa7-4e4d-a0e0-d98f66e4baae)
