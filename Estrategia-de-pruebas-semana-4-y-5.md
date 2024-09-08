@@ -68,7 +68,7 @@ La aplicación de ABCall es una plataforma integral de gestión de servicios de 
 
 
 ### Diagrama de arquitectura
-![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
+![components v4](https://github.com/user-attachments/assets/7397bbb8-4fa7-4e4d-a0e0-d98f66e4baae)
 
 ### 1.6. Diagrama de Contexto:
 
