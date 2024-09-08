@@ -4,7 +4,7 @@
 ![Flujo informacion](https://github.com/user-attachments/assets/0071edad-b2c9-461f-83ff-006da8772901)
 
 ### Error handling | Autorizador
-![Error handler](https://github.com/user-attachments/assets/2b805537-41ac-49b2-9ef7-da993faf5142)
+![Error handler](https://github.com/user-attachments/assets/702cf5ec-89eb-4fe1-ad1c-286fb10c1cb4)
 
 ### Modelo de dominio
 ![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
