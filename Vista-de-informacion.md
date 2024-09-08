@@ -13,15 +13,13 @@
 
 ### Estilo utilizado
 
-El enfoque elegido para esta vista sigue el modelo de microservicios, lo cual se refleja en el hecho de que cada entidad, con sus múltiples instancias, actúa como un microservicio autónomo. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única bien definida. Según las necesidades del sistema, estos servicios pueden escalarse horizontalmente para manejar la carga de trabajo requerida en cualquier momento.
+El enfoque elegido para esta vista sigue el modelo de microservicios, lo cual se refleja en el hecho de que cada entidad, actúa como un microservicio autónomo. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única bien definida. Según las necesidades del sistema, estos servicios pueden escalarse horizontalmente para manejar la carga de trabajo requerida en cualquier momento.
 
-Además, al implementar estrategias de procesamiento asíncrono, como el uso de una plataforma de mensajería, se minimiza el acoplamiento entre las distintas entidades del sistema. Esto no solo mejora la disponibilidad y la escalabilidad, sino que también aumenta la flexibilidad, características fundamentales de la arquitectura de microservicios. Al mismo tiempo, permite que el sistema sea fácilmente mantenible y evolucione sin afectar las partes ya existentes.
+Además, al implementar el uso de una plataforma de mensajería, se minimiza el acoplamiento entre las distintas entidades del sistema. Esto no solo mejora la disponibilidad y la escalabilidad, sino que también aumenta la flexibilidad, características fundamentales de la arquitectura de microservicios. Al mismo tiempo, permite que el sistema sea fácilmente mantenible y evolucione sin afectar las partes ya existentes.
 
 ### Tacticas utilizadas
 
-- **Autorizador**: Un módulo de autorización está encargado de verificar que cada solicitud al sistema cumpla con los requisitos de seguridad y permisos. Este control centralizado garantiza que solo usuarios y servicios autorizados puedan acceder o modificar la información sensible.
-
-- **Procesamiento Asíncrono**: Para mejorar la capacidad de respuesta del sistema, se implementa procesamiento asíncrono en operaciones que no requieren respuesta inmediata, como las notificaciones a usuarios.
+- **Autorizador/Autenticador**: Un módulo de autorización está encargado de verificar que cada solicitud al sistema cumpla con los requisitos de seguridad y permisos. Este control centralizado garantiza que solo usuarios y servicios autorizados puedan acceder o modificar la información sensible.
 
 - **Exception Handling** : Un sistema especializado que captura y gestiona excepciones en tiempo real. 
 
@@ -40,5 +38,3 @@ Las decisiones de diseño en la vista de información se han centrado en mejorar
 - **Confidencialidad**: La implementación del autorizador asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
 
 - **Integridad**: El monitor garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
-
-- **Latencia**: El uso de procesamiento asíncrono permite manejar tareas de manera eficiente y reducir la latencia en las operaciones críticas. 
