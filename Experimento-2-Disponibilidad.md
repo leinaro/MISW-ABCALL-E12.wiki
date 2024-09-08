@@ -83,7 +83,7 @@ El sistema debe responder en menos de 5 segundos, enmascarando los detalles del 
 | Darío e Inés | - Desarrollar scripts de prueba en K6 para evaluar la respuesta del sistema y medir tiempos de respuesta. | 2 horas |
 | Darío | - Ejecutar pruebas de carga y rendimiento en un entorno cloud para validar la capacidad de enmascarar errores y cumplir con los tiempos de respuesta esperados. | 3 horas|
 | Inés | - Analizar los resultados de las pruebas para verificar si se cumple con la meta de responder en menos de 5 segundos en el 100% de los casos.                                | 3 horas |
-| Darío e Inés | - Documentar los resultados obtenidos, incluyendo los tiempos de respuesta y la efectividad del enmascaramiento de errores.                                                  | 2 | 
+| Darío e Inés | - Documentar los resultados obtenidos, incluyendo los tiempos de respuesta y la efectividad del enmascaramiento de errores.                                                  | 2 horas | 
 
 
 
