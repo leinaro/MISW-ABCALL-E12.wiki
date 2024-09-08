@@ -102,7 +102,7 @@ Se definió la duración del plan de pruebas de Siete (7) semanas, la distribuci
 
 ### 2.3. Presupuesto de pruebas:
 
-- ** 2.3.1 Recursos Humanos**: Cuatro (4) Ingenieros senior full stack con experiencia en desarrollo, diseño y automatización de pruebas, habilidades en python, kotlin, typescript, angular, android, aws, y con experiencia en manejo de herramientas como K6, JMeter, Cypress, pruebas de regresión visual, técnicas de generación de datos, proveedor cloud con disponibilidad de 8 horas diarias, durante 8 semanas para un total de 320 horas.
+- ** 2.3.1 Recursos Humanos**: Cuatro (4) Ingenieros senior full stack con experiencia en desarrollo, diseño y automatización de pruebas, habilidades en python, kotlin, typescript, angular, android, aws, y con experiencia en manejo de herramientas como K6, JMeter, Cypress, pruebas de regresión visual, técnicas de generación de datos,  durante 12 horas por semana en un rango de 7 semanas para un total de 336 horas.
 - ** 2.3.2 Recursos Computacionales**:
   - **Estaciones de Trabajo**:
     - Procesador: Apple M2 o Intel Core i7/i9 o AMD Ryzen 7/9 (mínimo 6-8 núcleos).
@@ -121,7 +121,7 @@ Se definió la duración del plan de pruebas de Siete (7) semanas, la distribuci
       - Agentes de CI: Al menos 2-3 máquinas virtuales/instancias dedicadas para ejecutar pruebas.
 
 - ** 2.3.3 Recursos Económicos para la contratación de servicios/personal**:
-  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante **siete (7) semanas**, con un costo promedio de 10 dólares la hora según el siguiente sitio web ([glassdoor](https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm)) para un valor aproximado de $3840. 
+  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante **siete (7) semanas**, con un costo promedio de 15 dólares la hora según el siguiente sitio web ([glassdoor](https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm)) para un valor aproximado de $5040. 
 
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
@@ -136,17 +136,17 @@ Se definió la duración del plan de pruebas de Siete (7) semanas, la distribuci
 
 Se busca seguir la estrategia de distribución de esfuerzo, pirámide de automatización propuesta por Alister scott en donde: 
  
-Se asignarán 250 horas para la configuración de pruebas unitarias y la implementación de pipelines de CI/CD. Los desarrolladores integrarán estas pruebas como parte de su trabajo, y un ingeniero senior aportará 16 horas adicionales para configurar el pipeline, que ejecutará automáticamente las pruebas unitarias tras cada push en el repositorio.  
+Se asignarán 176.6 horas para la configuración de pruebas unitarias y la implementación de pipelines de CI/CD. Los desarrolladores integrarán estas pruebas como parte de su trabajo, y un ingeniero senior aportará 8 horas adicionales para configurar el pipeline, que ejecutará automáticamente las pruebas unitarias tras cada push en el repositorio.  
 
-Para el diseño y automatización de pruebas de sistema, integración y aceptación, se destinarán 58 horas. Los ingenieros senior dedicarán estas horas a crear escenarios de prueba, incluyendo la validación de campos con datos apriori.  
+Para el diseño y automatización de pruebas de sistema, integración y aceptación, se destinarán 33.6 horas. Los ingenieros senior dedicarán estas horas a crear escenarios de prueba, incluyendo la validación de campos con datos apriori.  
 
-Además, se emplearán 58 horas en el diseño y la implementación de pruebas de regresión visual para las funcionalidades core de la aplicación móvil. 
+Además, se emplearán 50.4 horas en el diseño y la implementación de pruebas de regresión visual para las funcionalidades core de la aplicación móvil. 
 
-Se dedicarán 39 horas a pruebas end to end manuales. para todas las funcionalidades core.  
+Se dedicarán 16.8 horas a pruebas end to end manuales. para todas las funcionalidades core.  
 
-Mensualmente, los desarrolladores senior tendrán 640 horas dedicadas a su trabajo, con 640 horas destinadas a la ejecución de pipelines de los desarrolladores. Durante la primera semana, se requerirán 216 horas adicionales para ejecutar las pruebas de rendimiento en la infraestructura de cloud. 
+Mensualmente, los desarrolladores senior tendrán 50.4 horas dedicadas a ejecutar pruebas de integración en la infraestructura de cloud. 
 
-Estos esfuerzos corresponden al 65% del tiempo total dedicado a pruebas unitarias y CI/CD, 15% al diseño y automatización de pruebas de sistema, integración y aceptación, 15% a las pruebas de regresión visual, y 5% a pruebas end to end manuales. 
+Estos esfuerzos corresponden al 55% del tiempo total dedicado a pruebas unitarias y CI/CD, 10% al diseño y automatización de pruebas de sistema, integración y aceptación, 15% a las pruebas de regresión visual,15% a las pruebas de integración y 5% a pruebas end to end manuales. 
 
 ![piramide](https://github.com/user-attachments/assets/c51cebd3-d522-4774-b8f8-49eba48f0c9b)
 
