@@ -152,8 +152,8 @@ Estos esfuerzos corresponden al 65% del tiempo total dedicado a pruebas unitaria
 
 ![esfuerzo1](https://github.com/user-attachments/assets/f12450c8-badf-49d8-b243-70f85d9d7d10)
 
-## **Actualizado semana 4**
-![esfuerzo2](https://github.com/user-attachments/assets/67c9c4bb-ee39-41a7-9fc9-3aa37137161c)
+## **Actualizado semana 4 y 5**
+![esfuerzo2](![image](https://github.com/user-attachments/assets/7068d353-1126-4e52-a14a-7408799895bb))
 
 
 
