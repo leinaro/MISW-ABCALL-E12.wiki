@@ -1,6 +1,6 @@
 ## Modelo de despliegue
 
-<img width="906" alt="image" src="https://github.com/user-attachments/assets/bf2a6ef4-7d39-4e08-b352-2df3f4aeab11">
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/7156ef65-4e17-4ef3-bad8-b9078ba34386">
 
 ## Razonamiento
 
