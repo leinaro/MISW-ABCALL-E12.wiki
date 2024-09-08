@@ -121,7 +121,7 @@ Se definió la duración del plan de pruebas de ocho (8) semanas, la distribuci�
       - Agentes de CI: Al menos 2-3 máquinas virtuales/instancias dedicadas para ejecutar pruebas.
 
 - ** 2.3.3 Recursos Económicos para la contratación de servicios/personal**:
-  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante ocho (8) semanas (dos meses), con un costo promedio de 10 dólares la hora según el siguiente sitio web ([glassdoor](https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm)) para un valor aproximado de $3840. 
+  Se usarán los conocimientos de cuatro (4) ingenieros full stack senior durante **siete (7) semanas**, con un costo promedio de 10 dólares la hora según el siguiente sitio web ([glassdoor](https://www.glassdoor.es/Sueldos/colombia-fullstack-developer-sueldo-SRCH_IL.0,8_IN54_KO9,28.htm)) para un valor aproximado de $3840. 
 
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
