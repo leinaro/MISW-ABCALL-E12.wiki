@@ -3,7 +3,7 @@
 ### Flujo de informacion
 ![Flujo informacion (2)](https://github.com/user-attachments/assets/539889c9-3a1e-46cf-9363-e68931447fba)
 
-### Error handling y Autorizador en detalle
+### Error handling y Autorizador
 ![Error handler](https://github.com/user-attachments/assets/702cf5ec-89eb-4fe1-ad1c-286fb10c1cb4)
 
 ### Modelo de dominio
