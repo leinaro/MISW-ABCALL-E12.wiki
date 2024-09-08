@@ -34,9 +34,10 @@ Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibili
 
 
 ### Razonamiento
-Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, confidencialidad y escalabilidad del sistema:
+Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, confidencialidad y facilidad de integracion del sistema:
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
 - **Confidencialidad**: La implementación del autorizador en el gateway se asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
 
+- **Facilidad de Integración**: El uso de microservicios y un API Gateway facilita la integración con otros sistemas o servicios, permitiendo que nuevas funcionalidades se añadan de manera modular sin afectar al resto de la arquitectura.
