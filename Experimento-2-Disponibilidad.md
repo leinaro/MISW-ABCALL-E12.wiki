@@ -32,9 +32,9 @@ El sistema debe responder en menos de 5 segundos, enmascarando los detalles del 
 
 | Aspecto | Detalles |
 |---|---|
-| **Punto de sensibilidad** | El componente ExceptionHandling |
+| **Punto de sensibilidad** | El componente APIgateway|
 | **Historia de arquitectura asociada** | [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37) |
-| **Nivel de incertidumbre** | Medio, ya que si bien se espera que el componente ExceptionHandling funcione como diseñado, hay incertidumbres sobre cómo responderá bajo condiciones de alta carga o múltiples intentos de acceso no autorizados. Además, existe el riesgo de que algunos errores puedan no enmascararse correctamente o de que el tiempo de respuesta supere los 5 segundos en escenarios de estrés, lo cual podría comprometer la experiencia del usuario y la seguridad del sistema. |
+| **Nivel de incertidumbre** | Medio, ya que si bien se espera que el componente ExceptionHandling funcione como fué diseñado, hay incertidumbres sobre cómo responderá bajo condiciones de alta carga o múltiples intentos de acceso no autorizados. Además, existe el riesgo de que algunos errores no puedan enmascararse correctamente o que el tiempo de respuesta supere los 5 segundos en escenarios de estrés, lo cual podría comprometer la experiencia del usuario y la seguridad del sistema. |
 
 ## Estilos de Arquitectura 
 
