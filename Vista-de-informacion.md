@@ -29,6 +29,8 @@ Además, al implementar el uso de una plataforma de mensajería, se minimiza el 
 
 - **Descomposición por Subdominio:** divide el sistema en microservicios basados en áreas funcionales específicas o subdominios del negocio. Esto permite que cada microservicio se enfoque en una tarea concreta, manteniendo una separación clara de responsabilidades, lo que facilita el desarrollo, despliegue y escalabilidad de cada componente de manera independiente.
 
+- **Balanceador de Carga**: Distribuye el tráfico de usuarios y solicitudes para optimizar el uso de los recursos y asegurar la disponibilidad.
+
 
 ### Razonamiento
 Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, eficiencia operativa, seguridad y escalabilidad del sistema:
