@@ -5,7 +5,7 @@ Enmascarar errores de autorización al consultar reportes con cuenta no autoriza
 
 ## Propósito del experimento
 
-Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada en el componente ExceptionHandling dentro del API Gateway es capaz de enmascarar errores de autorización y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
+Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada dentro del API Gateway es capaz de enmascarar los errores y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
 
 ## Resultados esperados
 
