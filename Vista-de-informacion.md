@@ -34,7 +34,7 @@ Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibili
 
 
 ### Razonamiento
-Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, seguridad y escalabilidad del sistema:
+Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, confidencialidady escalabilidad del sistema:
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
