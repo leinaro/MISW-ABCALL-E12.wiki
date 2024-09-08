@@ -12,7 +12,7 @@ Este documento presenta una vista funcional detallada de los componentes arquite
 <img width="600" alt="Screenshot 2024-09-07 at 12 45 37 PM" src="https://github.com/user-attachments/assets/c14f554c-86d6-4243-b31a-8fd49c72e153">
 
 ### Diagrama
-![components v3](https://github.com/user-attachments/assets/86106751-5599-4df7-ae22-89a9bbb44a3f)
+![components v4](https://github.com/user-attachments/assets/7397bbb8-4fa7-4e4d-a0e0-d98f66e4baae)
 
 ## Razonamiento
 
