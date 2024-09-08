@@ -5,11 +5,11 @@ Enmascarar errores de autorización al consultar reportes con cuenta no autoriza
 
 ## Propósito del experimento
 
-Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada dentro del API Gateway es capaz de enmascarar los errores y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
+Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada dentro del API Gateway es capaz de enmascarar los errores que provienen de diferentes componentes y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
 
 ## Resultados esperados
 
-Se espera que el componente ExceptionHandling, integrado en el API Gateway, reciba los mensajes de error relacionados con la autorización de consultas de reportes, enmascare los detalles de los errores y envíe respuestas adecuadas al cliente dentro del tiempo establecido.
+Se espera que el componente API Gateway, cuando fallen las peticiones a los componenetes **generación de reportes y gestión de incidencias**, o falle la autenticación-autorización, enmascare los detalles de los errores y envíe respuestas adecuadas al cliente dentro del tiempo establecido.
 
 ## Recursos requeridos 
 - Python + Flask
@@ -17,14 +17,18 @@ Se espera que el componente ExceptionHandling, integrado en el API Gateway, reci
 - Docker
 - Instancia de Google Cloud Computing
 - Repositorio remoto en GitHub
-
+- K6
 
 ## Esfuerzo total invertido
 10 horas por persona (2 desarrolladores) dando un total de 20 horas
 
 ## Hipótesis de Diseño
 
-El componente ExceptionHandling implementado en el API Gateway debe enmascarar correctamente los errores de autorización al consultar reportes con cuentas no autorizadas. Si un usuario sin los permisos adecuados intenta acceder a un reporte, el sistema debe responder en menos de 5 segundos, enmascarando los detalles del error y proporcionando un mensaje genérico que no revele información sensible. Este manejo adecuado de errores es fundamental para evitar la exposición de detalles internos del sistema y asegurar una experiencia consistente para el usuario.
+El componente API Gateway debe enmascarar correctamente 
+* los errores generados en las peticiones a los componentes internos de la aplicación, gestion de incidentes y generación de reportes. 
+* los errores de autorización al intentar acceder a servicios que no están asignados al role del usuario.
+
+El sistema debe responder en menos de 5 segundos, enmascarando los detalles del error y proporcionando un mensaje genérico que no revele información sensible. Este manejo adecuado de errores es fundamental para evitar la exposición de detalles internos del sistema y asegurar una experiencia consistente para el usuario.
 
 | Aspecto | Detalles |
 |---|---|
