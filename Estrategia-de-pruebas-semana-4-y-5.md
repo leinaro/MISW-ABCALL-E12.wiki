@@ -82,14 +82,14 @@ La aplicación de ABCall es una plataforma integral de gestión de servicios de 
 ## 2. Contexto de la Estrategia de Pruebas
 
 ### 2.1. Objetivos:
-Diseñar las pruebas de sistema e integración, de extremo a extremo y escenarios de validación de datos, usando técnicas manuales y automatizadas. Adicionalmente, se quiere reportar al menos 10 incidencias detectadas en la aplicación ABCall, durante las ocho (8) semanas de pruebas.
+Diseñar las pruebas de sistema e integración, de extremo a extremo y escenarios de validación de datos, usando técnicas manuales y automatizadas. Adicionalmente, se quiere reportar al menos 10 incidencias detectadas en la aplicación ABCall, durante las Siete(7) semanas de pruebas.
 
 - **Key result 2.1.1**: Desarrollar pruebas unitarias durante el desarrollo, que cubran mínimo el 80% del código de la aplicación web y móvil de ABCall.
 - **Key result 2.1.2**: Implementar pruebas de regresión visual en la aplicación móvil para las pantallas de reportes.
 - **Key result 2.1.3**: Diseñar e implementar pruebas de sistema, integración y aceptación para la funcionalidad Gestión y monitoreo de incidentes.
 - **Key result 2.1.4**: Diseñar e implementar pruebas de sistema, integración y aceptación para la funcionalidad registro de clientes de ABCall.
 - **Key result 2.1.5**: Incluir en el diseño y ejecución de todas las pruebas de aceptación, escenarios de validación de datos con generación de datos apriori.
-- **Key result 2.1.6**: Reportar en Jira mínimo 10 bugs con la realización y ejecución de las pruebas durante las ocho (8) semanas, sobre las funcionalidades definidas.
+- **Key result 2.1.6**: Reportar en Jira mínimo 10 bugs con la realización y ejecución de las pruebas durante las Siete (7) semanas, sobre las funcionalidades definidas.
 - **Key result 2.1.7**: Diseñar y ejecutar pruebas de carga en la funcionalidad de Gestión y monitoreo de incidentes, para asegurar que la latencia de la aplicación se mantiene dentro de los límites establecidos en los requisitos de calidad.
 - **Key result 2.1.8**: Evaluar la capacidad del sistema para manejar cargas inesperadas con la implementación de pruebas de estrés en la funcionalidad de Gestión y monitoreo de incidentes.
 - **Key result 2.1.9**: Automatizar ejecución de pruebas unitarias durante el proceso de desarrollo.
@@ -98,7 +98,7 @@ Diseñar las pruebas de sistema e integración, de extremo a extremo y escenario
  - **Key result 2.1.11**: Diseñar y ejecutar pruebas Manuales para verificar la internacionalización de la aplicación móvil.
 
 ### 2.2. Duración de la iteración de pruebas:
-Se definió la duración del plan de pruebas de ocho (8) semanas, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo.
+Se definió la duración del plan de pruebas de Siete (7) semanas, la distribución de horas se puede ver en detalle en la sección de distribución de esfuerzo.
 
 ### 2.3. Presupuesto de pruebas:
 
