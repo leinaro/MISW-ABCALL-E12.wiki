@@ -1,7 +1,7 @@
 ## Modelo de informacion
 
 ### Flujo de informacion
-![Flujo informacion](https://github.com/user-attachments/assets/0071edad-b2c9-461f-83ff-006da8772901)
+![Flujo informacion (2)](https://github.com/user-attachments/assets/539889c9-3a1e-46cf-9363-e68931447fba)
 
 ### Error handling | Autorizador
 ![Error handler](https://github.com/user-attachments/assets/702cf5ec-89eb-4fe1-ad1c-286fb10c1cb4)
@@ -13,9 +13,9 @@
 
 ### Estilo utilizado
 
-El enfoque elegido para esta vista sigue el modelo de microservicios, lo cual se refleja en el hecho de que cada entidad, actúa como un microservicio autónomo. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única bien definida. Según las necesidades del sistema, estos servicios pueden escalarse horizontalmente para manejar la carga de trabajo requerida en cualquier momento.
+El enfoque adoptado para esta vista sigue el modelo de microservicios, en el que cada entidad opera como un microservicio independiente. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única claramente definida. Según las necesidades del sistema, los servicios pueden escalarse horizontalmente para gestionar la carga de trabajo de manera eficiente.
 
-Además, al implementar el uso de una plataforma de mensajería, se minimiza el acoplamiento entre las distintas entidades del sistema. Esto no solo mejora la disponibilidad y la escalabilidad, sino que también aumenta la flexibilidad, características fundamentales de la arquitectura de microservicios. Al mismo tiempo, permite que el sistema sea fácilmente mantenible y evolucione sin afectar las partes ya existentes.
+Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibilidad, lo que permite que el sistema evolucione y se mantenga sin afectar los componentes ya existentes.
 
 ### Tacticas utilizadas
 
