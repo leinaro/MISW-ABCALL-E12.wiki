@@ -4,7 +4,8 @@
 ![Flujo informacion (2)](https://github.com/user-attachments/assets/539889c9-3a1e-46cf-9363-e68931447fba)
 
 ### Error handling y Autorizador
-![Error handler](https://github.com/user-attachments/assets/702cf5ec-89eb-4fe1-ad1c-286fb10c1cb4)
+![Error handler (1)](https://github.com/user-attachments/assets/c72b17e9-7a63-45dc-a835-5b4ff89b6c50)
+
 
 ### Modelo de dominio
 ![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
@@ -33,10 +34,9 @@ Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibili
 
 
 ### Razonamiento
-Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, eficiencia operativa, seguridad y escalabilidad del sistema:
+Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, seguridad y escalabilidad del sistema:
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
-- **Confidencialidad**: La implementación del autorizador asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
+- **Confidencialidad**: La implementación del autorizador en el gateway se asegura que solo los usuarios con los permisos correctos puedan acceder a información sensible, protegiendo así los datos confidenciales y cumpliendo con los requisitos de seguridad.
 
-- **Integridad**: El monitor garantiza que cualquier error en el procesamiento de la información sea gestionado inmediatamente, preservando la integridad de los datos y del sistema en general.
