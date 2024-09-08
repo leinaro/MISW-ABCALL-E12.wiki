@@ -25,7 +25,7 @@
 * [Vista Funcional](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Funcional)
 * [Experimento 1 confidencialidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-1-Confidencialidad)
 * [Experimento 2 disponibilidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-2-Disponibilidad)
-* [Estrategia de pruebas Semana 4](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4)
+* [Estrategia de pruebas Semana 4](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4-y-5)
 
 
 # Semana 6 y 7 
