@@ -1,7 +1,7 @@
 ## Modelo de informacion
 
 ### Flujo de informacion
-![Flujo informacion (2)](https://github.com/user-attachments/assets/539889c9-3a1e-46cf-9363-e68931447fba)
+![Flujo informacion (3)](https://github.com/user-attachments/assets/eeae9a97-3c1c-4466-bf54-eb3555d6c978)
 
 ### Error handling y Autorizador
 ![Error handler (1)](https://github.com/user-attachments/assets/c72b17e9-7a63-45dc-a835-5b4ff89b6c50)
