@@ -12,7 +12,7 @@ Este documento presenta una vista funcional detallada de los componentes arquite
 ![image](https://github.com/user-attachments/assets/967e8651-8a9a-4df6-b137-345c7854fc6d)
 
 ### Diagrama
-![components v4](https://github.com/user-attachments/assets/7397bbb8-4fa7-4e4d-a0e0-d98f66e4baae)
+![components proyecto1-semana 6](https://github.com/user-attachments/assets/4f32f056-a6f3-4b90-a1ae-ba185d7a4692)
 
 ## Razonamiento
 
