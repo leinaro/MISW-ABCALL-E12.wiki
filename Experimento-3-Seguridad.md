@@ -46,8 +46,8 @@ Se espera que las tácticas de identificación de actores y restricción de logi
 
 | Microservicio | Propósito y comportamiento esperado | TecnologíaAsociada |
 |--|--|--|
-| APIGateway | Este microservicio expondrá los servicios web relacionados a la generación de reportes de manera síncrona, consumiendo los servicio en el componente de **gestor de reportes**. /n En caso de que la respuesta del componente de **gestor de reportes** sea exitosa y no presente errores, se responderá a la petición sin realizar ninguna modificación. /n Sin embargo, si se detecta un error en la respuesta del componente de **gestor de reportes**, se procederá a enmascarar la respuesta a la petición mediante la inclusión de un mensaje adecuado según el tipo de error identificado. | Python, flask, docker |
-| gestor de Agentes | Este microservicio proporcionará servicios web diseñados para la gestion de Agentes. Hemos configurado el servicio para que capture informacion relevante de los casos en los que trabaja el agente, cuando el Agente hace login se obtendrá una pregunta con el uso de IA generativa sobre la información de los casos en los que ha trabajado el agente, la respuesta a esta pregunta determina si se permite el acceso al sistema| Python, flask, docker |
+| APIGateway | Este microservicio expondrá los servicios web relacionados a la gestion del login del Agente, generar y validar preguntas de verificación. cuando el Agente hace login se obtendrá una pregunta con el uso de IA generativa sobre la información de los casos en los que ha trabajado el agente, la respuesta a esta pregunta determina si se permite el acceso al sistema| Python, flask, docker |
+| gestor de Agentes | Este microservicio proporcionará servicios web diseñados para la gestion de Agentes. Hemos configurado el servicio para que capture informacion relevante de los casos en los que trabaja el agente y su información personal. | Python, flask, docker |
 
 ## Listado de conectores involucrados en el experimento
 
