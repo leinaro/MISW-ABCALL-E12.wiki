@@ -72,14 +72,13 @@ Se espera que las tácticas de identificación de actores y restricción de logi
 
 | Integrante | Tareas a Realizar | Esfuerzo Estimado |
 |------------|----------------------------|-------------------|
-| Darío | - Diseñar e implementar el componente API Gateway para enmascarar errores.   | 4 horas |
-| Inés  | - Configurar y desplegar el API Gateway con el componente Api gateway en entorno cloud.  | 4 horas |
-| Darío e Inés | - Crear escenarios de prueba que simulen consultas de reportes con cuentas de reportes y creacón de incidencias.    | 2 horas |
-| Darío e Inés | - Desarrollar scripts de prueba en K6 para evaluar la respuesta del sistema y medir tiempos de respuesta. | 2 horas |
-| Darío | - Ejecutar pruebas de carga y rendimiento en un entorno cloud para validar la capacidad de enmascarar errores y cumplir con los tiempos de respuesta esperados. | 3 horas|
-| Inés | - Analizar los resultados de las pruebas para verificar si se cumple con la meta de responder en menos de 5 segundos en el 100% de los casos.                                | 3 horas |
-| Darío e Inés | - Documentar los resultados obtenidos, incluyendo los tiempos de respuesta y la efectividad del enmascaramiento de errores.                                                  | 2 horas | 
-
+| Andrés | - Diseñar e implementar el componente API Gateway.   | 8 horas |
+| Inés  | - Configurar y desplegar el componente Api gateway en entorno cloud.  | 8 horas |
+| Dario | - Construir componenete gestión de agentes    | 4 horas |
+| Emmanuel | - Desarrollar integración con IA generativa | 4 horas |
+| Darío | - Crear escenarios de prueba que simulen consultas de gestión de incidencias. | 6 horas|
+| Andrés | - Analizar los resultados | 6 horas |
+| Inés | - Documentar los resultados obtenidos.| 6 horas | 
 
 
 ## Resultados Obtenidos
