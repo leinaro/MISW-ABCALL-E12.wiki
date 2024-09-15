@@ -81,4 +81,3 @@ Se espera que las tácticas de identificación de actores y restricción de logi
 | Inés | - Documentar los resultados obtenidos.| 6 horas | 
 
 
-## Resultados Obtenidos
