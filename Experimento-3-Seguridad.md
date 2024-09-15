@@ -1,15 +1,15 @@
 # Experimento 3 Seguridad
 
 ## Titulo del experimento
-Enmascarar errores de autorización al consultar reportes con cuenta no autorizada.
+Verificación de Identidad en ABCall:Un Enfoque con IA generativa y Tácticas de Autenticación Segura
 
 ## Propósito del experimento
 
-Determinar si a través del uso de las tacticas identificar actores y restringir login se puede asegurar que los agentes de ABCall no puedan ser suplantados, para esto, se usará un componenente que recolecte y analíce información sobre los agentes y sus acciones, tanto en incidencias creadas como en su comportasmiento dentro del sistema, se utilizará un modelo de IA generativa para generar preguntas personalizadas en el proceso de inicio de sesión, reforzando la autenticidad del acceso. 
+Determinar si a través del uso de las tacticas identificar actores y restringir login se puede asegurar que los agentes de ABCall no puedan ser suplantados, para esto, se usará un componenente que recolecte y analíce información sobre los agentes y sus acciones, tanto en incidencias creadas como en su comportasmiento dentro del sistema, se utilizará un modelo de IA generativa para obtener preguntas personalizadas en el proceso de inicio de sesión, reforzando la autenticidad del acceso. 
 
 ## Resultados esperados
 
-Se espera que el componente API Gateway, cuando fallen las peticiones a los componenetes **generación de reportes y gestión de incidencias**, o falle la autenticación-autorización, enmascare los detalles de los errores y envíe respuestas adecuadas al cliente dentro del tiempo establecido.
+Se espera que las tácticas de identificación de actores y restricción de login reduzcan significativamente la suplantación de agentes en ABCall. El componente de análisis debería registrar detectar comportamientos para que el modelo de IA generativa pueda generar preguntas personalizadas, dificultando el acceso no autorizado.
 
 ## Recursos requeridos 
 - Python + Flask
@@ -20,21 +20,16 @@ Se espera que el componente API Gateway, cuando fallen las peticiones a los comp
 - K6
 
 ## Esfuerzo total invertido
-10 horas por persona (2 desarrolladores) dando un total de 20 horas
+10 horas por persona (4 desarrolladores) dando un total de 40 horas
 
 ## Hipótesis de Diseño
 
-El componente API Gateway debe enmascarar correctamente 
-* los errores generados en las peticiones a los componentes internos de la aplicación, gestion de incidentes y generación de reportes. 
-* los errores de autorización al intentar acceder a servicios que no están asignados al role del usuario.
-
-El sistema debe responder en menos de 5 segundos, enmascarando los detalles del error y proporcionando un mensaje genérico que no revele información sensible. Este manejo adecuado de errores es fundamental para evitar la exposición de detalles internos del sistema y asegurar una experiencia consistente para el usuario.
 
 | Aspecto | Detalles |
 |---|---|
-| **Punto de sensibilidad** | El componente APIgateway|
-| **Historia de arquitectura asociada** | [ABCALL-37](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-37) |
-| **Nivel de incertidumbre** | Medio, ya que si bien se espera que el componente ExceptionHandling funcione como fué diseñado, hay incertidumbres sobre cómo responderá bajo condiciones de alta carga o múltiples intentos de acceso no autorizados. Además, existe el riesgo de que algunos errores no puedan enmascararse correctamente o que el tiempo de respuesta supere los 5 segundos en escenarios de estrés, lo cual podría comprometer la experiencia del usuario y la seguridad del sistema. |
+| **Punto de sensibilidad** | El componente gestor de agentes|
+| **Historia de arquitectura asociada** | [ABCALL-39](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-39) |
+| **Nivel de incertidumbre** | Alto, ya que si bien se espera que el componente gestion de agentes funcione como fué diseñado, hay incertidumbre sobre la precisión de en la generacion de las preguntas personalizadas y la validación de las mismas para identificar al agente|
 
 ## Estilos de Arquitectura 
 
@@ -42,9 +37,10 @@ El sistema debe responder en menos de 5 segundos, enmascarando los detalles del 
 |---|---|
 | Microservicios | Favorece: <br> - Procesamiento independiente: favorece el retiro de la operación. <br> - Tecnología heterogénea: se pueden desplegar servicios en diferentes tecnologías. <br> Desfavorece: <br> - Complejidad de desarrollo: se deben desarrollar funcionalidades por aparte y su orquestación y coreografía son más complejas. <br> - Complejidad operacional: mantener los ambientes es más complejo. |
 
-| Tácticas de Arquitecturaasociadas al experimento | Descripción |
+| Tácticas de Arquitectura asociadas al experimento | Descripción |
 |---|---|
-| Exception  Handling | Esta táctica de preparación y reparación nos ayuda a evitar que el sistema se bloquee. /n Cuando  ocurre  una  excepción,  el  sistema  puede  manejarla  de  manera  adecuada  y permitir que el flujo continue. /n Luego  de  detectar  una  excepción,  en  el  servicio  Gateway  agregamos  el  componente Exception  Handling  que  se  encargará  de  manejar  las  excepciones  definiendo  un código  de  error,  un  mensaje  que  indique  la  procedencia  del  error  y  un  mensaje  para mostrarle al usuario. |
+| Identificar actores| Esta táctica se centra en identificar la fuente de cualquier entrada externa al sistema, ya sean usuarios o computadoras remotas. Los usuarios generalmente se reconocen a través de IDs de usuario, mientras que los sistemas externos pueden identificarse mediante códigos de acceso, direcciones IP, protocolos o puertos. Al identificar claramente a estos actores, el sistema puede rastrear sus acciones y garantizar que las entradas provengan de fuentes legítimas, reduciendo el riesgo de acceso no autorizado. |
+| Restringir Login| Restringir los intentos de inicio de sesión ayuda a mitigar posibles ataques al limitar el acceso después de varios intentos fallidos. Esta táctica asegura que, tras varios intentos fallidos, el sistema bloquee temporalmente el acceso desde la misma fuente. Para equilibrar la seguridad y la experiencia del usuario, el período de bloqueo puede ser breve, pero puede aumentar con cada intento fallido posterior, dificultando progresivamente los ataques, al tiempo que permite a los usuarios legítimos recuperar el acceso. |
 
 ## Listado de componentes (Microservicios) involucrados en el experimento
 
