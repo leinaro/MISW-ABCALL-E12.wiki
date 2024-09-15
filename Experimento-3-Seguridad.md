@@ -5,7 +5,7 @@ Enmascarar errores de autorización al consultar reportes con cuenta no autoriza
 
 ## Propósito del experimento
 
-Evaluar si la táctica de **manejo de excepciones** (exception handling) implementada dentro del API Gateway es capaz de enmascarar los errores que provienen de diferentes componentes y notificar al usuario con una respuesta en menos de 5 segundos, en el 100% de los casos.
+Determinar si a través del uso de las tacticas identificar actores y restringir login se puede asegurar que los agentes de ABCall no puedan ser suplantados, para esto, se usará un componenente que recolecte y analíce información sobre los agentes y sus acciones, tanto en incidencias creadas como en su comportasmiento dentro del sistema, se utilizará un modelo de IA generativa para generar preguntas personalizadas en el proceso de inicio de sesión, reforzando la autenticidad del acceso. 
 
 ## Resultados esperados
 
