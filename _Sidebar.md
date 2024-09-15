@@ -29,6 +29,11 @@
 
 
 # Semana 6 y 7 
+* [ASR Seleccionados](https://github.com/leinaro/MISW-ABCALL-E12/wiki/ASR-Seleccionados)
+* [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
+* [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
+* [Vista Concurrencia](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Concurrencia)
+* [Vista Funcional](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Funcional)
 * [Experimento 3 seguridad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-3-Seguridad)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUp-M%C3%B3vil)
 
