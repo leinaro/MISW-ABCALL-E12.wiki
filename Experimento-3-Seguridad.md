@@ -47,22 +47,21 @@ Se espera que las tácticas de identificación de actores y restricción de logi
 | Microservicio | Propósito y comportamiento esperado | TecnologíaAsociada |
 |--|--|--|
 | APIGateway | Este microservicio expondrá los servicios web relacionados a la generación de reportes de manera síncrona, consumiendo los servicio en el componente de **gestor de reportes**. /n En caso de que la respuesta del componente de **gestor de reportes** sea exitosa y no presente errores, se responderá a la petición sin realizar ninguna modificación. /n Sin embargo, si se detecta un error en la respuesta del componente de **gestor de reportes**, se procederá a enmascarar la respuesta a la petición mediante la inclusión de un mensaje adecuado según el tipo de error identificado. | Python, flask, docker |
-| gestor de reportes | Este microservicio proporcionará servicios web diseñados para la gestion de reportes. Sin embargo, hemos configurado el servicio para que falle aproximadamente una de cada diez veces y retorne diversos tipos de errores en respuesta a estas fallas. | Python, flask, docker |
-| gestor de incidencias | Este microservicio proporcionará servicios web diseñados para la gestion de incidentes. Tmbien se configura para que falle aproximadamente una de cada diez veces y retorne diversos tipos de errores en respuesta a estas fallas. | Python, flask, docker |
+| gestor de Agentes | Este microservicio proporcionará servicios web diseñados para la gestion de Agentes. Hemos configurado el servicio para que capture informacion relevante de los casos en los que trabaja el agente, cuando el Agente hace login se obtendrá una pregunta con el uso de IA generativa sobre la información de los casos en los que ha trabajado el agente, la respuesta a esta pregunta determina si se permite el acceso al sistema| Python, flask, docker |
 
 ## Listado de conectores involucrados en el experimento
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |--|--|--|
 | Enviar Request | Este conector es síncrono y debe responder en menos de 5 segundos, debería enviar solo respuestas con código 200 | TCP/IP |
-| Gestionar Reportes | Este conector es síncrono y debe enviar la respuesta del componente gestor de reportes, esto incluye resultados exitosos y respuestas fallidas | TCP/IP |
+| Gestionar Agentes | Este conector es síncrono y debe enviar la respuesta del componente gestor de Agentes, | TCP/IP |
 | Gestionar Incidentes | Este conector es síncrono y debe enviar la respuesta del componente gestor de incidentes, esto incluye resultados exitosos y respuestas fallidas | TCP/IP |
 
 | Tecnología asociada con el experimento /n (Desarrollo, infraestructura, almacenamiento) | Justificación |
 |--|--|
 | Lenguajes deprogramación | Python |
 | Plataforma de despliegue | Contenedores docker |
-| Bases de datos | - |
+| Bases de datos | Cloud SQL |
 | Herramientas de análisis | Excel |
 | Librerías | Flask-RESTful |
 | Frameworks de desarrollo | Flask |
