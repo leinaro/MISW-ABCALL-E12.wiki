@@ -21,3 +21,50 @@
 
 
 # Prototipos
+
+# Condiciones de Usabilidad
+
+## 1. Aplicación Móvil
+
+### Accesibilidad (Accessibility)
+
+- **Soporte para lectores de pantalla**: Garantizar que los elementos interactivos (botones, enlaces) sean accesibles mediante tecnologías de asistencia.
+- **Gestos accesibles**: Permitir que las funciones principales también puedan ejecutarse con gestos accesibles, como gestos simplificados para personas con movilidad reducida.
+- **Textos escalables**: Asegurar que el tamaño del texto pueda ajustarse en la configuración del sistema sin romper el diseño de la interfaz.
+- **Contraste adecuado**: Utilizar combinaciones de colores con suficiente contraste para que el contenido sea legible en pantallas móviles, incluso bajo condiciones de luz solar directa.
+
+### Localización (Localization)
+
+- **Formato de fecha y hora**: Mostrar fechas y horas en el formato local de la región del usuario, dependiendo de la configuración del dispositivo.
+- **Moneda local**: Adaptar el contenido a la moneda local automáticamente, utilizando los valores y símbolos correctos.
+- **Soporte para idiomas regionales**: Detectar automáticamente el idioma del dispositivo y proporcionar contenido localizado.
+
+### Internacionalización (Internationalization)
+
+- **Soporte para múltiples idiomas**: Facilitar la selección del idioma dentro de la aplicación móvil, permitiendo cambiar el idioma sin reiniciar la app.
+- **Diseño adaptable para diferentes alfabetos**: Ajustar la interfaz para soportar textos en idiomas que utilizan alfabetos más largos o complejos (como chino, árabe o ruso).
+- **Compatibilidad con diseño RTL (Right-to-Left)**: Soportar el cambio de interfaz de izquierda a derecha (LTR) y de derecha a izquierda (RTL), según el idioma.
+
+---
+
+## 2. Aplicación Web
+
+### Accesibilidad (Accessibility)
+
+- **Navegación mediante teclado**: Garantizar que todos los elementos interactivos sean accesibles mediante el uso de tabulador y otras teclas de acceso rápido.
+- **Contraste adecuado**: Garantizar que el diseño web use combinaciones de colores con alto contraste para usuarios con discapacidades visuales.
+- **Etiquetas y descripciones de elementos**: Asegurarse de que imágenes, botones y enlaces tengan descripciones claras para los lectores de pantalla (atributo `alt` en imágenes y `aria-label` en botones).
+
+### Localización (Localization)
+
+- **Formato de fecha y hora**: Utilizar el formato de fecha y hora específico de cada región, como `dd/mm/aaaa` o `mm/dd/aaaa`.
+- **Soporte para divisas internacionales**: Adaptar los precios o costos en la web a la moneda del país del usuario, con conversión automática.
+- **Direcciones y nombres regionales**: Asegurar que los formularios y entradas permitan flexibilidad para la captura de datos locales, como códigos postales y formatos de nombres.
+
+### Internacionalización (Internationalization)
+
+- **Traducción automática o manual**: Proporcionar contenido en múltiples idiomas y permitir la traducción de las páginas web según la ubicación o preferencia del usuario.
+- **Soporte para caracteres Unicode**: Asegurarse de que los caracteres de distintos idiomas (incluyendo los no latinos) se muestren correctamente.
+- **Ajuste dinámico del contenido**: Permitir que los textos y elementos de la interfaz se adapten a la longitud de las palabras, sin romper el diseño.
+- **Soporte bidireccional (LTR y RTL)**: Asegurar que la interfaz pueda cambiar de un diseño de izquierda a derecha (LTR) a uno de derecha a izquierda (RTL), según el idioma seleccionado.
+
