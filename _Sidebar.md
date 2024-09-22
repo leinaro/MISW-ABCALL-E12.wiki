@@ -43,8 +43,9 @@
 > 6. [Caso de prueba 6 (Agente bloqueo - Admin desbloqueo)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-6)
 > 7. [Caso de prueba 7 (Reset Agente by Admin)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-7)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps)
-> [Historias de usuario](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#historias-de-usuario)
-> [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
+> 1. [Historias de usuario](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#historias-de-usuario)
+> 2. [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
+> 3. [Prototipos web](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
 * [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 
 
