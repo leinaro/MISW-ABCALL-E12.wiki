@@ -43,6 +43,7 @@
 > 6. [Caso de prueba 6 (Agente bloqueo - Admin desbloqueo)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-6)
 > 7. [Caso de prueba 7 (Reset Agente by Admin)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-7)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps)
+* [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 
 
 # Semana 8
