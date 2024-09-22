@@ -33,8 +33,9 @@
 * [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
 * [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
 * [Vista Funcional](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Funcional)
-* [Experimento 3 seguridad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-3-Seguridad)
+* [Diseño Experimento 3 seguridad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-3-Seguridad)
 * [Resultados parciales](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3)
+* [Resultados Finales](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps)
 
 # Semana 8
