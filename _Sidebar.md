@@ -49,6 +49,8 @@
 
 * [video prototipo navegable Mobile](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/ETBJr9lvCqJLnzEPIr9eB4AB22JyroXcBKPdYtcXWJ2Iag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=P4UpNd)
 
+* [Video prototipo navegable Web](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/EUef_C93HLpJrSaT2FMN5VcBpXYn_cz9sMWugPUqOnxbpg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PxpPy1)
+
 
 * [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 
