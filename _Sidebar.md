@@ -36,9 +36,9 @@
 * [Diseño Experimento 3 seguridad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Experimento-3-Seguridad)
 * [Resultados Finales](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
 > * [Caso de prueba 1 (login y pregunta de verificación)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#1-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-responde-correctamente-a-la-pregunta-de-verificaci%C3%B3n)
-> * [Caso de prueba 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#2-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-env%C3%ADa-respuesta-incorrecta-a-la-pregunta-de-verificaci%C3%B3n)
-> * [Caso de prueba 3](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#2-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-env%C3%ADa-respuesta-incorrecta-a-la-pregunta-de-verificaci%C3%B3n)
-> * [Caso de prueba 4](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-uso-4)
+> * [Caso de prueba 2 (Login respuesta incorrecta)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#2-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-env%C3%ADa-respuesta-incorrecta-a-la-pregunta-de-verificaci%C3%B3n)
+> * [Caso de prueba 3 (Expira verification ID)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#2-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-env%C3%ADa-respuesta-incorrecta-a-la-pregunta-de-verificaci%C3%B3n)
+> * [Caso de prueba 4 (Crear Agente email existente)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-uso-4)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps)
 
 # Semana 8
