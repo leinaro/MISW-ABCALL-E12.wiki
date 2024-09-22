@@ -38,7 +38,7 @@ Posible complejidad en la implementación: Ajustar el modelo de IA para operar e
 
 ### Cumplimiento de las hipótesis de diseño:
 
-El experimento confirmó que las tácticas de identificación de actores y restricción de login, apoyadas por un modelo de IA generativa, pueden asegurar que los agentes de ABCall no sean suplantados, cumpliendo así con las hipótesis de diseño planteadas inicialmente. Las pruebas demostraron que la combinación de estas medidas proporciona un nivel robusto de protección frente a accesos no autorizados.
+El experimento confirmó que las tácticas de identificación de actores y restricción de login, apoyadas por un modelo de IA generativa, pueden asegurar que los agentes de ABCall no sean suplantados, cumpliendo así con la hipótesi de diseño planteada inicialmente. Las pruebas demostraron que la combinación de estas medidas proporciona un nivel robusto de protección frente a accesos no autorizados.
 
 
 
