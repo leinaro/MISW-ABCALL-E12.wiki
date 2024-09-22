@@ -46,6 +46,10 @@
 > 1. [Historias de usuario](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#historias-de-usuario)
 > 2. [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
 > 3. [Prototipos web](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
+
+* [video prototipo navegable Mobile](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/ETBJr9lvCqJLnzEPIr9eB4AB22JyroXcBKPdYtcXWJ2Iag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=P4UpNd)
+
+
 * [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 
 
