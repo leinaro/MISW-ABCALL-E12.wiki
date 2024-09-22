@@ -12,7 +12,7 @@
 
 ![09_CuentaBloqueada](https://github.com/user-attachments/assets/9619f054-ef09-44f7-958e-5fa2594c069c)
 
-### Se envía un email al administrador informando del bloqueo de la cuenta de agente.### 
+### Se envía un email al administrador informando del bloqueo de la cuenta de agente.
 
 ![11_EmailCuentaBloqueada](https://github.com/user-attachments/assets/41426d18-9d36-4dda-afa6-ef9d6cec3f76)
 
