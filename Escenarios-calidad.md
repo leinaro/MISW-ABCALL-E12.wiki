@@ -62,3 +62,9 @@
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
 | Usuario | generacion de reporte | sistema | operación normal | Solo los usuarios con roles permitidos pueden generar reportes | 100% de las veces |
+
+### Seguridad
+#### Escenario 1
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Agente | Ingreso a la cuenta | sistema | operación normal | Se le harán preguntas respecto a su información e incidentes como segundo factor de autenticacion | 100% de las veces |
