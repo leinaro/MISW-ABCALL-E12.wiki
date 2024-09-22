@@ -1,6 +1,6 @@
 # Agente bloqueo - Admin desbloqueo
 
-### Login de agente despues de crear incidentes (se hacen preguntas de seguridad relacionadas a los incidentes en los que ha trabajado)
+### Se realiza login de agente después de crear incidentes (se hacen preguntas de seguridad relacionadas a los incidentes en los que ha trabajado)
 
 ![06_LoginAgenteDespuesTenerIncidentes](https://github.com/user-attachments/assets/7a65d4ca-20a0-40ab-ab5f-7d6de36078bb)
 
