@@ -12,7 +12,7 @@ https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boar
 **Meta:** Completar 27 puntos de historia de usuario, priorizando tareas críticas de arquitectura y funcionalidades clave.
 
 ### Tareas (Sprint 1)
-<<<<SSPRINT 1>>>>
+<img width="916" alt="image" src="https://github.com/user-attachments/assets/e355c735-0914-4ce3-ab8b-b1cca4a11c13">
 
 ---
 
@@ -21,7 +21,7 @@ https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boar
 **Meta:** Completar 28 puntos de historia de usuario, con énfasis en funcionalidades críticas y tareas relacionadas con la arquitectura.
 
 ### Tareas (Sprint 2)
-<<<<SPRINT 2>>>>
+<img width="916" alt="image" src="https://github.com/user-attachments/assets/800f7d14-9680-44d8-8764-c83db2e0a443">
 
 ---
 
@@ -31,14 +31,14 @@ https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boar
 
 ### Tareas (Sprint 3)
 
-<<<<<SPRINT 3 AQUI>>>>
+<img width="922" alt="image" src="https://github.com/user-attachments/assets/da38a7c8-0709-4722-b2bc-ea20971d99a3">
 ---
 
 ## Timeline
 
 El siguiente diagrama muestra el desarrollo planificado de las épicas de Historias de Usuario funcionales y las épicas de arquitectura a lo largo de los próximos tres sprints. El trabajo se estructurará de forma paralela, lo que significa que mientras se implementan funcionalidades clave para el usuario, se avanzará simultáneamente en las tareas de arquitectura que garantizan la estabilidad, seguridad y escalabilidad del sistema.
 
-<<<<<<<TIMELINE JIRA AQUI>>>>>>>
+![abcall_2024-09-22_08 54pm](https://github.com/user-attachments/assets/63285b76-bf79-4cfd-8614-a944a0112cb2)
 
 https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/timeline
 
