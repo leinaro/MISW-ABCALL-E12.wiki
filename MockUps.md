@@ -23,11 +23,17 @@
 # Prototipos
 
 ## Móvil
+
+* [video prototipo navegable Mobile](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/ETBJr9lvCqJLnzEPIr9eB4AB22JyroXcBKPdYtcXWJ2Iag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=P4UpNd)
+
 - [Prototipo Usuario](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=102-35871&node-type=frame&t=p6lD9Dt2oMVvtOel-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=102%3A35871)
 - [Prototipo Agente](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=100-33913&node-type=frame&t=s7PYS14aUxFPxT2m-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=100%3A33913&show-proto-sidebar=1)
 - [Prototipo Cliente](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=100-33246&node-type=frame&t=c09KxqKT04EbROh7-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=100%3A33246&show-proto-sidebar=1)
 
 ## Web
+
+* [Video prototipo navegable Web](https://uniandes-my.sharepoint.com/:v:/g/personal/jd_rios2_uniandes_edu_co/EUef_C93HLpJrSaT2FMN5VcBpXYn_cz9sMWugPUqOnxbpg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PxpPy1)
+
 - [Prototipo Usuario](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=102-35871&node-type=frame&t=p6lD9Dt2oMVvtOel-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=102%3A35871)
 - [Prototipo Agente](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=100-33913&node-type=frame&t=s7PYS14aUxFPxT2m-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=100%3A33913&show-proto-sidebar=1)
 - [Prototipo Cliente](https://www.figma.com/proto/1ISITtMXpMRRw4hrSJd7Yy/proyecto-1-movil?node-id=100-33246&node-type=frame&t=c09KxqKT04EbROh7-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A18383&starting-point-node-id=100%3A33246&show-proto-sidebar=1)
