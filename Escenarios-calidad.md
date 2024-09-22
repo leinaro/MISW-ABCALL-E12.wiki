@@ -68,3 +68,9 @@
 | Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
 | -----  | -------- | ------------  | -------- | --------- | ---------------------- |
 | Agente | Ingreso a la cuenta | sistema | operación normal | Se le harán preguntas respecto a su información e incidentes como segundo factor de autenticacion | 100% de las veces |
+
+### Facilidad de integracion
+#### Escenario 1
+| Fuente | Estimulo |   Artefacto   | Ambiente | Respuesta | Medida de la respuesta |
+| -----  | -------- | ------------  | -------- | --------- | ---------------------- |
+| Cliente de ABCall | Integrando nuevos servicios o funcionalidades | sistema | operación normal | Se permitira la integración de nuevos servicios mediante APIs REST| 100% de las veces |
