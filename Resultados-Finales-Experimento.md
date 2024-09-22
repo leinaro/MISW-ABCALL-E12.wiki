@@ -19,19 +19,26 @@
 > 7. [Caso de prueba 7 (Reset Agente by Admin)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-7)
 
 
-## Resultados obtenidos, conclusiones y Justificación de las decisiones de diseño frente a los ASR
+##  conclusiones y Justificación de las decisiones de diseño frente a los ASR
+
+### Resultados obtenidos:
 
 El experimento mostró que la implementación de las tácticas de identificación de actores y restricción de login en el sistema de ABCall incrementa significativamente la seguridad, al dificultar la suplantación de agentes. Durante la ejecución de siete casos de prueba, se observó que estas medidas son efectivas, desde el acceso satisfactorio en escenarios normales (happy path) hasta el bloqueo de cuentas por respuestas incorrectas a preguntas de seguridad personalizadas. La integración del modelo de IA generativa permitió la creación automática de preguntas que reforzaron la autenticidad del acceso.
 
-Ventajas:
+### Ventajas:
 
 Mayor seguridad: Las tácticas de identificación y restricción de login, junto con el uso de IA generativa, aumentaron considerablemente la protección frente a suplantaciones.
 Automatización y personalización: La IA generativa facilita la creación dinámica de preguntas personalizadas, lo que dificulta el acceso no autorizado sin requerir intervención humana directa.
 Eficiencia: Las preguntas de seguridad fueron generadas de manera rápida y adaptadas a cada agente, mejorando el proceso de autenticación sin retrasar las operaciones.
-Desventajas:
+
+### Desventajas:
 
 Dependencia en la precisión del prompt: Se necesita definir con exactitud los datos para generar las preguntas de seguridad. Durante el experimento, hubo casos en los que se formularon preguntas cuya respuesta no estaba registrada en el sistema, lo que afectó la efectividad.
 Posible complejidad en la implementación: Ajustar el modelo de IA para operar exclusivamente dentro de un conjunto de datos bien definido puede requerir un esfuerzo adicional en términos de diseño y configuración del sistema.
+
+### Cumplimiento de las hipótesis de diseño:
+
+El experimento confirmó que las tácticas de identificación de actores y restricción de login, apoyadas por un modelo de IA generativa, pueden asegurar que los agentes de ABCall no sean suplantados, cumpliendo así con las hipótesis de diseño planteadas inicialmente. Las pruebas demostraron que la combinación de estas medidas proporciona un nivel robusto de protección frente a accesos no autorizados.
 
 
 
