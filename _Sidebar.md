@@ -40,7 +40,7 @@
 > * [Caso de prueba 3 (Expira verification ID)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Experimento-3#2-agente-hace-login-obtiene-pregunta-de-verificaci%C3%B3n-y-env%C3%ADa-respuesta-incorrecta-a-la-pregunta-de-verificaci%C3%B3n)
 > * [Caso de prueba 4 (Crear Agente email existente)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-4)
 > * [Caso de prueba 5 (Pregunta de seguridad para Aministrador)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-5)
-
+> * [Caso de prueba 6 (Agente bloqueo - Admin desbloqueo)](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Caso-de-prueba-6)
 * [Mockups](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps)
 
 
