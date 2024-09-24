@@ -58,14 +58,15 @@
 
 # Semana 8
 
+* [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
+* [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
+* [Prototipos web](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
 * [Visión de arquitectura](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vision-de-Arquitectura)
 * [Vista Concurrencia](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Concurrencia)
 * [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
 * [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
 * [Vista Funcional](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Funcional)
-* [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
-* [Prototipos web](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
+* [Estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4-y-5)
 * [Experimento](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
-* [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 
 
