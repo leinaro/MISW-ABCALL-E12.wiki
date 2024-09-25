@@ -1,13 +1,11 @@
 ## Vista Concurrencia
 
 ### Modelo Dominio de Concurrencia
-![Concurrencia](https://github.com/user-attachments/assets/f5506f98-0789-4264-b00a-a758b720b995)
+![Concurrencia drawio](https://github.com/user-attachments/assets/931c80b0-3e40-47d0-a2dd-2de949177759)
 
-### Detalle confidencialidad
-![ConcurrenciaConfidencialidad](https://github.com/user-attachments/assets/a5d1f1c5-68c3-420e-a4fa-48a9557a5c15)
 
-### Detalle Disponibilidad
-![ConcurrenciaDisponibilidad](https://github.com/user-attachments/assets/e7951c9f-cd8d-4d00-883b-b858fc5ed87d)
+### Detalle Seguridad
+![DetalleConcurrenciaSeguridad](https://github.com/user-attachments/assets/eba6d85e-7fde-40a6-8df7-0dbe95512f63)
 
 ### Razonamiento
 
@@ -21,9 +19,7 @@ En esta vista se muestran las tácticas de seguridad, **API Gateway** para conce
 una vez sea validado, para ello se usan las tácticas de **autenticación y autorización** controlando de esta forma el acceso a los servicios de
 otros componentes usando autenticación a través de tokens.
 
-Exception Handling
 
-Se utiliza la táctica **Exception Handling**, el gateway permite enmascarar el mensaje de error proveniente de los diferentes componentes de la aplicación, según el código de error, se le debe mostrar un mensaje al cliente o usuario.
 
 ## Patrones
 
