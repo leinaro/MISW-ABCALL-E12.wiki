@@ -16,6 +16,18 @@
 ![cliente](https://github.com/user-attachments/assets/c75fb71a-cf16-4d20-80ae-e964de9faba1)
 
 ## Diagramas Web
+### Usuario
+<img width="1365" alt="Screenshot 2024-09-25 at 8 38 52 a m" src="https://github.com/user-attachments/assets/606731a5-289c-43d2-bf85-f1358f78a0ce">
+<img width="1361" alt="Screenshot 2024-09-25 at 8 39 04 a m" src="https://github.com/user-attachments/assets/1c2a4f17-2a41-4416-865a-417c09a3c9a8">
+
+### Agente
+<img width="1392" alt="Screenshot 2024-09-25 at 8 39 36 a m" src="https://github.com/user-attachments/assets/886aff4c-e18e-4a1d-963e-54a839bd916e">
+<img width="1385" alt="Screenshot 2024-09-25 at 8 39 49 a m" src="https://github.com/user-attachments/assets/d17b1a60-2d43-43d0-b11e-30d1b2111f08">
+
+### Cliente
+<img width="1342" alt="Screenshot 2024-09-25 at 8 40 11 a m" src="https://github.com/user-attachments/assets/0d9fff5d-b873-46d4-b8b3-b15bc170b777">
+<img width="1260" alt="Screenshot 2024-09-25 at 8 40 25 a m" src="https://github.com/user-attachments/assets/f00c95da-d9e5-4c88-ba14-f2d606d29297">
+
 
 ![web](https://github.com/user-attachments/assets/a0b31da9-9d98-4931-b6c6-18849e613493)
 
