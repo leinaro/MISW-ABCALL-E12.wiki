@@ -50,9 +50,9 @@ El **balanceador de carga** es esencial para incrementar la **disponibilidad** y
   - El **Autenticador** genera tokens de autenticación (JWT) basados en las credenciales de los clientes Web y Mobile.
   - El **Autorizador** valida estos tokens y otorga acceso a recursos según los roles: los usuarios pueden acceder a sus incidencias, los agentes pueden gestionar incidencias, y los clientes pueden ver y generar reportes.
 
-- **Manejo de Excepciones:** A través del manejo de excepciones, el Gateway enmascara los errores provenientes del Gestor de Reportes, mostrando mensajes adecuados al usuario final basados en los códigos de error.
+  - **Identificar actores** : permite identificar la fuente de cualquier entrada externa al sistema, ya sean usuarios o maquinas remotas. estamos identificando al usuario capturando información de la máquina desde la que se conecta, los incidentes en los que ha trabajado y sus acciones para garantizar que las entradas provengan de fuentes legítimas, reduciendo el riesgo de acceso no autorizado.
 
-- **Detección de Excepciones:** Permite monitorear y gestionar errores durante la generación de reportes, mejorando la resiliencia del sistema.
+  - **restringir Login** en donde restringimos los intentos de inicio de sesión para mitigar posibles ataques al limitar el acceso después de varios intentos fallidos, tras varios intentos fallidos, el sistema bloquee temporalmente el acceso desde la misma fuente. Para equilibrar la seguridad y la experiencia del usuario, tambien diseñamos alternativas para que se permita a los usuarios legítimos recuperar el acceso.
 
 - **API Gateway:** Gestiona todas las peticiones desde un punto central, manejando la autenticación y autorización, y redirigiéndolas a los servicios adecuados (Gestión de Clientes, Reportes, Incidencias y Fidelización).
 
