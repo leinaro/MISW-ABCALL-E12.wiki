@@ -35,9 +35,14 @@ En total, se estima un esfuerzo de 512 horas/hombre distribuidas entre diseño y
 
 ### Modelo de dominio
 ![Screenshot 2024-08-18 at 11 20 11 a m](https://github.com/user-attachments/assets/36a9e9cc-4218-40b7-945c-0e3f743b4d7a)
+## modelo final:
+![Modelo de Dominio](https://github.com/user-attachments/assets/251059f4-93bd-4d4a-a78d-58f4ec7a78a6)
 
 ### Modelo de componentes
 ![Screenshot 2024-08-17 at 9 55 30 p m](https://github.com/user-attachments/assets/e5431b15-f71b-406c-a307-c5c8e888b90f)
+
+## modelo final
+![components proyecto1-semana 6](https://github.com/user-attachments/assets/4f32f056-a6f3-4b90-a1ae-ba185d7a4692)
 
 ### Modelo de despliegue
 ![Modelo de despliegue (2)](https://github.com/user-attachments/assets/9a227870-dc4f-4c35-88f7-4fb8c6cbd057)
