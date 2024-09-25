@@ -41,3 +41,6 @@ En total, se estima un esfuerzo de 512 horas/hombre distribuidas entre diseño y
 
 ### Modelo de despliegue
 ![Modelo de despliegue (2)](https://github.com/user-attachments/assets/9a227870-dc4f-4c35-88f7-4fb8c6cbd057)
+
+## Modelo final
+<img width="1236" alt="image" src="https://github.com/user-attachments/assets/90f1fd88-4030-4c30-aca6-388088d2b3bd">
