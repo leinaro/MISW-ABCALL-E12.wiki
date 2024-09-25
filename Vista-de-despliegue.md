@@ -18,6 +18,10 @@ El estilo arquitectónico principal es una arquitectura de microservicios desple
 
 - **Táctica de Retiro de la Operación:** Se implementa el retiro de la operación de Pods defectuosos para su reinicio o restauración, asegurando que solo las instancias operativas manejen el tráfico.
 
+- **Identificar actores** : Permite identificar la fuente de cualquier entrada externa al sistema, ya sean usuarios o maquinas remotas. estamos identificando al usuario capturando información de la máquina desde la que se conecta, los incidentes en los que ha trabajado y sus acciones para garantizar que las entradas provengan de fuentes legítimas, reduciendo el riesgo de acceso no autorizado.
+
+- **restringir Login** en donde restringimos los intentos de inicio de sesión para mitigar posibles ataques al limitar el acceso después de varios intentos fallidos, tras varios intentos fallidos, el sistema bloquee temporalmente el acceso desde la misma fuente. Para equilibrar la seguridad y la experiencia del usuario, tambien diseñamos alternativas para que se permita a los usuarios legítimos recuperar el acceso
+
 ### Patrones utilizados
 
 - **API Gateway:** El API Gateway centraliza todas las solicitudes a los microservicios, gestionando el tráfico, seguridad y autenticación en un solo punto. Simplifica la comunicación entre los clientes y los microservicios, mejorando la eficiencia y seguridad del sistema.
