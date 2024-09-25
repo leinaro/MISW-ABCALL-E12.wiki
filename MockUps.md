@@ -29,9 +29,6 @@
 <img width="1260" alt="Screenshot 2024-09-25 at 8 40 25 a m" src="https://github.com/user-attachments/assets/f00c95da-d9e5-4c88-ba14-f2d606d29297">
 
 
-![web](https://github.com/user-attachments/assets/a0b31da9-9d98-4931-b6c6-18849e613493)
-
-
 # Prototipos
 
 ## Móvil
