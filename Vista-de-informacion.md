@@ -24,6 +24,11 @@ Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibili
 
 - **Exception Handling** : Un sistema especializado que captura y gestiona excepciones en tiempo real. 
 
+- **Identificar actores** : Nos permite identificar la fuente de cualquier entrada externa al sistema, ya sean usuarios o maquinas remotas. estamos identificando al usuario capturando información de la máquina desde la que se conecta, los incidentes en los que ha trabajado y sus acciones para garantizar que las entradas provengan de fuentes legítimas, reduciendo el riesgo de acceso no autorizado.
+
+**restringir Login** en donde restringimos los intentos de inicio de sesión para mitigar posibles ataques al limitar el acceso después de varios intentos fallidos, tras varios intentos fallidos, el sistema bloquee temporalmente el acceso desde la misma fuente. Para equilibrar la seguridad y la experiencia del usuario, tambien diseñamos alternativas para que se permita a los usuarios legítimos recuperar el acceso.
+
+
 ### Patrones utilizados
 
 - **API Gateway:** El API Gateway centraliza todas las solicitudes a los microservicios, gestionando el tráfico, seguridad y autenticación en un solo punto. Simplifica la comunicación entre los clientes y los microservicios, mejorando la eficiencia y seguridad del sistema.
@@ -34,7 +39,11 @@ Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibili
 
 
 ### Razonamiento
-Las decisiones de diseño en la vista de información se han centrado en mejorar la disponibilidad, confidencialidad y facilidad de integracion del sistema:
+Las decisiones de diseño en la vista de información se han centrado en mejorar la Seguridad, disponibilidad, confidencialidad y facilidad de integracion del sistema:
+
+- **Seguridad**: Se implementó un sistema de validación para preguntas de seguridad, añadiendo una capa adicional de protección en los procesos de autenticación. Este mecanismo asegura que solo los usuarios legítimos puedan recuperar o modificar información sensible, reforzando la seguridad ante intentos de suplantación de identidad. Además, se aplican controles para verificar la solidez de las preguntas y respuestas, evitando posibles vulnerabilidades en la autenticación.
+
+- **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
 - **Disponibilidad**: La redundancia y el manejo proactivo de errores aseguran que la vista de información esté siempre disponible, incluso ante fallas. Esto es crucial para mantener la continuidad de la experiencia del usuario.
 
