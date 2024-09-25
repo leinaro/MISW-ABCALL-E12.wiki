@@ -9,7 +9,8 @@ Este documento presenta una vista funcional detallada de los componentes arquite
 | Versión 2 | 2.0 | Vista | Componentes | **Modelo** | Funcional |
 
 ### Convención
-![image](https://github.com/user-attachments/assets/967e8651-8a9a-4df6-b137-345c7854fc6d)
+![image](https://github.com/user-attachments/assets/c1d35238-a22d-4e2a-953d-37bb28e5ec18)
+
 
 ### Diagrama
 ![components proyecto1-semana 6](https://github.com/user-attachments/assets/4f32f056-a6f3-4b90-a1ae-ba185d7a4692)
@@ -22,7 +23,7 @@ La solución está basada en una arquitectura de microservicios desplegada en co
 
 ### Tácticas de Arquitectura
 
-1. El **control de acceso**, implementado mediante los componentes de Autenticador y Autorizador, mejora significativamente la **seguridad** del sistema al gestionar la autenticación y autorización de usuarios, asegurando que solo usuarios autorizados accedan a los recursos según sus roles. Esta táctica es clave para garantizar la confidencialidad y la integridad de los datos, alineándose con los requisitos de seguridad de la HU [ABCALL-36](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-36), que trata sobre la autorización en la generación de reportes.
+1. El **control de acceso**, implementado mediante los componentes de Autenticador y Autorizador, mejora significativamente la **seguridad** del sistema al gestionar la autenticación y autorización de usuarios, asegurando que solo usuarios autorizados accedan a los recursos según sus roles. Esta táctica es clave para garantizar la confidencialidad y la integridad de los datos, alineándose con los requisitos de seguridad de la HU [ABCALL-39](https://uniandes-team-12-abcall.atlassian.net/browse/ABCALL-39), que trata sobre el control de acceso al sistema.
 
 ![image](https://github.com/user-attachments/assets/8974c748-4d32-4d54-ab52-60008001ee0f)
 
