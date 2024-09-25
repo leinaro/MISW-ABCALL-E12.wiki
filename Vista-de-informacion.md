@@ -8,7 +8,8 @@
 
 
 ### Modelo de dominio
-![Modelo de Dominio](https://github.com/user-attachments/assets/146a12b3-8cd8-42a9-9a3d-124f2ee9f892)
+![Modelo de Dominio](https://github.com/user-attachments/assets/251059f4-93bd-4d4a-a78d-58f4ec7a78a6)
+
 
 ## Razonamiento
 
@@ -16,7 +17,7 @@
 
 El enfoque adoptado para esta vista sigue el modelo de microservicios, en el que cada entidad opera como un microservicio independiente. Estos microservicios están diseñados con una fuerte cohesión y una responsabilidad única claramente definida. Según las necesidades del sistema, los servicios pueden escalarse horizontalmente para gestionar la carga de trabajo de manera eficiente.
 
-Este estilo arquitectónico fomenta la disponibilidad, escalabilidad y flexibilidad, lo que permite que el sistema evolucione y se mantenga sin afectar los componentes ya existentes.
+Este estilo arquitectónico fomenta la seguridad, disponibilidad, escalabilidad y flexibilidad, lo que permite que el sistema evolucione y se mantenga sin afectar los componentes ya existentes.
 
 ### Tacticas utilizadas
 
