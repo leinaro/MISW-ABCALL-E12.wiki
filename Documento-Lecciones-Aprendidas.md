@@ -70,6 +70,11 @@ Se identificaron áreas clave de mejora, principalmente en la **comunicación co
 
 
 # Retrospectiva
+
+## link de miró
+https://miro.com/app/board/uXjVKqqVx2Q=/?moveToWidget=3458764601557751788&cot=14
+
+## Estrella de mar
 ![ABCall - Tears of the devs - Copia de Estrella de mar](https://github.com/user-attachments/assets/11ca6f61-52df-4ee5-b9d5-721c53efe126)
 
 
