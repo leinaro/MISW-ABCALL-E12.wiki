@@ -16,6 +16,7 @@ Estrategia de pruebas
 Diseño de experimentos para atributos de calidad
 
 ## 2. Lecciones Aprendidas
+
 ### 2.1. Prototipos Móviles y Web
 Problema:
 No se incluyó al stakeholder clave durante las etapas de validación de los prototipos. Esto resultó en la omisión de características de accesibilidad, como la opción de internacionalización dentro de los prototipos, lo que resultó en re-trabajo.lo que resultó en re-trabajo.
@@ -63,5 +64,6 @@ Realizar revisiones preliminares con tutores antes de finalizar los diseños de 
 Asegurar que los experimentos están alineados con los atributos de calidad y que tienen un nivel de incertidumbre aceptable.
 
 3. Conclusión
+
 Durante el ciclo de Pryecto final 1 se logró cumplir con los objetivos principales de diseño y documentación de la arquitectura del sistema, desarrollo de prototipos, planificación del trabajo, diseño estrategia de pruebas y diseño de experimentos para diferentes atributos de calidad.
 Se identificaron áreas clave de mejora, principalmente en la **comunicación con el stakeholder (tutor)** y la validación temprana de entregables e involucrar a todas las partes interesadas desde el principio, **mantener un enfoque más ágil en la planificación de experimentos** y la **estrategia de pruebas** y validar continuamente los resultados, son prácticas esenciales que deben adoptarse en futuros proyectos.
