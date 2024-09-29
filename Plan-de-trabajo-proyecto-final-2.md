@@ -12,7 +12,8 @@ https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boar
 **Meta:** Completar 27 puntos de historia de usuario, priorizando tareas críticas de arquitectura y funcionalidades clave.
 
 ### Tareas (Sprint 1)
-<img width="916" alt="image" src="https://github.com/user-attachments/assets/e355c735-0914-4ce3-ab8b-b1cca4a11c13">
+![image](https://github.com/user-attachments/assets/f361a2e5-9c40-4ed6-b550-f360c5073558)
+
 
 ---
 
