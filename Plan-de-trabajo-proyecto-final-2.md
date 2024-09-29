@@ -7,7 +7,7 @@ https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boar
 
 ---
 
-## Sprint 1: 27 Puntos (13 Historias de Usuario)
+## Sprint 1: 27 Puntos (8 Historias de Usuario)
 **Duración:** 2 semanas  
 **Meta:** Completar 27 puntos de historia de usuario, priorizando tareas críticas de arquitectura y funcionalidades clave.
 
