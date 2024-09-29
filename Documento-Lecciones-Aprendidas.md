@@ -5,15 +5,15 @@ Lecciones Aprendidas - Proyecto Final 1
 ## 1. Documentos Creados
 Durante el transcurso del ciclo, se produjeron los siguientes documentos y entregables clave:
 
-Visión de arquitectura
-Vista de concurrencia
-Vista de información
-Vista de despliegue
-Vista funcional
-Plan de trabajo en Jira: Planificación de tareas y creación de historias de usuario para 3 sprints.
-Prototipos móviles y web
-Estrategia de pruebas
-Diseño de experimentos para atributos de calidad
+* Visión de arquitectura
+* Vista de concurrencia
+* Vista de información
+* Vista de despliegue
+* Vista funcional
+* Plan de trabajo en Jira: Planificación de tareas y creación de historias de usuario para 3 sprints.
+* Prototipos móviles y web
+* Estrategia de pruebas
+* Diseño de experimentos para atributos de calidad
 
 ## 2. Lecciones Aprendidas
 
