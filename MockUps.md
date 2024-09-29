@@ -9,11 +9,13 @@
 * [Wireframes Web](https://www.figma.com/design/OyWwufwVRt1HC5hcQrzHl1/Proyecto-final-1?node-id=0-1&node-type=canvas&t=oUvEc1JnQxBhMRQo-0)
 ## Diagramas Móvil
 ### Usuario
-![usuario](https://github.com/user-attachments/assets/af92365a-345a-4d9e-a65b-7022cf4470e3)
+![image](https://github.com/user-attachments/assets/1498d015-17c8-45ab-b663-9ca8bd4623ef)
+
 ### Agente
-![agente](https://github.com/user-attachments/assets/3f201213-3405-4f0f-838b-d5115b5d066f)
+![image](https://github.com/user-attachments/assets/59b3c6a6-8c20-4c0c-b449-548bfc9fee78)
+
 ### Cliente
-![cliente](https://github.com/user-attachments/assets/c75fb71a-cf16-4d20-80ae-e964de9faba1)
+![image](https://github.com/user-attachments/assets/3cf0a01d-ba22-4fa6-882d-02729458e46b)
 
 ## Diagramas Web
 ### Usuario
