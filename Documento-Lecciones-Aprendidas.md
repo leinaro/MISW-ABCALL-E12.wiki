@@ -67,3 +67,24 @@ Asegurar que los experimentos están alineados con los atributos de calidad y qu
 
 Durante el ciclo de Pryecto final 1 se logró cumplir con los objetivos principales de diseño y documentación de la arquitectura del sistema, desarrollo de prototipos, planificación del trabajo, diseño estrategia de pruebas y diseño de experimentos para diferentes atributos de calidad.
 Se identificaron áreas clave de mejora, principalmente en la **comunicación con el stakeholder (tutor)** y la validación temprana de entregables e involucrar a todas las partes interesadas desde el principio, **mantener un enfoque más ágil en la planificación de experimentos** y la **estrategia de pruebas** y validar continuamente los resultados, son prácticas esenciales que deben adoptarse en futuros proyectos.
+
+
+# Retrospectiva
+![ABCall - Tears of the devs - Copia de Estrella de mar](https://github.com/user-attachments/assets/11ca6f61-52df-4ee5-b9d5-721c53efe126)
+
+
+
+### Compromisos:
+1. **Revisar las tareas del sprint antes de la planificación**
+   Antes de cada reunión de planificación del sprint, todos los miembros del equipo revisarán las tareas pendientes y las nuevas historias de usuario. Esto asegurará que lleguemos preparados, con un conocimiento claro de lo que se va a priorizar y discutir, facilitando una planificación más eficiente.
+2. **Comunicar abiertamente los cambios en los entregables**
+   Cualquier cambio en los entregables del sprint será comunicado de manera abierta y oportuna a todo el equipo. Esto incluye modificaciones en el alcance, requisitos o plazos, para asegurar que todos estén alineados y puedan ajustar sus tareas según sea necesario.
+---
+### Acciones de mejora:
+1. **Agregar una reunión para exponer las historias refinadas por otros compañeros**
+   Se incorporará una reunión específica dentro del sprint para que los miembros del equipo presenten las historias de usuario que han refinado. Esta sesión permitirá compartir diferentes perspectivas y asegurar que las historias estén claras y alineadas antes de comenzar a trabajar en ellas.
+2. **Solicitar el feedback de los tutores y stakeholders temprano en el sprint**
+   Se establecerá un proceso para pedir retroalimentación a los tutores y stakeholders en las primeras etapas del sprint. Esto ayudará a reducir el retrabajo y a asegurar que todos los involucrados estén de acuerdo con los entregables desde el inicio, evitando posibles malentendidos más adelante.
+
+
+
