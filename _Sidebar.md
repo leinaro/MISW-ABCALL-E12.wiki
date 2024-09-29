@@ -68,5 +68,6 @@
 * [Vista Funcional](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-Funcional)
 * [Estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4-y-5)
 * [Experimento](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
+* [Lecciones Aprendidas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-Lecciones-Aprendidas)
 
 
