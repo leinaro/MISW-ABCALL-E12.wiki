@@ -74,7 +74,7 @@
 
 # Ciclo 2
 ## Semana 1
-* Burndown chart
-* Velocity chart
-* Value chart
-* Evidencias estrategias de devops
+* [Burndow Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
