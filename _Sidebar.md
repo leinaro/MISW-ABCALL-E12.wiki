@@ -1,23 +1,25 @@
-# Semana 1
+# Ciclo 1
+
+## Semana 1
 * [Acta de constitución del proyecto]()
 * [Épicas y Features del proyecto](https://github.com/leinaro/MISW-ABCALL-E12/wiki/%C3%89picas-y-Features-del-proyecto)
 * [Tablero del proyecto](https://github.com/users/leinaro/projects/8)
 * [Tablero de actividades Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog?epics=visible)
 
-# Semana 2
+## Semana 2
 * [Documento de alcance](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-del-alcance)
 * [Hoja de trabajo](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Objetivos,-restricciones-y-requisitos-de-calidad)
 * [Documento de estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas)
 * [Visión de arquitectura](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vision-de-Arquitectura)
 
-# Semana 3
+## Semana 3
 * [Escenarios de calidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Escenarios-calidad)
 * [Frameworks ambientes](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Frameworks-y-ambientes)
 * [Calculo de la velocidad](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Calculo-de-la-velocidad)
 * [Documento de estrategia de pruebas Semana 3](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-3)
 
 
-# Semana 4 y 5
+## Semana 4 y 5
 * [ASR Seleccionados](https://github.com/leinaro/MISW-ABCALL-E12/wiki/ASR-Seleccionados)
 * [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
 * [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
@@ -28,7 +30,7 @@
 * [Estrategia de pruebas Semana 4 y 5](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4-y-5)
 
 
-# Semana 6 y 7 
+## Semana 6 y 7 
 * [ASR Seleccionados](https://github.com/leinaro/MISW-ABCALL-E12/wiki/ASR-Seleccionados)
 * [Vista de informacion](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-informacion)
 * [Vista de despliegue](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Vista-de-despliegue)
@@ -56,7 +58,7 @@
 
 
 
-# Semana 8
+## Semana 8
 
 * [Plan de trabajo proyecto final 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Plan-de-trabajo-proyecto-final-2)
 * [Prototipos movil](https://github.com/leinaro/MISW-ABCALL-E12/wiki/MockUps#m%C3%B3vil)
@@ -70,4 +72,9 @@
 * [Experimento](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
 * [Lecciones Aprendidas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-Lecciones-Aprendidas)
 
-
+# Ciclo 2
+## Semana 1
+* Burndown chart
+* Velocity chart
+* Value chart
+* Evidencias estrategias de devops
