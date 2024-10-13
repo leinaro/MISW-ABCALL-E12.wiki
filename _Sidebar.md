@@ -1,3 +1,11 @@
+# Ciclo 2
+## Semana 1
+* [Burndown Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
+
+
 # Ciclo 1
 
 ## Semana 1
@@ -71,10 +79,3 @@
 * [Estrategia de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Estrategia-de-pruebas-semana-4-y-5)
 * [Experimento](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Resultados-Finales-Experimento)
 * [Lecciones Aprendidas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Documento-Lecciones-Aprendidas)
-
-# Ciclo 2
-## Semana 1
-* [Burndown Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
