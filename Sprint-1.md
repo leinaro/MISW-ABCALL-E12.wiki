@@ -19,7 +19,6 @@
 - Backlog sprint
 <img width="1037" alt="Screenshot 2024-10-14 at 1 17 52 AM" src="https://github.com/user-attachments/assets/5319fa16-cd72-4639-89fb-b45861af1e02">
 
-_En la primera semana se agregaron pipelines de CI/CD en el repositorio de backend._
 - Pipelines
 ![image](https://github.com/user-attachments/assets/dd3bc11a-1ad7-4766-9c5d-d331c816d381)
 
