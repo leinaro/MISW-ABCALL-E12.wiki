@@ -37,9 +37,11 @@ _En la primera semana se agregaron pipelines de CI/CD en el repositorio de backe
 
 - Commits
 Backend - Andrés
-<img width="930" alt="Screenshot 2024-10-14 at 1 35 52 AM" src="https://github.com/user-attachments/assets/5289c218-2ecf-4194-b78c-9ba2ce4c64c8">
+<img width="923" alt="Screenshot 2024-10-14 at 1 43 16 AM" src="https://github.com/user-attachments/assets/04dabbf4-850a-4cd1-8d20-708e55d0d3c1">
+
 Web - Emmanuel y Darío
 <img width="911" alt="Screenshot 2024-10-14 at 1 42 07 AM" src="https://github.com/user-attachments/assets/02aab163-a60c-4a23-a5bd-690884061edf">
+
 Mobile - Inés
 <img width="920" alt="Screenshot 2024-10-14 at 1 42 56 AM" src="https://github.com/user-attachments/assets/862004ad-ace7-46eb-ac1e-6647ba9fc726">
 
