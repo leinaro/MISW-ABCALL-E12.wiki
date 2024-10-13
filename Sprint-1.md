@@ -8,16 +8,18 @@
 <img width="1297" alt="Screenshot 2024-10-13 at 11 43 05 PM" src="https://github.com/user-attachments/assets/f7c9f18a-bf44-4392-a531-5d4ae797c8a4">
 
 ## Velocity chart
-- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?usp=sharing)
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
 <img width="639" alt="Screenshot 2024-10-14 at 12 06 41 AM" src="https://github.com/user-attachments/assets/70a3569a-78fe-4ca0-a9fe-17891d42cc25">
 
 ## Value chart
-- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?usp=sharing)
-<img width="620" alt="Screenshot 2024-10-14 at 12 06 50 AM" src="https://github.com/user-attachments/assets/0c040e4d-db54-4dd4-bee0-91226c7db461">
-
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
+<img width="629" alt="Screenshot 2024-10-14 at 1 14 49 AM" src="https://github.com/user-attachments/assets/4a98e9be-376d-4976-8c60-5b00a3e58140">
 
 ## Evidencias estrategias de devops
-En la primera semana se agregaron pipelines de CI/CD en el repositorio de backend.
+- Backlog sprint
+<img width="1037" alt="Screenshot 2024-10-14 at 1 17 52 AM" src="https://github.com/user-attachments/assets/5319fa16-cd72-4639-89fb-b45861af1e02">
+
+_En la primera semana se agregaron pipelines de CI/CD en el repositorio de backend._
 - Pipelines
 ![image](https://github.com/user-attachments/assets/dd3bc11a-1ad7-4766-9c5d-d331c816d381)
 
@@ -32,6 +34,14 @@ En la primera semana se agregaron pipelines de CI/CD en el repositorio de backen
 
 - Despliegue exitoso
 ![image (4)](https://github.com/user-attachments/assets/01c7a8ae-abcf-49b1-9145-f0ac7b297299)
+
+- Commits
+Backend - Andrés
+<img width="930" alt="Screenshot 2024-10-14 at 1 35 52 AM" src="https://github.com/user-attachments/assets/5289c218-2ecf-4194-b78c-9ba2ce4c64c8">
+Web - Emmanuel y Darío
+<img width="911" alt="Screenshot 2024-10-14 at 1 42 07 AM" src="https://github.com/user-attachments/assets/02aab163-a60c-4a23-a5bd-690884061edf">
+Mobile - Inés
+<img width="920" alt="Screenshot 2024-10-14 at 1 42 56 AM" src="https://github.com/user-attachments/assets/862004ad-ace7-46eb-ac1e-6647ba9fc726">
 
 
 # Semana 2
