@@ -4,7 +4,8 @@
 * [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
 * [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
 * [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#evidencias-estrategias-de-devops)
-
+* [pipelines](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#pipelines)
+* [commits](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#commits)
 
 # Ciclo 1
 
