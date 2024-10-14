@@ -3,7 +3,7 @@
 * [Burndown Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
 * [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
 * [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Evidencias estrategias de devops](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog?epics=visible&selectedIssue=ABCALL-1)
+* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#evidencias-estrategias-de-devops)
 
 
 # Ciclo 1
