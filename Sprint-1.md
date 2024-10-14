@@ -19,10 +19,10 @@
 - Backlog sprint
 <img width="1037" alt="Screenshot 2024-10-14 at 1 17 52 AM" src="https://github.com/user-attachments/assets/5319fa16-cd72-4639-89fb-b45861af1e02">
 
-- Pipelines
+##  Pipelines
 ![image](https://github.com/user-attachments/assets/dd3bc11a-1ad7-4766-9c5d-d331c816d381)
 
-- Ejecución de pruebas
+## Ejecución de pruebas
 ![image (1)](https://github.com/user-attachments/assets/b65a5edc-8c2c-46b5-ade3-9fbf2d152353)
 
 - Release 
@@ -34,7 +34,7 @@
 - Despliegue exitoso
 ![image (4)](https://github.com/user-attachments/assets/01c7a8ae-abcf-49b1-9145-f0ac7b297299)
 
-- Commits
+## Commits
 Backend - Andrés
 <img width="923" alt="Screenshot 2024-10-14 at 1 43 16 AM" src="https://github.com/user-attachments/assets/04dabbf4-850a-4cd1-8d20-708e55d0d3c1">
 
