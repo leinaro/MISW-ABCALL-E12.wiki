@@ -63,7 +63,8 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 -web(emmanuel)
 -mobile(ines)
 
-### Revision automatica de codigo(ines, andres)
+### Revision automatica de codigo
+(ines, andres)
 - lint
 - black
 <img width="471" alt="image" src="https://github.com/user-attachments/assets/faf87b5c-8f17-40b5-9a4f-69d203a87d66">
