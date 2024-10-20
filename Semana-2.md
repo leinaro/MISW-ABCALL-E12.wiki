@@ -101,7 +101,10 @@ https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0th
 <img width="1041" alt="Screenshot 2024-10-20 at 6 47 43 PM" src="https://github.com/user-attachments/assets/87e9aa85-f901-4e26-a53d-01df973c1366">
 
 ## Tablero de proyecto 
-(board pantallazo jira sprints) ines 
+- Lista de tareas
+<img width="1294" alt="Screenshot 2024-10-20 at 7 02 45 PM" src="https://github.com/user-attachments/assets/d8b7e01d-b4ed-447f-86bd-4fd520934d15">
+- Backlog
+<img width="1041" alt="Screenshot 2024-10-20 at 6 47 43 PM" src="https://github.com/user-attachments/assets/036e9075-3bac-4a38-9cfd-d62bcbaf3c55">
 
 
 
