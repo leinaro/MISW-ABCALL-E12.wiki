@@ -68,22 +68,36 @@
 
 ### Value chart
 
+- Estimacion valor de negocio para todas las historias 
 <img width="1282" alt="Screenshot 2024-10-20 at 6 55 49 PM" src="https://github.com/user-attachments/assets/e2a4528b-c779-4ebc-84fe-96b2e520c9a7">
 
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
+
+ semana | planeado acumulado | real acumulado
+-- | -- | -- 
+  | 0 |   | 0
+semana 1 | 24 | 17
+semana 2 | 41 | 41
+semana 3 | 62 |  
+semana 4 | 70 |    
+semana 5 | 84 |   
+semana 6 | 94 |   
+semana 7 | 100 |   
+
 <img width="633" alt="Screenshot 2024-10-20 at 6 42 48 PM" src="https://github.com/user-attachments/assets/0d2a0a5f-ce61-4a20-bd27-2ff20405e6c3">
 
-### Releaseburndown chart 
+
+
+
+### Release Burndown chart 
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=412828656#gid=412828656)
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  | Puntos de historia
--- | --
-Sprint | Planeados | Real
-Sprint 1 | 96 | 96
-Sprint 2 | 69 | 69
-Sprint 3 | 44 |  
-Sprint 4 | 0 |  
+Sprint | Planeados | Real|
+-- | -- | --
+Sprint 1 | 96 | 96 |
+Sprint 2 | 69 | 69 |
+Sprint 3 | 44 |  |
+Sprint 4 | 0 |  |
 
 
 <img width="644" alt="Screenshot 2024-10-20 at 7 43 57 PM" src="https://github.com/user-attachments/assets/ab3cfd2f-55ad-44ea-ba12-a9cf2aec13cb">
