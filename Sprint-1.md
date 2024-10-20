@@ -103,6 +103,9 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 
 ## Evidencias de cierre de sprint (ines)
 ### Burndown chart 
+- [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
+<img width="1285" alt="Screenshot 2024-10-20 at 6 18 55 PM" src="https://github.com/user-attachments/assets/dd43bc9f-d414-4f1f-8f12-0a3c4a426fbb">
+
 ### Burnup report
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
 <img width="1294" alt="Screenshot 2024-10-20 at 5 33 39 PM" src="https://github.com/user-attachments/assets/59b40ff4-7c55-4d20-a4a9-d8138222770c">
