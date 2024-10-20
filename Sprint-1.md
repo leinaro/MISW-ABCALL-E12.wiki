@@ -127,7 +127,7 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 -web(emmanuel)
 -mobile(ines)
 ### Retrospectiva 
-(emmanuel)
+https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0thRVE0RnhGR1V4OXdQMEJkZUFEN0VCU3lCYmVMd3wzNDU4NzY0NTYxNDkzNzA0MzIwfDI=?share_link_id=597272700268
 
 ## Historias de usuario detallas sprint 2
 ### Detalles de historias
