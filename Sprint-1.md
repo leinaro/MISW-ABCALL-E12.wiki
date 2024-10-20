@@ -58,6 +58,15 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 ### Ejecucion de pruebas (capturas y plan)
 - plan de pruebas(dario)
 -back(andres)
+servicio api-gateway
+<img width="1651" alt="image" src="https://github.com/user-attachments/assets/92d419e9-7a0d-45fa-a806-c3c2b4f5d1bd">
+servicio gestor-agentes
+<img width="1646" alt="image" src="https://github.com/user-attachments/assets/82200bcc-2c27-47f9-82c4-b31686749a30">
+servicio generacion-reportes
+<img width="1635" alt="image" src="https://github.com/user-attachments/assets/bbfc2a24-e810-4a6d-8ef4-9bb2963a5fa4">
+servicio gestor-incidentes
+<img width="1635" alt="image" src="https://github.com/user-attachments/assets/844b230c-ef41-4279-9fe0-0f865000e0b7">
+
 -web(emmanuel)
 -mobile(ines)
 
