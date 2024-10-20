@@ -50,25 +50,40 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 # Semana 2
 
 ## Evidencias de avance de devops
-### Commits y PR
-### Flujo de trabajo y versionamiento
-### Ejecucion de pruebas
-### Revision automatica de codigo
+### Commits y PR (ines)
+### Flujo de trabajo y versionamiento(link a los readme, )
+-https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
+-web(dario)
+-mobile(ines)
+### Ejecucion de pruebas (capturas y plan)
+- plan de pruebas(dario)
+-back(andres)
+-web(emmanuel)
+-mobile(ines)
 
-## Evidencias de cierre de sprint
+### Revision automatica de codigo(ines, andres)
+- lint
+- black
+- sonar
+
+## Evidencias de cierre de sprint (ines)
 ### Burndown chart 
 ### Burnup report
 ### Velocity chart
 ### Value chart
 ### Releaseburndown chart 
 ### Codecoverage chart
+-back(andres)
+-web(emmanuel)
+-mobile(ines)
 ### Retrospectiva 
+(emmanuel)
 
 ## Historias de usuario detallas sprint 2
 ### Detalles de historias
-
+(ines)
 ## Tablero de proyecto 
-
+(board pantallazo jira sprints) ines 
 ## Video
 
 
