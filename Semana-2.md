@@ -17,7 +17,13 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 
 ![image](https://github.com/user-attachments/assets/43a8317b-115f-4e54-bb99-bd2828770deb)
 
+### Web
+![image](https://github.com/user-attachments/assets/878c739a-9dba-4406-a316-62ae253d8b9a)
 
+![image](https://github.com/user-attachments/assets/499faa8c-2305-4ed3-8505-7a7678248ba4)
+
+
+### Backend
 - servicio api-gateway
 <img width="1651" alt="image" src="https://github.com/user-attachments/assets/92d419e9-7a0d-45fa-a806-c3c2b4f5d1bd">
 
@@ -29,6 +35,9 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 
 - servicio gestor-incidentes
 <img width="1635" alt="image" src="https://github.com/user-attachments/assets/844b230c-ef41-4279-9fe0-0f865000e0b7">
+
+### Mobile
+
 
 #### Evidencias CI CD Backend
 - CI PRs a develop
