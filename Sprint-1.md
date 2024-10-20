@@ -57,30 +57,29 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 -mobile(ines)
 ### Ejecucion de pruebas (capturas y plan)
 - plan de pruebas(dario)
--back(andres)
 
-servicio api-gateway
+- servicio api-gateway
 <img width="1651" alt="image" src="https://github.com/user-attachments/assets/92d419e9-7a0d-45fa-a806-c3c2b4f5d1bd">
 
-servicio gestor-agentes
+- servicio gestor-agentes
 <img width="1646" alt="image" src="https://github.com/user-attachments/assets/82200bcc-2c27-47f9-82c4-b31686749a30">
 
-servicio generacion-reportes
+- servicio generacion-reportes
 <img width="1635" alt="image" src="https://github.com/user-attachments/assets/bbfc2a24-e810-4a6d-8ef4-9bb2963a5fa4">
 
-servicio gestor-incidentes
+- servicio gestor-incidentes
 <img width="1635" alt="image" src="https://github.com/user-attachments/assets/844b230c-ef41-4279-9fe0-0f865000e0b7">
 
 #### Evidencias CI CD Backend
-CI PRs a develop
+- CI PRs a develop
 <img width="1144" alt="image" src="https://github.com/user-attachments/assets/3d86dc2e-eb4b-4ba3-bf4d-1ad90cef070d">
 <img width="982" alt="Screenshot at Oct 19 20-14-21" src="https://github.com/user-attachments/assets/e35438a2-c0a0-40df-9681-2c4a5a60026d">
 
-CI release
+- CI release
 <img width="1218" alt="image" src="https://github.com/user-attachments/assets/4f15aac9-8bad-45ac-b465-5ab69f562862">
 <img width="1376" alt="Screenshot at Oct 20 09-45-49" src="https://github.com/user-attachments/assets/93d14dd7-bd92-4319-94cc-fe8616036e26">
 
-CD a GCP
+- CD a GCP
 <img width="867" alt="image" src="https://github.com/user-attachments/assets/14433075-5a09-4ac3-a2cb-b5222d8f63c2">
 
 <img width="533" alt="image" src="https://github.com/user-attachments/assets/415a7429-b008-4a40-82b0-01a03b193195">
@@ -109,17 +108,17 @@ CD a GCP
 ### Value chart
 ### Releaseburndown chart 
 ### Codecoverage chart
--back(andres)
-servicio api-gateway
+
+- servicio api-gateway
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/577b3259-6a68-4a05-98c6-ace7a53ac7fa">
 
-servicio gestor-agentes
+- servicio gestor-agentes
 <img width="523" alt="image" src="https://github.com/user-attachments/assets/ae44d0af-f033-4c28-9cc4-c3d7448952e1">
 
-servicio generacion-reportes
+- servicio generacion-reportes
 <img width="579" alt="image" src="https://github.com/user-attachments/assets/14cc3d8b-fa27-43e0-8790-227b34968ef3">
 
-servicio gestor-incidentes
+- servicio gestor-incidentes
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/512b1978-f813-49bb-9989-677e37f59a3b">
 
 -web(emmanuel)
