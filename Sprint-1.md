@@ -111,7 +111,15 @@ https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/1
 <img width="1294" alt="Screenshot 2024-10-20 at 5 33 39 PM" src="https://github.com/user-attachments/assets/59b40ff4-7c55-4d20-a4a9-d8138222770c">
 
 ### Velocity chart
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
+<img width="642" alt="Screenshot 2024-10-20 at 6 40 43 PM" src="https://github.com/user-attachments/assets/abc40aaa-836e-46e9-9925-8f5ac4dffb0f">
+
 ### Value chart
+## Value chart
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
+<img width="633" alt="Screenshot 2024-10-20 at 6 42 48 PM" src="https://github.com/user-attachments/assets/0d2a0a5f-ce61-4a20-bd27-2ff20405e6c3">
+
+
 ### Releaseburndown chart 
 ### Codecoverage chart
 
