@@ -4,9 +4,13 @@
 ## Evidencias de avance de devops
 ### Commits y PR (ines)
 ### Flujo de trabajo y versionamiento
-- https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
-- web(dario)
+- backend
+->  https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
+- web
+-> https://github.com/emrz16/MISW-ABCALL-E12-WEB/blob/main/README.md
 - mobile(ines)
+-> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
+
 ### Ejecucion de pruebas (capturas y plan)
 - plan de pruebas(dario)
 
