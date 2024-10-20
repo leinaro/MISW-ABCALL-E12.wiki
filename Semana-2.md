@@ -8,11 +8,15 @@
 ->  https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
 - web
 -> https://github.com/emrz16/MISW-ABCALL-E12-WEB/blob/main/README.md
-- mobile(ines)
+- mobile
 -> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
 
 ### Ejecucion de pruebas (capturas y plan)
-- plan de pruebas(dario)
+- plan de pruebas
+como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
+
+![image](https://github.com/user-attachments/assets/43a8317b-115f-4e54-bb99-bd2828770deb)
+
 
 - servicio api-gateway
 <img width="1651" alt="image" src="https://github.com/user-attachments/assets/92d419e9-7a0d-45fa-a806-c3c2b4f5d1bd">
