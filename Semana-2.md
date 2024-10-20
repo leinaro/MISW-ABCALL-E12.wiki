@@ -3,10 +3,10 @@
 
 ## Evidencias de avance de devops
 ### Commits y PR (ines)
-### Flujo de trabajo y versionamiento(link a los readme, )
--https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
--web(dario)
--mobile(ines)
+### Flujo de trabajo y versionamiento
+- https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
+- web(dario)
+- mobile(ines)
 ### Ejecucion de pruebas (capturas y plan)
 - plan de pruebas(dario)
 
@@ -67,9 +67,11 @@
 <img width="642" alt="Screenshot 2024-10-20 at 6 40 43 PM" src="https://github.com/user-attachments/assets/abc40aaa-836e-46e9-9925-8f5ac4dffb0f">
 
 ### Value chart
+
+<img width="1282" alt="Screenshot 2024-10-20 at 6 55 49 PM" src="https://github.com/user-attachments/assets/e2a4528b-c779-4ebc-84fe-96b2e520c9a7">
+
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
 <img width="633" alt="Screenshot 2024-10-20 at 6 42 48 PM" src="https://github.com/user-attachments/assets/0d2a0a5f-ce61-4a20-bd27-2ff20405e6c3">
-
 
 ### Releaseburndown chart 
 ### Codecoverage chart
@@ -100,4 +102,7 @@ https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0th
 
 ## Tablero de proyecto 
 (board pantallazo jira sprints) ines 
+
+
+
 ## Video
