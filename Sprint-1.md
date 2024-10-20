@@ -22,7 +22,7 @@
 ##  Pipelines
 ![image](https://github.com/user-attachments/assets/dd3bc11a-1ad7-4766-9c5d-d331c816d381)
 
-## Ejecución de pruebas
+## Ejecución del plan de pruebas
 ![image (1)](https://github.com/user-attachments/assets/b65a5edc-8c2c-46b5-ade3-9fbf2d152353)
 
 - Release 
@@ -44,13 +44,33 @@ Web - Emmanuel y Darío
 Mobile - Inés
 <img width="920" alt="Screenshot 2024-10-14 at 1 42 56 AM" src="https://github.com/user-attachments/assets/862004ad-ace7-46eb-ac1e-6647ba9fc726">
 
+## Video
+https://uniandes-my.sharepoint.com/personal/ia_rojas2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fia%5Frojas2%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20final%202%2Fproyecto%20final%202%20semana%201%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E98772349%2D5391%2D41d4%2D9f72%2D240ff95b9eb4
 
 # Semana 2
-# Semana 3
-# Semana 4
-# Semana 5
-# Semana 6
-# Semana 7
+
+## Evidencias de avance de devops
+### Commits y PR
+### Flujo de trabajo y versionamiento
+### Ejecucion de pruebas
+### Revision automatica de codigo
+
+## Evidencias de cierre de sprint
+### Burndown chart 
+### Burnup report
+### Velocity chart
+### Value chart
+### Releaseburndown chart 
+### Codecoverage chart
+### Retrospectiva 
+
+## Historias de usuario detallas sprint 2
+### Detalles de historias
+
+## Tablero de proyecto 
+
+## Video
+
 
 
 
