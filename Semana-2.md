@@ -67,7 +67,6 @@
 <img width="642" alt="Screenshot 2024-10-20 at 6 40 43 PM" src="https://github.com/user-attachments/assets/abc40aaa-836e-46e9-9925-8f5ac4dffb0f">
 
 ### Value chart
-## Value chart
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
 <img width="633" alt="Screenshot 2024-10-20 at 6 42 48 PM" src="https://github.com/user-attachments/assets/0d2a0a5f-ce61-4a20-bd27-2ff20405e6c3">
 
