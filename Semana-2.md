@@ -86,7 +86,9 @@
 - servicio gestor-incidentes
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/512b1978-f813-49bb-9989-677e37f59a3b">
 
--web(emmanuel)
+- web
+![image](https://github.com/user-attachments/assets/b4f0c5b5-3391-423e-af80-afdc647d9997)
+
 -mobile(ines)
 ### Retrospectiva 
 https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0thRVE0RnhGR1V4OXdQMEJkZUFEN0VCU3lCYmVMd3wzNDU4NzY0NTYxNDkzNzA0MzIwfDI=?share_link_id=597272700268
