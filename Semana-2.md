@@ -93,7 +93,9 @@ https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0th
 
 ## Historias de usuario detallas sprint 2
 ### Detalles de historias
-(ines)
+- [Jira backlog](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog?epics=visible)
+<img width="1041" alt="Screenshot 2024-10-20 at 6 47 43 PM" src="https://github.com/user-attachments/assets/87e9aa85-f901-4e26-a53d-01df973c1366">
+
 ## Tablero de proyecto 
 (board pantallazo jira sprints) ines 
 ## Video
