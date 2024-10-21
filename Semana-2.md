@@ -64,17 +64,19 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 
 <img width="710" alt="Screenshot at Oct 16 19-17-43" src="https://github.com/user-attachments/assets/b3390075-e150-4b12-8398-fe019c4355c1">
 
+-web
+<img width="1149" alt="Screenshot 2024-10-21 at 3 19 32 AM" src="https://github.com/user-attachments/assets/1c7804ab-e74c-42ac-ab9b-05caca10b39b">
 
--web(emmanuel)
--mobile(ines)
+-mobile
+<img width="1448" alt="Screenshot 2024-10-21 at 3 18 59 AM" src="https://github.com/user-attachments/assets/c5534b95-737a-4c32-9275-737f399aa53a">
+<img width="875" alt="Screenshot 2024-10-21 at 3 18 49 AM" src="https://github.com/user-attachments/assets/8648b4c9-57ab-49da-897a-532e7e8845dd">
 
 ### Revision automatica de codigo
-(ines, andres)
-- lint
 - black
 <img width="471" alt="image" src="https://github.com/user-attachments/assets/faf87b5c-8f17-40b5-9a4f-69d203a87d66">
 
 - sonar
+<img width="1219" alt="Screenshot 2024-10-21 at 3 21 03 AM" src="https://github.com/user-attachments/assets/a8dc7334-5cdf-444c-8fed-536321f04b5e">
 
 ## Evidencias de cierre de sprint (ines)
 ### Burndown chart 
@@ -143,7 +145,11 @@ Sprint 4 | 0 |  |
 - web
 ![image](https://github.com/user-attachments/assets/b4f0c5b5-3391-423e-af80-afdc647d9997)
 
--mobile(ines)
+-mobile
+<img width="578" alt="Screenshot 2024-10-21 at 3 26 59 AM" src="https://github.com/user-attachments/assets/66f89150-4b19-4882-9861-0e45a9d8d909">
+
+
+
 ### Retrospectiva 
 https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0thRVE0RnhGR1V4OXdQMEJkZUFEN0VCU3lCYmVMd3wzNDU4NzY0NTYxNDkzNzA0MzIwfDI=?share_link_id=597272700268
 
