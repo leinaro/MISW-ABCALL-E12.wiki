@@ -2,7 +2,12 @@
 # Semana 2
 
 ## Evidencias de avance de devops
-### Commits y PR (ines)
+### Commits y PR
+<img width="928" alt="Screenshot 2024-10-21 at 2 40 05 AM" src="https://github.com/user-attachments/assets/cf89a68e-7bf4-44f1-9425-3039e83cee65">
+<img width="923" alt="Screenshot 2024-10-21 at 2 40 12 AM" src="https://github.com/user-attachments/assets/7950fe60-1c28-4a91-bc17-b1eeda44c70d">
+<img width="926" alt="Screenshot 2024-10-21 at 2 40 19 AM" src="https://github.com/user-attachments/assets/ac63d4cd-431d-4acf-a9ab-9b3ca6d75be4">
+
+
 ### Flujo de trabajo y versionamiento
 - backend
 ->  https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
