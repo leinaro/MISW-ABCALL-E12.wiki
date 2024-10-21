@@ -142,6 +142,11 @@ Sprint 4 | 0 |  |
 ### Retrospectiva 
 https://miro.com/welcomeonboard/OTYzZ2l4bFFXMFdla05Jc0Q3c2tWYW9ZTDFSZjlRUmZ3Q0thRVE0RnhGR1V4OXdQMEJkZUFEN0VCU3lCYmVMd3wzNDU4NzY0NTYxNDkzNzA0MzIwfDI=?share_link_id=597272700268
 
+![image](https://github.com/user-attachments/assets/581fe316-facb-4d2d-98b8-28bb21ccd889)
+
+![image](https://github.com/user-attachments/assets/9386f7c5-9ed2-47a3-a3a7-0c6e9d666f82)
+
+
 ## Historias de usuario detallas sprint 2
 ### Detalles de historias
 - [Jira backlog](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/backlog?epics=visible)
