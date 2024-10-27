@@ -26,6 +26,8 @@
 ### Ejecucion de pruebas (capturas y plan)
 - plan de pruebas
 como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
+<img width="1000" alt="Screenshot 2024-10-27 at 8 42 39 PM" src="https://github.com/user-attachments/assets/bc406e53-60eb-4ec4-b0a3-37347f22e27e">
+https://crimson-desert-426069.postman.co/workspace/ABCall~7b2d9e41-b610-459f-9b83-d3d89b2c4e71/collection/620512-bc6ee19c-8485-4493-8e1c-3365f332ac2a?action=share&creator=620512
 
 
 ### Web
@@ -150,7 +152,6 @@ semana 7 | 100 |   
 
 - servicio gestor-incidentes
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/512b1978-f813-49bb-9989-677e37f59a3b">
-
 
 
 -mobile
