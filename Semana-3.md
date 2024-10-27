@@ -68,10 +68,12 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 ## Evidencias de cierre de sprint (ines)
 ### Burndown chart 
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
+<img width="1289" alt="Screenshot 2024-10-27 at 1 15 56 PM" src="https://github.com/user-attachments/assets/e2bdd9eb-b9a0-4393-b853-1fcc6741c28d">
 
 
 ### Burnup report
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
+<img width="1290" alt="Screenshot 2024-10-27 at 1 15 44 PM" src="https://github.com/user-attachments/assets/42bd8db0-0f61-4a54-b553-8fd33b2cda5b">
 
 
 ### Velocity chart
@@ -131,9 +133,8 @@ Sprint 4 | 0 |  |
 
 ## Tablero de proyecto 
 - Lista de tareas
-
-- Backlog
-
+[Board](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1?isInsightsOpen=true)
+![image](https://github.com/user-attachments/assets/aa0a16f9-ef9e-4538-9966-ba714d895179)
 
 
 ## Video
