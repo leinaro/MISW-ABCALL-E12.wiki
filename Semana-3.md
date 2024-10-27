@@ -1,5 +1,3 @@
-
-# Semana 2
 ## Repos
 - [Movil](https://github.com/leinaro/MISW-ABCALL-E12-ANDROID)
 - [Back](https://github.com/andsoler0309/proyecto_backend)
