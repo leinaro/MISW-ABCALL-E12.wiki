@@ -118,6 +118,8 @@ https://sonarcloud.io/project/overview?id=leinaro_MISW-ABCALL-E12-ANDROID
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
 <img width="620" alt="Screenshot 2024-10-27 at 2 36 52 PM" src="https://github.com/user-attachments/assets/a00dae0d-7642-4ba4-8a34-84bbd510c95b">
 
+### Release Burndown chart
+![image](https://github.com/user-attachments/assets/804694dd-ab31-48ce-9639-f927b5dcea5e)
 
 ### Value chart
 
