@@ -61,18 +61,30 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 <img width="1376" alt="Screenshot at Oct 20 09-45-49" src="https://github.com/user-attachments/assets/93d14dd7-bd92-4319-94cc-fe8616036e26">
 
 - CD a GCP
-<img width="867" alt="image" src="https://github.com/user-attachments/assets/14433075-5a09-4ac3-a2cb-b5222d8f63c2">
+<img width="1324" alt="image" src="https://github.com/user-attachments/assets/29d34c5f-bc8f-487f-9b0c-57b33974289c">
 
-<img width="533" alt="image" src="https://github.com/user-attachments/assets/415a7429-b008-4a40-82b0-01a03b193195">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/a0e7a894-6997-41ab-9376-b6385eef95fa">
 
-<img width="1619" alt="image" src="https://github.com/user-attachments/assets/9faf7b47-6fb4-42f7-96ee-792b12f9c503">
+<img width="695" alt="image" src="https://github.com/user-attachments/assets/19760cad-b299-443e-b721-14fa6ec5c38f">
 
-<img width="861" alt="image" src="https://github.com/user-attachments/assets/9b5fe47e-759d-411a-8fd5-af5643e3fb79">
+<img width="665" alt="image" src="https://github.com/user-attachments/assets/7909781b-f61c-4121-a2bd-6348456efefd">
+<img width="869" alt="Screenshot at Oct 23 18-43-12" src="https://github.com/user-attachments/assets/0eaf50f6-8da2-4c39-b968-b9012ed76dca">
 
-<img width="710" alt="Screenshot at Oct 16 19-17-43" src="https://github.com/user-attachments/assets/b3390075-e150-4b12-8398-fe019c4355c1">
 
--web
-<img width="1149" alt="Screenshot 2024-10-21 at 3 19 32 AM" src="https://github.com/user-attachments/assets/1c7804ab-e74c-42ac-ab9b-05caca10b39b">
+
+- web
+<img width="1327" alt="image" src="https://github.com/user-attachments/assets/6c03d9f1-0132-4bca-ae9d-68457dfc1551">
+
+#### CI
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/78ae6570-9b03-46c5-9beb-884e411aaaa1">
+<img width="413" alt="image" src="https://github.com/user-attachments/assets/2695b820-0b47-4d2a-bef1-bcd17a14c44c">
+
+#### CD
+<img width="811" alt="image" src="https://github.com/user-attachments/assets/d7e516a1-0b90-4883-9151-cbe499c5312a">
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/dea7eb87-bd85-4db9-80a3-8d1fe933fc26">
+<img width="1006" alt="image" src="https://github.com/user-attachments/assets/17bb23bb-07e2-437e-919c-15adf3006966">
+<img width="1271" alt="image" src="https://github.com/user-attachments/assets/b6145165-61ac-49d7-8e0e-6192e569797f">
+
 
 -mobile
 <img width="1448" alt="Screenshot 2024-10-21 at 3 18 59 AM" src="https://github.com/user-attachments/assets/c5534b95-737a-4c32-9275-737f399aa53a">
