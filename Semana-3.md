@@ -102,21 +102,6 @@ semana 7 | 100 |   
 <img width="678" alt="Screenshot 2024-10-27 at 2 47 31 PM" src="https://github.com/user-attachments/assets/f686e0fe-0c55-4c4b-92db-8ee1bb867a43">
 
 
-
-### Release Burndown chart 
-- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=412828656#gid=412828656)
-
-Sprint | Planeados | Real|
--- | -- | --
-Sprint 1 | 96 | 96 |
-Sprint 2 | 69 | 69 |
-Sprint 3 | 44 |  |
-Sprint 4 | 0 |  |
-
-
-
-
-
 ### Codecoverage chart
 
 - servicio api-gateway
