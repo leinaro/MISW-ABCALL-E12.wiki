@@ -93,13 +93,13 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
   | 0 |   | 0
 semana 1 | 24 | 17
 semana 2 | 41 | 41
-semana 3 | 62 |  
+semana 3 | 62 | 48 
 semana 4 | 70 |    
 semana 5 | 84 |   
 semana 6 | 94 |   
 semana 7 | 100 |   
 
-
+<img width="678" alt="Screenshot 2024-10-27 at 2 47 31 PM" src="https://github.com/user-attachments/assets/f686e0fe-0c55-4c4b-92db-8ee1bb867a43">
 
 
 
