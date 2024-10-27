@@ -1,0 +1,139 @@
+
+# Semana 2
+## Repos
+- [Movil](https://github.com/leinaro/MISW-ABCALL-E12-ANDROID)
+- [Back](https://github.com/andsoler0309/proyecto_backend)
+- [Web](https://github.com/emrz16/MISW-ABCALL-E12-WEB)
+
+## Evidencias de avance de devops
+### Commits y PR
+- backend
+<img width="927" alt="Screenshot 2024-10-27 at 12 47 52 PM" src="https://github.com/user-attachments/assets/74456fed-291b-4604-b2a0-f50b9c7e8758">
+
+- web
+<img width="931" alt="Screenshot 2024-10-27 at 12 46 17 PM" src="https://github.com/user-attachments/assets/1bdfb0cb-cd7b-4f22-97b5-a072a269d4f0">
+
+- mobile
+<img width="922" alt="Screenshot 2024-10-27 at 12 43 17 PM" src="https://github.com/user-attachments/assets/f40e0436-3cd5-4b89-9884-0d972a5dd90d">
+
+
+### Flujo de trabajo y versionamiento
+- backend
+->  https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
+- web
+-> https://github.com/emrz16/MISW-ABCALL-E12-WEB/blob/main/README.md
+- mobile
+-> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
+
+### Ejecucion de pruebas (capturas y plan)
+- plan de pruebas
+como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
+
+
+### Web
+
+### Backend
+- servicio api-gateway
+
+- servicio gestor-agentes
+
+- servicio generacion-reportes
+
+- servicio gestor-incidentes
+
+
+### Mobile
+
+
+#### Evidencias CI CD Backend
+- CI PRs a develop
+
+- CI release
+
+- CD a GCP
+
+
+-web
+
+
+-mobile
+
+
+### Revision automatica de codigo
+- black
+
+- sonar
+
+
+## Evidencias de cierre de sprint (ines)
+### Burndown chart 
+- [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
+
+
+### Burnup report
+- [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
+
+
+### Velocity chart
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
+
+
+### Value chart
+
+- Estimacion valor de negocio para todas las historias 
+
+
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
+
+ semana | planeado acumulado | real acumulado
+-- | -- | -- 
+  | 0 |   | 0
+semana 1 | 24 | 17
+semana 2 | 41 | 41
+semana 3 | 62 |  
+semana 4 | 70 |    
+semana 5 | 84 |   
+semana 6 | 94 |   
+semana 7 | 100 |   
+
+
+
+
+
+### Release Burndown chart 
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=412828656#gid=412828656)
+
+Sprint | Planeados | Real|
+-- | -- | --
+Sprint 1 | 96 | 96 |
+Sprint 2 | 69 | 69 |
+Sprint 3 | 44 |  |
+Sprint 4 | 0 |  |
+
+
+
+
+
+### Codecoverage chart
+
+- servicio api-gateway
+
+- servicio gestor-agentes
+
+- servicio generacion-reportes
+
+- servicio gestor-incidentes
+
+- web
+
+-mobile
+
+
+## Tablero de proyecto 
+- Lista de tareas
+
+- Backlog
+
+
+
+## Video
