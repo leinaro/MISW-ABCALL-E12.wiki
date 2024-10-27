@@ -1,15 +1,34 @@
 # Ciclo 2
 ## Semana 1
-* [Burndown Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#burndown-chart)
-* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#evidencias-estrategias-de-devops)
-* [pipelines](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#pipelines)
-* [commits](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Sprint-1#commits)
+* [Burndown Chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#burndown-chart)
+* [Velocity chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#burndown-chart)
+* [Value chart](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#burndown-chart)
+* [Evidencias estrategias de devops](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#evidencias-estrategias-de-devops)
+* [pipelines](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#pipelines)
+* [commits](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-1#commits)
 
-## Semana 1
+## Semana 2 - Sprint 1
 * [Semana 2](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-2)
 
+
+## Semana 3
+* [Semana 3](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-3)
+
+
+## Semana 4 - Sprint 2
+* [Semana 4](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-4)
+
+
+## Semana 5
+* [Semana 5](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-5)
+
+
+## Semana 6
+* [Semana 6](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-6)
+
+
+## Semana 7 - Sprint 3
+* [Semana 7](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-7)
 
 # Ciclo 1
 
