@@ -22,7 +22,7 @@
 -> [Releases](https://github.com/andsoler0309/proyecto_backend/releases)
 - web
 -> https://github.com/emrz16/MISW-ABCALL-E12-WEB/blob/main/README.md
-//TODO
+-> [Releases](https://github.com/emrz16/MISW-ABCALL-E12-WEB/releases)
 - mobile
 -> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
 -> [Releases](https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/releases)
