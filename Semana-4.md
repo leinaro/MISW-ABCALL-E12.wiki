@@ -34,7 +34,11 @@ como se muestra en el plan de pruebas el objetivo de las primeras semanas es cre
 https://crimson-desert-426069.postman.co/workspace/ABCall~7b2d9e41-b610-459f-9b83-d3d89b2c4e71/collection/620512-bc6ee19c-8485-4493-8e1c-3365f332ac2a?action=share&creator=620512
 
 ### Web
-//todo
+![image](https://github.com/user-attachments/assets/8ac28b36-30b8-4165-9e00-b51b26aafc33)
+
+![image](https://github.com/user-attachments/assets/d80ebb30-f59d-4217-b98c-12f41f494353)
+
+
 
 ### Backend
 - pruebas backend
