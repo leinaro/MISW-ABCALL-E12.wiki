@@ -126,6 +126,21 @@ semana 7 | 100 |   
 
 ## Tablero de proyecto 
 - Lista de tareas
+<img width="1295" alt="Screenshot 2024-11-03 at 11 28 31 PM" src="https://github.com/user-attachments/assets/a9753e32-18d8-413a-bea4-c329ab826697">
+
 [Board](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1?isInsightsOpen=true)
 <img width="1282" alt="Screenshot 2024-11-03 at 11 24 31 PM" src="https://github.com/user-attachments/assets/9da034f8-faa1-4f1c-a202-70c61b65e276">
+
+##Retrospectiva
+[https://miro.com/welcomeonboard/dTR5VXF5R25yR25KdTZzTkZNTjZOSEdhSDAzUFhIZ0toN2lZZ[…]vZmpVdE1lODF4dzBmcnl5MTR1bWQrR1MhZQ==?share_link_id=377697478708](https://miro.com/welcomeonboard/dTR5VXF5R25yR25KdTZzTkZNTjZOSEdhSDAzUFhIZ0toN2lZZVZrcWlCME1xZTZNSmp6anRuRkpQMEtUOXZEcnZHblhxVWNxa2pQTjU4YTliMkVLd05hL2pVLzRaYUcrbjU5SlcwbEEvZmpVdE1lODF4dzBmcnl5MTR1bWQrR1MhZQ==?share_link_id=377697478708)
+<img width="854" alt="Screenshot 2024-11-03 at 11 32 48 PM" src="https://github.com/user-attachments/assets/955d8d11-bb88-41ec-a4fe-ee23a68612ca">
+
+### Acciones
+- Documentar lecciones aprendidas de cada tarea compleja para evitar problemas similares en próximas iteraciones.
+- Revisar e integrar mejoras técnicas rápidas entre tareas (como refactorizaciones pequeñas) al final de cada día, sin esperar al final del sprint.
+### Compromisos
+- Dar retroalimentación constructiva en cada PR para mejorar el aprendizaje y calidad del código.
+- Validar la claridad de los requerimientos antes de comenzar cada tarea, asegurando que todos los involucrados tengan el mismo entendimiento.
+- Priorizar la calidad del código por encima de la velocidad, enfocándonos en reducir errores y retrabajos futuros.
+
 
