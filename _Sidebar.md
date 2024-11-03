@@ -17,7 +17,7 @@
 
 ## Semana 4 - Sprint 2
 * [Semana 4](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-4)
-
+* [Pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/pruebas) 
 
 ## Semana 5
 * [Semana 5](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-5)
