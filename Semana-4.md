@@ -13,3 +13,45 @@
 
 - mobile
 
+
+- pruebas backend
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/57f32b7a-aae9-45d6-9bbb-e1465942b915">
+
+Api gateway
+
+<img width="767" alt="image" src="https://github.com/user-attachments/assets/62d39d48-70b2-4f31-9427-c6c0254cd477">
+
+Generacion reportes
+<img width="781" alt="image" src="https://github.com/user-attachments/assets/9d3db58f-6b1c-41fa-af1e-8091534c4d8c">
+
+Gestor agentes
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/e3d7cc02-a46b-4a0d-a3f1-40d645158cef">
+
+Gestor incidentes
+<img width="1343" alt="image" src="https://github.com/user-attachments/assets/20df4b91-47c8-4a75-bf73-6320f129eddf">
+
+
+- Evidencias CI y CD backend
+<img width="1337" alt="image" src="https://github.com/user-attachments/assets/9987878d-fedd-4e55-b404-93fae7eb4ac7">
+
+
+CI PRs a develop
+
+<img width="1187" alt="image" src="https://github.com/user-attachments/assets/957fb5dd-c5ae-4f3d-acb0-059165d473f4">
+
+CI release
+<img width="961" alt="image" src="https://github.com/user-attachments/assets/71869e36-f3d8-45f1-9d85-1d9568207900">
+
+CD a GCP
+<img width="1313" alt="image" src="https://github.com/user-attachments/assets/7e56147a-7890-479d-adc6-b085e0f0c6ba">
+
+
+<img width="1189" alt="image" src="https://github.com/user-attachments/assets/a1b4c0a3-77fe-455f-96b1-507b03078ae0">
+
+<img width="1324" alt="image" src="https://github.com/user-attachments/assets/82b32cdd-cd80-4386-b44b-bd986d6a976e">
+
+<img width="1340" alt="image" src="https://github.com/user-attachments/assets/463fcb69-d5fd-46ed-9cf8-5bfe545274ed">
+
+<img width="1375" alt="image" src="https://github.com/user-attachments/assets/148ed81d-6415-4502-8503-6f616933c97c">
+
+
