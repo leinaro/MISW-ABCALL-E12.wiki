@@ -54,4 +54,7 @@ CD a GCP
 
 <img width="1375" alt="image" src="https://github.com/user-attachments/assets/148ed81d-6415-4502-8503-6f616933c97c">
 
+<img width="1147" alt="Screenshot at Nov 03 14-46-51" src="https://github.com/user-attachments/assets/ac141748-4e19-48a3-b17c-1926a6b504ec">
+
+<img width="779" alt="Screenshot at Nov 03 14-46-16" src="https://github.com/user-attachments/assets/d19c3465-50a3-4d9b-8c3d-1ee23ff52847">
 
