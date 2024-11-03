@@ -8,9 +8,8 @@
 - backend
 <img width="925" alt="Screenshot 2024-11-03 at 10 32 15 PM" src="https://github.com/user-attachments/assets/de8c0e0b-eed6-47b4-aee8-0bbc54b982a2">
 
-
 - web
-//TODO
+<img width="956" alt="Screenshot 2024-11-04 at 12 42 51 AM" src="https://github.com/user-attachments/assets/a5b7271a-a970-40a6-b1bb-4ef87c4bf61f">
 
 - mobile
 <img width="920" alt="Screenshot 2024-11-03 at 10 29 39 PM" src="https://github.com/user-attachments/assets/fcc680c0-e0e3-42be-9c0d-2d5df69606c8">
