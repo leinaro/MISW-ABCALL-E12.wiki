@@ -6,12 +6,27 @@
 ## Evidencias de avance de devops
 ### Commits y PR
 - backend
+<img width="925" alt="Screenshot 2024-11-03 at 10 32 15 PM" src="https://github.com/user-attachments/assets/de8c0e0b-eed6-47b4-aee8-0bbc54b982a2">
 
 
 - web
-
+//TODO
 
 - mobile
+<img width="920" alt="Screenshot 2024-11-03 at 10 29 39 PM" src="https://github.com/user-attachments/assets/fcc680c0-e0e3-42be-9c0d-2d5df69606c8">
+
+
+### Flujo de trabajo y versionamiento
+- backend
+->  https://github.com/andsoler0309/proyecto_backend/blob/develop/README.md
+-> [Releases](https://github.com/andsoler0309/proyecto_backend/releases)
+- web
+-> https://github.com/emrz16/MISW-ABCALL-E12-WEB/blob/main/README.md
+//TODO
+- mobile
+-> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
+-> [Releases](https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/releases)
+
 
 
 - pruebas backend
