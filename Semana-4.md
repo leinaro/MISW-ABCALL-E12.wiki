@@ -27,8 +27,17 @@
 -> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
 -> [Releases](https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/releases)
 
+### Ejecucion de pruebas (capturas y plan)
+- plan de pruebas
+como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
+//todo semana 4
+//todo evidencias
+https://crimson-desert-426069.postman.co/workspace/ABCall~7b2d9e41-b610-459f-9b83-d3d89b2c4e71/collection/620512-bc6ee19c-8485-4493-8e1c-3365f332ac2a?action=share&creator=620512
 
+### Web
+//todo
 
+### Backend
 - pruebas backend
 <img width="725" alt="image" src="https://github.com/user-attachments/assets/57f32b7a-aae9-45d6-9bbb-e1465942b915">
 
@@ -44,6 +53,10 @@ Gestor agentes
 
 Gestor incidentes
 <img width="1343" alt="image" src="https://github.com/user-attachments/assets/20df4b91-47c8-4a75-bf73-6320f129eddf">
+
+### Mobile
+//todo
+<img width="1147" alt="Screenshot 2024-11-03 at 10 30 03 PM" src="https://github.com/user-attachments/assets/e90db825-1cd8-45d1-a9b5-b3c5804fcd54">
 
 
 - Evidencias CI y CD backend
@@ -72,4 +85,47 @@ CD a GCP
 <img width="1147" alt="Screenshot at Nov 03 14-46-51" src="https://github.com/user-attachments/assets/ac141748-4e19-48a3-b17c-1926a6b504ec">
 
 <img width="779" alt="Screenshot at Nov 03 14-46-16" src="https://github.com/user-attachments/assets/d19c3465-50a3-4d9b-8c3d-1ee23ff52847">
+
+## Evidencias de avance semana 3
+### Burndown chart 
+- [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
+<img width="1272" alt="Screenshot 2024-11-03 at 11 15 04 PM" src="https://github.com/user-attachments/assets/45927251-fd58-4cd4-a167-d38b35d0327b">
+
+### Burnup report
+- [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
+<img width="1287" alt="Screenshot 2024-11-03 at 11 16 52 PM" src="https://github.com/user-attachments/assets/57d097d2-b2a4-41c1-87ca-3a7dd53d27ae">
+
+### Velocity chart
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
+<img width="629" alt="Screenshot 2024-11-03 at 11 18 28 PM" src="https://github.com/user-attachments/assets/b9864fc5-2849-4ca5-8ad1-445bbe0c70e4">
+
+
+### Release Burndown chart
+<img width="635" alt="Screenshot 2024-11-03 at 11 19 36 PM" src="https://github.com/user-attachments/assets/ed756c56-f7ec-41c1-83ab-9d64b36bb28e">
+
+### Value chart
+
+- Estimacion valor de negocio para todas las historias 
+[historias de usuario](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?usp=sharing)
+
+- [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=1641656463#gid=1641656463)
+
+ semana | planeado acumulado | real acumulado
+-- | -- | -- 
+  | 0 |   | 0
+semana 1 | 24 | 17
+semana 2 | 41 | 41
+semana 3 | 62 | 48 
+semana 4 | 70 | 22   
+semana 5 | 84 |   
+semana 6 | 94 |   
+semana 7 | 100 |   
+
+<img width="675" alt="Screenshot 2024-11-03 at 11 21 48 PM" src="https://github.com/user-attachments/assets/17488a20-5779-467e-ac5d-ed0501a7a91f">
+
+
+## Tablero de proyecto 
+- Lista de tareas
+[Board](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1?isInsightsOpen=true)
+<img width="1282" alt="Screenshot 2024-11-03 at 11 24 31 PM" src="https://github.com/user-attachments/assets/9da034f8-faa1-4f1c-a202-70c61b65e276">
 
