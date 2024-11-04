@@ -30,7 +30,7 @@
 - plan de pruebas
 como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
 //todo semana 4
-//todo evidencias
+https://github.com/leinaro/MISW-ABCALL-E12/wiki/Pruebas-Automatizadas
 https://crimson-desert-426069.postman.co/workspace/ABCall~7b2d9e41-b610-459f-9b83-d3d89b2c4e71/collection/620512-bc6ee19c-8485-4493-8e1c-3365f332ac2a?action=share&creator=620512
 
 ### Web
