@@ -1,12 +1,12 @@
 # Pruebas de Integración 
-##Web 
-###Incidentes
+## Web 
+### Incidentes
 https://github.com/user-attachments/assets/751f7aac-d08c-49e7-8bfc-2603dbcd6e0e
 
-###Resgistrar cliente
+### Resgistrar cliente
 https://github.com/user-attachments/assets/24fcbe7c-c844-44db-a9ff-af49c80b0746
 
-###Resgistrar plan
+### Resgistrar plan
 https://github.com/user-attachments/assets/cd2ad715-8a77-414e-806c-50becd600b81
 
 ## Mobile
