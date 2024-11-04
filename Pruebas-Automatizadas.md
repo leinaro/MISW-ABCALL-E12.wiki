@@ -14,3 +14,4 @@ https://github.com/user-attachments/assets/cd2ad715-8a77-414e-806c-50becd600b81
 [chatbot.webm](https://github.com/user-attachments/assets/350956aa-0900-428b-b042-e9bd2291ef1e)
 ### Consultar incidentes
 [queryincident.webm](https://github.com/user-attachments/assets/427ee06b-2640-4b43-aded-b5c5b0605486)
+
