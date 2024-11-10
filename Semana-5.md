@@ -29,16 +29,16 @@
 
 ### Backend
 - servicio api-gateway
-<img width="1651" alt="image" src="https://github.com/user-attachments/assets/92d419e9-7a0d-45fa-a806-c3c2b4f5d1bd">
+<img width="767" alt="image" src="https://github.com/user-attachments/assets/62d39d48-70b2-4f31-9427-c6c0254cd477">
 
 - servicio gestor-agentes
-<img width="1646" alt="image" src="https://github.com/user-attachments/assets/82200bcc-2c27-47f9-82c4-b31686749a30">
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/e3d7cc02-a46b-4a0d-a3f1-40d645158cef">
 
 - servicio generacion-reportes
-<img width="1635" alt="image" src="https://github.com/user-attachments/assets/bbfc2a24-e810-4a6d-8ef4-9bb2963a5fa4">
+<img width="781" alt="image" src="https://github.com/user-attachments/assets/9d3db58f-6b1c-41fa-af1e-8091534c4d8c">
 
 - servicio gestor-incidentes
-<img width="1635" alt="image" src="https://github.com/user-attachments/assets/844b230c-ef41-4279-9fe0-0f865000e0b7">
+<img width="1343" alt="image" src="https://github.com/user-attachments/assets/20df4b91-47c8-4a75-bf73-6320f129eddf">
 
 ### Mobile
 
