@@ -13,12 +13,6 @@
 - mobile
 -> https://github.com/leinaro/MISW-ABCALL-E12-ANDROID/tree/main#readme
 
-### Ejecucion de pruebas (capturas y plan)
-- plan de pruebas
-como se muestra en el plan de pruebas el objetivo de las primeras semanas es crear pruebnas unitarias de todas las funcionalidades creadas, esto se puede comprobar en los 3 repositorios.
-
-![image](https://github.com/user-attachments/assets/43a8317b-115f-4e54-bb99-bd2828770deb)
-
 ### Web
 ![image](https://github.com/user-attachments/assets/878c739a-9dba-4406-a316-62ae253d8b9a)
 
