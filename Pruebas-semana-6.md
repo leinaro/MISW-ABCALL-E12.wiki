@@ -25,3 +25,17 @@ https://github.com/user-attachments/assets/cd2ad715-8a77-414e-806c-50becd600b81
 [chatbot.webm](https://github.com/user-attachments/assets/350956aa-0900-428b-b042-e9bd2291ef1e)
 ### Consultar incidentes
 [queryincident.webm](https://github.com/user-attachments/assets/427ee06b-2640-4b43-aded-b5c5b0605486)
+
+# Pruebas de Carga
+Se realizaron prueba en local para verificar configuracion.
+
+### Crear incidencias
+500 hilos
+4 segundos de subida
+bucle de 3
+
+![image (2)](https://github.com/user-attachments/assets/0f8d5d6c-38c3-48d7-bc70-33283f53cdb9)
+![image (3)](https://github.com/user-attachments/assets/8524ddb2-0602-4bee-9da0-6d96e2d6f669)
+![image (4)](https://github.com/user-attachments/assets/04e6bb1f-91c3-41e1-8e07-96b03906f61b)
+
+
