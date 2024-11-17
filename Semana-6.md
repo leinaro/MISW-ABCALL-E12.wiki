@@ -9,7 +9,9 @@
 ## Evidencias de avance de devops
 ### Commits y PR
 <img width="937" alt="Screenshot 2024-11-17 at 7 39 31 PM" src="https://github.com/user-attachments/assets/be11657b-97ef-466a-aa68-28c7d98c5d0e">
+
 ![image](https://github.com/user-attachments/assets/c094dc4b-00ee-43cf-a064-4683ea2d1bef)
+
 ![image](https://github.com/user-attachments/assets/6611d7a2-8f07-4194-9d8f-3bc3e783dd56)
 
 
@@ -41,7 +43,9 @@
 <img width="1343" alt="image" src="https://github.com/user-attachments/assets/20df4b91-47c8-4a75-bf73-6320f129eddf">
 
 ### Mobile
+<img width="1151" alt="Screenshot 2024-11-17 at 7 48 43 PM" src="https://github.com/user-attachments/assets/be165cf8-491a-4342-99b5-963d83442a76">
 
+<img width="1465" alt="Screenshot 2024-11-17 at 7 51 23 PM" src="https://github.com/user-attachments/assets/5e9142df-0aa7-4fef-ac78-5ce32be774b3">
 
 #### Evidencias CI CD Backend
 - CI PRs a develop
