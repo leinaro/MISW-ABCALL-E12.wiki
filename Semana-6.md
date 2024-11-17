@@ -8,9 +8,9 @@
 
 ## Evidencias de avance de devops
 ### Commits y PR
-<img width="933" alt="Screenshot 2024-11-10 at 9 28 58 PM" src="https://github.com/user-attachments/assets/79d4e1cc-2a35-48de-a654-cb8e4e470fcd">
-![image](https://github.com/user-attachments/assets/5443db7c-179c-4869-b62f-b80483941083)
-<img width="919" alt="Screenshot 2024-11-10 at 9 29 17 PM" src="https://github.com/user-attachments/assets/dadc4f23-047d-478a-9159-1f01580158e9">
+![image](https://github.com/user-attachments/assets/9fb9cc98-d34a-47ca-9600-f399a05251d2)
+![image](https://github.com/user-attachments/assets/c094dc4b-00ee-43cf-a064-4683ea2d1bef)
+![image](https://github.com/user-attachments/assets/6611d7a2-8f07-4194-9d8f-3bc3e783dd56)
 
 
 ### Flujo de trabajo y versionamiento
