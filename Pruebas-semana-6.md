@@ -27,12 +27,10 @@ https://github.com/user-attachments/assets/cd2ad715-8a77-414e-806c-50becd600b81
 [queryincident.webm](https://github.com/user-attachments/assets/427ee06b-2640-4b43-aded-b5c5b0605486)
 
 # Pruebas de Carga
-Se realizaron prueba en local para verificar configuracion.
+Se realizaron prueba en local para verificar configuracion de Jmeter.
 
 ### Crear incidencias
-500 hilos
-4 segundos de subida
-bucle de 3
+500 hilos - 4 segundos de subida - bucle de 3
 
 ![image (2)](https://github.com/user-attachments/assets/0f8d5d6c-38c3-48d7-bc70-33283f53cdb9)
 ![image (3)](https://github.com/user-attachments/assets/8524ddb2-0602-4bee-9da0-6d96e2d6f669)
