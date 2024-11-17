@@ -25,7 +25,7 @@
 
 ## Semana 6
 * [Semana 6](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-6)
-
+* [Avance plan de pruebas](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Pruebas-semana-6)
 
 ## Semana 7 - Sprint 3
 * [Semana 7](https://github.com/leinaro/MISW-ABCALL-E12/wiki/Semana-7)
