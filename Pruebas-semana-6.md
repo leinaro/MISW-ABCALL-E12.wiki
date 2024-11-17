@@ -36,4 +36,9 @@ Se realizaron prueba en local para verificar configuracion de Jmeter.
 ![image (3)](https://github.com/user-attachments/assets/8524ddb2-0602-4bee-9da0-6d96e2d6f669)
 ![image (4)](https://github.com/user-attachments/assets/04e6bb1f-91c3-41e1-8e07-96b03906f61b)
 
+### Obtener incidencias por usuario
+500 hilos - 2 segundos de subida - bucle de 3
+![image](https://github.com/user-attachments/assets/3dfc8b9a-4f4a-4f4c-8f66-3e51b8f01145)
+![image](https://github.com/user-attachments/assets/42e802c7-ff10-498f-88cb-a246a4698553)
+
 
