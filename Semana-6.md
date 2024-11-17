@@ -10,8 +10,7 @@
 ### Commits y PR
 <img width="937" alt="Screenshot 2024-11-17 at 7 39 31 PM" src="https://github.com/user-attachments/assets/be11657b-97ef-466a-aa68-28c7d98c5d0e">
 
-![image](https://github.com/user-attachments/assets/c094dc4b-00ee-43cf-a064-4683ea2d1bef)
-
+![image](https://github.com/user-attachments/assets/3ebde066-889c-4f90-9e3e-938509ff345a)
 ![image](https://github.com/user-attachments/assets/6611d7a2-8f07-4194-9d8f-3bc3e783dd56)
 
 
