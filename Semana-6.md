@@ -79,12 +79,13 @@
 
 ### Burndown chart 
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
-<img width="1288" alt="Screenshot 2024-11-10 at 6 18 39 PM" src="https://github.com/user-attachments/assets/7c606194-a960-451b-9b2e-f7a20ef60e62">
+![image](https://github.com/user-attachments/assets/20fa4b8b-e3d0-4d74-9d2a-abbcddf139cc)
+
 
 
 ### Burnup report
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
-<img width="1271" alt="Screenshot 2024-11-10 at 6 18 27 PM" src="https://github.com/user-attachments/assets/af22ec16-9758-41c9-9f3f-6da2248cd82d">
+![image](https://github.com/user-attachments/assets/aa74682c-3487-4d17-ac99-ab9edef2d92c)
 
 
 ### Velocity chart
