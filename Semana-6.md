@@ -139,7 +139,8 @@ semana 7 | 100 |   
 
 ## Tablero de proyecto 
 - Lista de tareas
-![image](https://github.com/user-attachments/assets/d3757ddc-b198-4e51-90ef-0b03bf554d4c)
+<img width="1278" alt="Screenshot 2024-11-17 at 8 18 59 PM" src="https://github.com/user-attachments/assets/af749969-91af-4c29-9ef0-5eb330c8896e">
+<img width="1305" alt="Screenshot 2024-11-17 at 8 24 00 PM" src="https://github.com/user-attachments/assets/073f988e-596e-4ed0-b343-ebcaa24cba81">
 
 - Backlog
-![image](https://github.com/user-attachments/assets/09e89bd0-1529-4c94-9ded-025977b7daa0)
+<img width="1291" alt="Screenshot 2024-11-17 at 8 18 44 PM" src="https://github.com/user-attachments/assets/0988f24e-daca-4af0-8343-40dffc22728b">
