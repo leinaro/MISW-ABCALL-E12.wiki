@@ -78,23 +78,19 @@
 - black
 <img width="471" alt="image" src="https://github.com/user-attachments/assets/faf87b5c-8f17-40b5-9a4f-69d203a87d66">
 
-- sonar
-<img width="1219" alt="Screenshot 2024-10-21 at 3 21 03 AM" src="https://github.com/user-attachments/assets/a8dc7334-5cdf-444c-8fed-536321f04b5e">
 
 ### Burndown chart 
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burndown?source=sidebar)
-![image](https://github.com/user-attachments/assets/20fa4b8b-e3d0-4d74-9d2a-abbcddf139cc)
-
-
+<img width="1290" alt="Screenshot 2024-11-17 at 7 56 06 PM" src="https://github.com/user-attachments/assets/85472070-07f0-489c-b677-838f205fda6c">
 
 ### Burnup report
 - [Jira](https://uniandes-team-12-abcall.atlassian.net/jira/software/projects/ABCALL/boards/1/reports/burnup)
-![image](https://github.com/user-attachments/assets/aa74682c-3487-4d17-ac99-ab9edef2d92c)
+<img width="1286" alt="Screenshot 2024-11-17 at 7 55 57 PM" src="https://github.com/user-attachments/assets/1679f02a-ef83-4b8c-af69-b188a4100e77">
 
 
 ### Velocity chart
 - [Hoja de calculo](https://docs.google.com/spreadsheets/d/1VTLhoYY5OIEZovrc3aDooe6XmyCBaJoQoXeN5ESNDaM/edit?gid=963990253#gid=963990253)
-<img width="636" alt="Screenshot 2024-11-10 at 6 34 14 PM" src="https://github.com/user-attachments/assets/a0da51b5-68a8-4b3d-a406-173b44bac70b">
+<img width="622" alt="Screenshot 2024-11-17 at 8 13 43 PM" src="https://github.com/user-attachments/assets/fa7339fd-3162-42db-abd9-ae9005660500">
 
 
 ### Value chart
@@ -112,11 +108,11 @@ semana 2 | 41 | 41
 semana 3 | 62 | 48
 semana 4 | 70 | 70   
 semana 5 | 84 | 74  
-semana 6 | 94 |   
+semana 6 | 94 | 93  
 semana 7 | 100 |   
 
+<img width="628" alt="Screenshot 2024-11-17 at 8 12 53 PM" src="https://github.com/user-attachments/assets/a5931a8c-d07f-4383-8f3a-d89ed27e7ca0">
 
-<img width="617" alt="Screenshot 2024-11-10 at 6 36 33 PM" src="https://github.com/user-attachments/assets/dd4ce7b9-c5a1-4dcf-9a2e-f763f38c869e">
 
 
 ### Code Coverage chart
@@ -137,7 +133,8 @@ semana 7 | 100 |   
 ![image](https://github.com/user-attachments/assets/b4f0c5b5-3391-423e-af80-afdc647d9997)
 
 -mobile
-<img width="578" alt="Screenshot 2024-10-21 at 3 26 59 AM" src="https://github.com/user-attachments/assets/66f89150-4b19-4882-9861-0e45a9d8d909">
+<img width="407" alt="Screenshot 2024-11-17 at 8 16 53 PM" src="https://github.com/user-attachments/assets/385e1c14-9ff7-4a4f-b084-faafd38738e8">
+
 
 
 ## Tablero de proyecto 
