@@ -9,6 +9,7 @@
 <img width="919" alt="Screenshot 2024-11-24 at 10 34 37 PM" src="https://github.com/user-attachments/assets/9c794d32-21f9-4e93-bb80-e6739d20ad90">
 
 - web
+<img width="1414" alt="image" src="https://github.com/user-attachments/assets/9afbf999-e005-4be7-8058-bff20d9d1a41">
 
 - mobile
 <img width="919" alt="Screenshot 2024-11-24 at 10 36 37 PM" src="https://github.com/user-attachments/assets/f6560dee-d014-41af-ba23-067d244e2861">
