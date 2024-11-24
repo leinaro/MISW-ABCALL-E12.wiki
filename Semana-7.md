@@ -57,6 +57,9 @@ Gestor incidentes
 
 ### Mobile
 
+<img width="1153" alt="Screenshot 2024-11-24 at 10 38 10 PM" src="https://github.com/user-attachments/assets/840691ec-45ea-4d5c-93ea-e32c10c3603b">
+
+
 <img width="1147" alt="Screenshot 2024-11-03 at 10 30 03 PM" src="https://github.com/user-attachments/assets/e90db825-1cd8-45d1-a9b5-b3c5804fcd54">
 
 
@@ -76,7 +79,6 @@ CI release
 CD a GCP
 
 <img width="1313" alt="image" src="https://github.com/user-attachments/assets/7e56147a-7890-479d-adc6-b085e0f0c6ba">
-
 
 <img width="1189" alt="image" src="https://github.com/user-attachments/assets/a1b4c0a3-77fe-455f-96b1-507b03078ae0">
 
