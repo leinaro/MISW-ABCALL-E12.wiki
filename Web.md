@@ -19,4 +19,25 @@
 
 <img width="1512" alt="Screenshot 2024-11-25 at 12 02 36 AM" src="https://github.com/user-attachments/assets/3e4cefbb-3b41-41b7-818d-a8935c31c197">
 
+# Registro de Agentes
+1. En la pantalla de inicio de sesión de agentes [http://localhost:4200/agents/dashboard](/agents/dashboard) seleccione el boton "Registrar"
+<img width="1512" alt="Screenshot 2024-11-25 at 12 22 59 AM" src="https://github.com/user-attachments/assets/63d15e04-d77e-42e5-a433-11282835497b">
+
+
+2. Diligencie todos los campos y seleccione el boton "registrar"
+<img width="1512" alt="Screenshot 2024-11-25 at 12 22 50 AM" src="https://github.com/user-attachments/assets/9e6ccaac-810d-4d13-a5e8-18acfd68c8a7">
+
+
+3. Si el agente se creo exitosamente vera un banner verde en la parte inferior derecha de la pantalla.
+Inicie sesión con el usuario y la contraseña previamente registrados.
+<img width="1512" alt="Screenshot 2024-11-25 at 12 22 59 AM" src="https://github.com/user-attachments/assets/c1d85fe6-fbb9-4674-bcd7-93ccb3ffc196">
+
+
+4. Confirme la pregunta de seguridad 
+
+
+# Crear incidentes.
+1. Con un agente logeado, 
+
+
 
