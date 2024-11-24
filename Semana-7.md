@@ -139,10 +139,14 @@ semana 7 | 100 |  7
 
 
 ## Retrospectiva
+https://miro.com/app/board/uXjVLA0KSb8=/
+<img width="905" alt="Screenshot 2024-11-24 at 8 41 43 PM" src="https://github.com/user-attachments/assets/5a8b63cd-00f4-48bf-af60-1f3f90a24b39">
 
 
 ### Acciones
-
+- Implementar revisiones de código basadas en checklists personalizados para cada módulo del proyecto Esto reducirá discusiones repetitivas y mejorará la efectividad.
+- Revisar e integrar mejoras técnicas rápidas entre tareas (como refactorizaciones pequeñas) al final de cada día, sin esperar al final del sprint.
 
 ### Compromisos
-
+- Definir un tiempo máximo para revisar pull requests (por ejemplo, 24 horas hábiles), asignando revisores desde el inicio de cada sprint para evitar retrasos.
+- Fomentar la mentoría cruzada dentro del equipo para compartir conocimientos avanzados sobre tecnologías clave.
