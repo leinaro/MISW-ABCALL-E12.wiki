@@ -6,11 +6,12 @@
 ## Evidencias de avance de devops
 ### Commits y PR
 - backend
-
+<img width="919" alt="Screenshot 2024-11-24 at 10 34 37 PM" src="https://github.com/user-attachments/assets/9c794d32-21f9-4e93-bb80-e6739d20ad90">
 
 - web
 
 - mobile
+<img width="919" alt="Screenshot 2024-11-24 at 10 36 37 PM" src="https://github.com/user-attachments/assets/f6560dee-d014-41af-ba23-067d244e2861">
 
 
 ### Flujo de trabajo y versionamiento
